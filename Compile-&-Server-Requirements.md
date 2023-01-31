@@ -11,6 +11,7 @@ SourceMod 1.9:
 ## Download and put on your server:
 * SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 * MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
+
 ## Make sure you:
 * use my version of war3source.ini and war3sourceMVM.ini in the configs section.
 * use war3source_tf2.cfg for TF2 and war3source_csgo.cfg for CSGO
@@ -18,3 +19,9 @@ SourceMod 1.9:
 * install from my version of the gamedata
 * use and modify my version of the war3source configuration (cfg) files
 * download and install steamtools extension: https://forums.alliedmods.net/showthread.php?t=236206
+
+## Notes
+Compiles fine for TF2, but you may need certain extensions to run.
+
+You need to go to change the contents in the file War3Source-EVO/addons/sourcemod/scripting/include/GAME_SWITCHER/currentgame.inc in order to compile for your platform
+
