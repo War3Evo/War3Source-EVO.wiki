@@ -21,3 +21,7 @@ Most War3Source games will have a maximum of 2 abilities, but there's no real li
 
 Races will usually say what skills have abilities and which ability they use.
 
+What this does is allows you to press this key in game in order to use your ability or ultimate.
+
+Most of the abilities and the ultimate will have a cooldown.  The race your playing should let you know if your on cooldown or not.  A lot of times, you'll get a notification or "bell" that will let you know that your skill is ready.
+
