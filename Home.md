@@ -4,6 +4,10 @@
 
 ## Information
 
+[https://war3source.com/](https://war3source.com/)
+
+[http://war3evo.info/](http://war3evo.info/)
+
 AlliedModders War3Evo Offical page: https://forums.alliedmods.net/showthread.php?t=284415
 
 Join us on the Discord server: https://discord.gg/kYDNhDwwZV
