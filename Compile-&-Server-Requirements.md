@@ -17,7 +17,7 @@ SourceMod 1.9:
 
 ## Make sure you:
 * use my version of war3source.ini and war3sourceMVM.ini in the configs section.
-* use war3source_tf2.cfg for TF2 and war3source_csgo.cfg for CSGO
+* use war3source_tf2.cfg for TF2 and war3source_csgo.cfg for CSGO in the cfg section.
 * use only my version of the translation files.
 * install from my version of the gamedata
 * use and modify my version of the war3source configuration (cfg) files
