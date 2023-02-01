@@ -1,7 +1,10 @@
-# Welcome to the War3Source-EVO wiki!
+# War3Source-EVO wiki
+
+## (started 1/31/2023) and (updated 1/31/2023)
 
 ## Information
 
 AlliedModders War3Evo Offical page: https://forums.alliedmods.net/showthread.php?t=284415
-Discord invite: https://discord.gg/kYDNhDwwZV
+
+Join us on the Discord server: https://discord.gg/kYDNhDwwZV
 
