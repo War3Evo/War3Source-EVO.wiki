@@ -1,4 +1,4 @@
-# Abilities and The Ultimate
+# Binding Keys & Developer Console
 You'll need to enable developer mode in your game mode.  Open your console.  You will be able to bind keys in the console.
 
 ## -W3E- How to bind keys using your developer console for TF2 YouTube video:
