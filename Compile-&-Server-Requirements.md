@@ -28,3 +28,5 @@ Compiles fine for TF2, but you may need certain extensions to run.
 
 You need to go to change the contents in the file War3Source-EVO/addons/sourcemod/scripting/include/GAME_SWITCHER/currentgame.inc in order to compile for your platform
 
+see [https://github.com/War3Evo/War3Source-EVO/wiki/TF2-File-Directory-(addons-folder)](https://github.com/War3Evo/War3Source-EVO/wiki/TF2-File-Directory-(addons-folder)) for an idea of possible files you might be missing.  Not all the files in there are required, but gives you a basic idea where things go.
+
