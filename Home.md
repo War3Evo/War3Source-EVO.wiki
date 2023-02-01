@@ -10,5 +10,5 @@
 
 AlliedModders War3Evo Offical page: https://forums.alliedmods.net/showthread.php?t=284415
 
-Join us on the Discord server: https://discord.gg/kYDNhDwwZV
+Join us on the Discord server: https://discord.gg/uhTfXYgJfB
 
