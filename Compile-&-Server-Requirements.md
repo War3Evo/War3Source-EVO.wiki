@@ -9,6 +9,9 @@ SourceMod 1.9:
 
 # Server Requirements:
 ## Download and put on your server:
+
+MetaMod and SourceMod Latest:
+
 * SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 * MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
 
