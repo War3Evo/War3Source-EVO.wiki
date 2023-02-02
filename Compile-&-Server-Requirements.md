@@ -18,7 +18,7 @@ MetaMod and SourceMod Latest:
 ## Sounds:
 If you find your missing a sound, please post in issues.
 
-[GitHub](https://github.com/War3Evo/War3Source-EVO/tree/master/sound/war3source)
+[https://github.com/War3Evo/War3Source-EVO/tree/master/sound/war3source](https://github.com/War3Evo/War3Source-EVO/tree/master/sound/war3source)
 
 ## Make sure you:
 * use my version of war3source.ini and war3sourceMVM.ini in the configs section.
