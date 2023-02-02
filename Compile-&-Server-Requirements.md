@@ -16,7 +16,7 @@ MetaMod and SourceMod Latest:
 * MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
 
 ## Sounds:
-[AlliedModders Forum Post](https://forums.alliedmods.net/showpost.php?p=2430765&postcount=2)
+If you find your missing a sound, please post in issues.
 
 [GitHub](https://github.com/War3Evo/War3Source-EVO/tree/master/sound/war3source)
 
