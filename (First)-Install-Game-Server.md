@@ -11,7 +11,8 @@
 
 [Counter-Strike: Global Offensive Dedicated Servers](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Dedicated_Servers)
 
-[Command Line Options](https://developer.valvesoftware.com/wiki/Command_Line_Options#Source_Games)
-
 ## Other Game Modes
 [Dedicated Servers Resource for different games](https://developer.valvesoftware.com/wiki/Dedicated_Servers_List)
+
+## Extra Information
+[Command Line Options](https://developer.valvesoftware.com/wiki/Command_Line_Options#Source_Games)
