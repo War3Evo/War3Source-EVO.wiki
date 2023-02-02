@@ -16,7 +16,9 @@ MetaMod and SourceMod Latest:
 * MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
 
 ## Sounds:
-* Sound files can be downloaded from here: https://forums.alliedmods.net/showpost.php?p=2430765&postcount=2
+[AlliedModders Forum Post](https://forums.alliedmods.net/showpost.php?p=2430765&postcount=2)
+
+[GitHub](https://github.com/War3Evo/War3Source-EVO/tree/master/sound/war3source)
 
 ## Make sure you:
 * use my version of war3source.ini and war3sourceMVM.ini in the configs section.
