@@ -17,7 +17,7 @@ Edit these files to make adjustments for your server (if files do not exists, cr
 
 * TF2: cfg/war3source_tf2.cfg
 
-* TF2 MVM: cfg/war3sourceMVM.cfg
+* TF2 MVM: cfg/war3sourceMVM.cfg **<<--  I know it doesn't have _**
 
 * CSGO: cfg/war3source_csgo.cfg
 
