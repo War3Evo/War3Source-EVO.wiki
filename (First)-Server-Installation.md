@@ -4,6 +4,8 @@ NOTE: I couldn't fine dedicated information on CSS or FOF... those you'll probab
 
 Information below based on OpenVZ Debian (Lateset) server
 
+Recommended for your OpenVZ server: [https://clientarea.ramnode.com/aff.php?aff=1227](https://clientarea.ramnode.com/aff.php?aff=1227)
+
 ## Dedecated Server Memory Requirements
 
 minimum / recommended
