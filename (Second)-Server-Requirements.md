@@ -8,11 +8,6 @@ Steps in Order:
 1. SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 1. Download Plugin for your server: https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1
 
-## Sounds:
-If you find your missing a sound, please post in issues.
-
-[https://github.com/War3Evo/War3Source-EVO/tree/master/sound/war3source](https://github.com/War3Evo/War3Source-EVO/tree/master/sound/war3source)
-
 ## Make sure you:
 * use my version of war3source.ini and war3sourceMVM.ini in the configs section.
 * use war3source_tf2.cfg for TF2 and war3source_csgo.cfg for CSGO in the cfg section.
