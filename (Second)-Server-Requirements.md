@@ -8,7 +8,7 @@ Steps in Order:
 1. SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 1. Download Plugin for your server: https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1
 
-You should be able to extract the plugin zip directly into the game folder (one branch before addons).  The folder that contains addons & cfg.  You should not be extracting inside the addons folder.  It should be the directory before the addons folder.
+**Do NOT extract inside the addons folder.**
 
 In the directory that you extract the plugins should have these sub directories:
 
