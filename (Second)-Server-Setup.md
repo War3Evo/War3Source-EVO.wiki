@@ -4,6 +4,10 @@
 
 Steps in Order:
 
+[MetaMod Installation](https://wiki.alliedmods.net/Installing_Metamod:Source#:~:text=Normal%20Installation%201%20Download%20Metamod%3ASource.%202%20Extract%20the,line%20like%3A%20%22Loaded%20As%3A%20Valve%20Server%20Plugin.%22%20)
+
+[SourceMod Installation](https://wiki.alliedmods.net/Installing_SourceMod_(simple)#:~:text=Installing%20SourceMod%20%28simple%29%201%20Your%20Server%20SourceMod%20is,guide%2C%20let%27s%20make%20sure%20everything%20is%20working.%20)
+
 1. MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
 1. SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 1. Download Plugin for your server: https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1
