@@ -2,7 +2,13 @@
 
 NOTE: I couldn't fine dedicated information on CSS or FOF... those you'll probably have to dig around.  Check out Other Game Modes links below.
 
-## Required by Steam
+# Required by Steam
+
+## Create a Steam Game Server Account
+
+Using the steam app id above, use this link below to create a steam server game account
+
+[Steam Game Server Account Management](https://steamcommunity.com/dev/managegameservers)
 
 **How to find steam app id:**
 
@@ -24,12 +30,6 @@ example: store.steampowered.com/app/**730**/CounterStrike_Global_Offensive/
 * L4D - https://store.steampowered.com/app/500/Left_4_Dead/ - 500
 * L4D2 - https://store.steampowered.com/app/550/Left_4_Dead_2/ - 550
 
-## Create a Steam Game Server Account
-
-Using the steam app id above, use this link below to create a steam server game account
-
-[Steam Game Server Account Management](https://steamcommunity.com/dev/managegameservers)
-
 ## Download and install SteamCMD (required by all servers)
 
 [SteamCMD download page](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD)
@@ -38,7 +38,7 @@ Quick reference to command line commands:
 
 [https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands](https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands)
 
-## Optional (FastDL server setup)
+# Optional (FastDL server setup)
 
 **HIGHLY RECOMMENDED FOR CSGO:**
 if you don't do this for csgo, you'll have to have your players always type in this command in their console (must enable developer mode) sv_allowupload 1 every time before they login to your server!  I don't currently know how to force csgo to save that into the client so they don't have to do it everytime.  It's default 0 on start up of game.
