@@ -2,10 +2,11 @@
 
 ## Download and put on your server:
 
-MetaMod and SourceMod Latest:
+Steps in Order:
 
-* SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
-* MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
+1. MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
+1. SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
+1. Download Plugin for your server: https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1
 
 ## Sounds:
 If you find your missing a sound, please post in issues.
