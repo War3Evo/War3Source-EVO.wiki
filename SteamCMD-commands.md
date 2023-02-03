@@ -22,3 +22,11 @@ Below is part of a script to update the server, but you can also use them to ins
 1. app_update 740
 1. validate
 1. quit
+
+## FOF
+1. force_install_dir /home/steamgameserver/hlserver/fof
+1. login anonymous
+1. app_update 295230
+1. validate
+1. quit
+
