@@ -20,7 +20,7 @@ If you find your missing a sound, please post in issues.
 * use and modify my version of the war3source configuration (cfg) files
 * download and install steamtools extension: https://forums.alliedmods.net/showthread.php?t=236206
 
-NOTE: steamtools extension is included in the War3source Github and should be included in any future download of the plugins.
+NOTE: steamtools extension is included in the War3Source-EVO Github and should be included in any future download of the plugins.
 
 ## Notes
 Compiles fine for TF2, but you may need certain extensions to run.
