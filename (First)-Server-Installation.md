@@ -13,6 +13,10 @@ minimum / recommended
 * FOF - 512 MB / 1 GB
 * TF2 - 512 MB / 1 GB
 
+if you plan on running Apache web server with php, mysql add 2 GB of RAM on the same server for fastDL.
+
+if you plan on running nginx web server with php, sqlite add 128 of RAM on the same server for fastDL.
+
 ## Dedecated Server Hard Drive Requirements
 
 Make sure your server has enough room
