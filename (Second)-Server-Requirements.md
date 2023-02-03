@@ -1,15 +1,3 @@
-# Compile Requirements:
-
-## To compile:
-
-SourceMod 1.9 or less is required for compiling.
-To compile for yourself, SourceMod 1.9 or less Compiler is a must!
-
-SourceMod 1.9:
-
-* Linux: http://www.sourcemod.net/latest.php?version=1.9&os=linux
-* Windows: http://www.sourcemod.net/latest.php?version=1.9&os=windows
-
 # Server Requirements:
 ## Steam Game Server Account Management
 Just in case you forgot...
