@@ -9,4 +9,6 @@ This will allow the server to upload to the client. By default the clients have 
 
 ## Option 2 (RECOMMENDED)
 
+[FastDL server setup](https://developer.valvesoftware.com/wiki/FastDL)
+
 Get a fastDL server and set your sv_downloadurl (see link --> https://developer.valvesoftware.com/wiki/Sv_downloadurl)
