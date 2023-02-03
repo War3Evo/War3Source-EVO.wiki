@@ -8,12 +8,12 @@ Recommended for your OpenVZ server: Please use my affiliate link as it will help
 
 ## Dedecated Server Memory Requirements
 
-minimum / recommended
+minimum / better / recommended
 
-* CSS - 512 MB / 1 GB
-* CSGO - 1 GB / 2 GB
-* FOF - 512 MB / 1 GB
-* TF2 - 512 MB / 1 GB
+* CSS - 512 MB / 768 MB / 1 GB
+* CSGO - 1 GB / 1 GB + 256MB RAM / 2 GB
+* FOF - 512 MB / 768 / 1 GB
+* TF2 - 512 MB / 768 MB / 1 GB
 
 if you plan on running Apache web server with php, mysql add 2 GB of RAM on the same server for fastDL.
 
