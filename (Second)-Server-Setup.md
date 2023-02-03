@@ -16,7 +16,7 @@ Steps in Order:
 
 **Do NOT extract inside the addons folder.**
 
-In the directory that you extract the plugins should have these sub directories (and other directories depending on game mode):
+In the directory that you extract the plugins should have these sub directories (and other directories depending on game):
 
 * addons
 * bin
