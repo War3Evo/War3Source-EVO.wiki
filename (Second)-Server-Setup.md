@@ -12,11 +12,11 @@
 1. SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 1. Download Plugin for your server: https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1
 
-LINUX EXAMPLE:
+### LINUX EXAMPLE:
+
+EXAMPLE DIRECTORY /home/steamgameserver/hlserver/fof/fof
 
 make sure your in a directory that contains these 3 directories:
-
-EXAMPLE /home/steamgameserver/hlserver/fof/fof
 
 * bin
 * cfg
@@ -30,8 +30,6 @@ EXAMPLE /home/steamgameserver/hlserver/fof/fof
 1. tar xvf sourcemod-1.11.0-git6928-linux.tar.gz
 1. wget (link to my war3source-evo download)
 1. tar xvf (war3source-evo zip file)
-
-
 
 **For War3Source-EVO:**
 
