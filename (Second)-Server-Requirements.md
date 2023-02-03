@@ -12,10 +12,10 @@ You should be able to extract the plugin zip directly into the game folder (one 
 
 In the directory that you extract the plugins should have these sub directories:
 
-addons
-bin
-cfg
-maps
+* addons
+* bin
+* cfg
+* maps
 
 ## Make sure you:
 * use my version of war3source.ini and war3sourceMVM.ini in the configs section.
