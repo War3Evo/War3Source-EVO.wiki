@@ -3,6 +3,8 @@
 
 Below is part of a script to update the server, but you can also use them to install a server
 
+These are examples, please change the directories for your server:
+
 ## TF2
 1. force_install_dir /home/steamgameserver/hlserver/tf2
 1. login anonymous
