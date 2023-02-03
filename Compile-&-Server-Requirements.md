@@ -8,6 +8,10 @@ SourceMod 1.9:
 * Windows: http://www.sourcemod.net/latest.php?version=1.9&os=windows
 
 # Server Requirements:
+## Steam Game Server Account Management
+You'll need to set this up for your server:
+[https://steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers)
+
 ## Download and put on your server:
 
 MetaMod and SourceMod Latest:
