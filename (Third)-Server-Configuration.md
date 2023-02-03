@@ -1,3 +1,6 @@
+## War3Source-Evo Game Mode Configuration
+[https://github.com/War3Evo/War3Source-EVO/wiki/Game-Mode-Configuration](https://github.com/War3Evo/War3Source-EVO/wiki/Game-Mode-Configuration)
+
 ## Recommended server configuration
 [Source Dedicated Server](https://developer.valvesoftware.com/wiki/Source_Dedicated_Server)
 
@@ -15,6 +18,3 @@
 
 ## Extra Information
 [Command Line Options](https://developer.valvesoftware.com/wiki/Command_Line_Options#Source_Games)
-
-# War3Source-Evo Game Mode Configuration
-[https://github.com/War3Evo/War3Source-EVO/wiki/Game-Mode-Configuration](https://github.com/War3Evo/War3Source-EVO/wiki/Game-Mode-Configuration)
