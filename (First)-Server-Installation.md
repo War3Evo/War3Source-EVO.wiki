@@ -2,6 +2,26 @@
 
 NOTE: I couldn't fine dedicated information on CSS or FOF... those you'll probably have to dig around.  Check out Other Game Modes links below.
 
+Information below based on OpenVZ Debian (Lateset) server
+
+## Dedecated Server Memory Requirements
+
+minimum / recommended
+
+* CSS - 512 MB / 1 GB
+* CSGO - 1 GB / 2 GB
+* FOF - 512 MB / 1 GB
+* TF2 - 512 MB / 1 GB
+
+## Dedecated Server Hard Drive Requirements
+
+Make sure your server has enough room
+
+* CSS - probably the same as TF2
+* CSGO - installed on my server is 40 gigs (metamod, sourcemod, war3source-evo)
+* FOF - 3.27594752 gig download from steamcmd (sever only)
+* TF2 - installed on my server is 10 gigs (metamod, sourcemod, war3source-evo)
+
 # Required by Steam
 
 ## Create a Steam Game Server Account
