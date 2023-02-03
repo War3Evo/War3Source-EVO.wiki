@@ -32,6 +32,22 @@ example: store.steampowered.com/app/**730**/CounterStrike_Global_Offensive/
 
 ## Download and install SteamCMD (required by all servers)
 
+### NOTE: THESE ARE DIFFERENT FOR SteamCMD than for registering your steam game server account!
+
+https://developer.valvesoftware.com/wiki/Dedicated_Servers_List
+
+### Dedicated server App IDs for supported games:
+
+* CSS - 232330
+* CSGO - 740
+* FOF - 295230
+* TF2 - 232250
+
+### Dedicated server App IDs for (future) supported games:
+
+* L4D - 222840
+* L4D2 - 222860
+
 [SteamCMD download page](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD)
 
 Quick reference to command line commands:
