@@ -2,9 +2,20 @@
 War3source will run a default SQLite database if you don't setup the databases.cfg file.
 
 # Files
+
+## About: war3source.ini
+
+From left to right ... starts level 1 and goes to level 24.  Most races will have 16 levels, but I made some custom races go to level 24.
+
+* For XP required per level configuration: addons/sourcemod/configs/war3source.ini
+
+## About: war3source_*.cfg
+
 * TF2: Edit the cfg/war3source_tf2.cfg file and make adjustments for your server
 * CSGO: Edit the cfg/war3source_csgo.cfg file and make adjustments for your server
 * Others: Edit the cfg/war3source_other.cfg file and make adjustments for your server
+
+
 
 # All Game Modes (TF2 / CSS / CSGO / FOF)
 * war3AllowInstantRaceChange - 0 disabled / 1 enabled. Allows players to change race instantly in spawn. (default 1)
