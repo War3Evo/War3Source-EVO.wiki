@@ -9,6 +9,7 @@ SourceMod 1.9:
 
 # Server Requirements:
 ## Steam Game Server Account Management
+Just in case you forgot...
 You'll need to set this up for your server:
 [https://steamcommunity.com/dev/managegameservers](https://steamcommunity.com/dev/managegameservers)
 
