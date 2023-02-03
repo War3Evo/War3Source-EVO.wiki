@@ -28,7 +28,7 @@ make sure your in a directory that contains these 3 directories:
 1. tar xvf mmsource-1.11.0-git1148-linux.tar.gz
 1. wget https://sm.alliedmods.net/smdrop/1.11/sourcemod-1.11.0-git6928-linux.tar.gz
 1. tar xvf sourcemod-1.11.0-git6928-linux.tar.gz
-1. wget -o war3source-evo.zip "https://forums.alliedmods.net/attachment.php?attachmentid=199419&d=1675454483"
+1. wget "https://forums.alliedmods.net/attachment.php?attachmentid=199419&d=1675454483" -O war3source-evo.zip
 1. tar xvf war3source-evo.zip
 
 **For War3Source-EVO:**
