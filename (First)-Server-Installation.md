@@ -8,6 +8,8 @@ Recommended for your OpenVZ server: Please use my affiliate link as it will help
 
 ## Dedecated Server Memory Requirements
 
+Having more memory reduces server lag.  You can start out with minimum, and upgrade your ram as needed.
+
 minimum / better / recommended
 
 * CSS - 512 MB / 768 MB / 1 GB
