@@ -11,6 +11,8 @@ From left to right ... starts level 1 and goes to level 24.  Most races will hav
 
 ## About: war3source_*.cfg
 
+war3source_*.cfg is executed by War3Source-Evo at a specific time for the game server.  it is almost like server.cfg, except for War3Source-Evo.
+
 * TF2: Edit the cfg/war3source_tf2.cfg file and make adjustments for your server
 * CSGO: Edit the cfg/war3source_csgo.cfg file and make adjustments for your server
 * Others: Edit the cfg/war3source_other.cfg file and make adjustments for your server
