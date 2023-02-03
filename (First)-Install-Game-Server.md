@@ -30,6 +30,10 @@ Using the steam app id above, use this link below to create a steam server game 
 
 [Steam Game Server Account Management](https://steamcommunity.com/dev/managegameservers)
 
+## Download and install SteamCMD (required by all servers)
+
+[SteamCMD download page](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD)
+
 ## Recommended
 [Source Dedicated Server](https://developer.valvesoftware.com/wiki/Source_Dedicated_Server)
 
