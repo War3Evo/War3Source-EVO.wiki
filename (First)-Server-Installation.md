@@ -37,3 +37,6 @@ Using the steam app id above, use this link below to create a steam server game 
 Quick reference to command line commands:
 
 [https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands](https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands)
+
+## Optional (FastDL server setup)
+[https://developer.valvesoftware.com/wiki/FastDL](https://developer.valvesoftware.com/wiki/FastDL)
