@@ -1,3 +1,6 @@
+# Info
+War3source will run a default SQLite database if you don't setup the databases.cfg file.
+
 # Files
 * TF2: Edit the cfg/war3source_tf2.cfg file and make adjustments for your server
 * CSGO: Edit the cfg/war3source_csgo.cfg file and make adjustments for your server
