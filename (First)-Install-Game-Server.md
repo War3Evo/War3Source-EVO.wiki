@@ -34,6 +34,10 @@ Using the steam app id above, use this link below to create a steam server game 
 
 [SteamCMD download page](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD)
 
+Link below has steps to help you install your game server once you have SteamCMD downloaded.
+
+[https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands](https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands)
+
 ## Recommended server configuration
 [Source Dedicated Server](https://developer.valvesoftware.com/wiki/Source_Dedicated_Server)
 
