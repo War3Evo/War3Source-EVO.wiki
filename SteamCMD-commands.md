@@ -1,3 +1,7 @@
+# SteamCMD must be installed first
+
+You must be able to execute SteamCMD and see the terminal before anything below is useful.
+
 # Steps are in order
 **validate** is only used in a script and not command line
 
