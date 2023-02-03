@@ -39,4 +39,7 @@ Quick reference to command line commands:
 [https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands](https://github.com/War3Evo/War3Source-EVO/wiki/SteamCMD-commands)
 
 ## Optional (FastDL server setup)
+
+**HIGHLY RECOMMENDED FOR CSGO:**
+
 [https://developer.valvesoftware.com/wiki/FastDL](https://developer.valvesoftware.com/wiki/FastDL)
