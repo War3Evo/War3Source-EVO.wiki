@@ -1,3 +1,8 @@
+# Files
+* TF2: Edit the cfg/war3source_tf2.cfg file and make adjustments for your server
+* CSGO: Edit the cfg/war3source_csgo.cfg file and make adjustments for your server
+* Others: Edit the cfg/war3source_other.cfg file and make adjustments for your server
+
 # All Game Modes (TF2 / CSS / CSGO / FOF)
 * war3AllowInstantRaceChange - 0 disabled / 1 enabled. Allows players to change race instantly in spawn. (default 1)
 * war3pause - 0 disabled / 1 enabled. Pauses all War3Source stuff, so plugins can be reloaded easier. (default 0)
