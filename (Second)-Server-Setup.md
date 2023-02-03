@@ -12,9 +12,11 @@ Steps in Order:
 1. SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 1. Download Plugin for your server: https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1
 
+**For War3Source-EVO:**
+
 **Do NOT extract inside the addons folder.**
 
-In the directory that you extract the plugins should have these sub directories:
+In the directory that you extract the plugins should have these sub directories (and other directories depending on game mode):
 
 * addons
 * bin
