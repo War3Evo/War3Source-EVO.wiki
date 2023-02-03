@@ -60,12 +60,12 @@ To install screen
 
 Changes you need to make:
 
-sv_setsteamaccount
-ip
-port
-map
-maxplayers
-steamcmd_script
+* sv_setsteamaccount
+* ip
+* port
+* map
+* maxplayers
+* steamcmd_script
 
 startFOF.sh
 
