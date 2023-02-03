@@ -36,3 +36,39 @@ NOTE: steamtools extension is included in the War3Source-EVO Github and should b
 ## Notes
 see [https://github.com/War3Evo/War3Source-EVO/wiki/TF2-File-Directory-(addons-folder)](https://github.com/War3Evo/War3Source-EVO/wiki/TF2-File-Directory-(addons-folder)) for an idea of possible files you might be missing.  Not all the files in there are required, but gives you a basic idea where things go.
 
+## Linux shell script(s) example(s)
+
+### Requires Linux screen application
+
+Basic commands:
+
+To resume a screen:
+* screen -r 
+
+To exit a screen while keeping it in background:
+* CTRL + A, then D
+
+To scroll back:
+* CTRL + A, then ESC
+* Then use Page up or Page down or Arrow Up or Arrow Down
+
+To kill a screen (while using screen)
+* CTRL + C
+
+To install screen
+* sudo apt-get install screen
+
+Changes you need to make:
+
+sv_setsteamaccount
+ip
+port
+map
+maxplayers
+steamcmd_script
+
+startFOF.sh
+
+#!/bin/sh
+screen -dmS fof /home/steamgameserver/hlserver/fof/srcds_run +ip 1.2.3.4 +port 27015 -autoupdate +sv_pure 0 +map fof_nest.bsp +maxplayers 24 +exec server.cfg +sv_setsteamaccount B834BA92JD9AK9RF392JRF9FVJ392KRF -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/updateFOF
+
