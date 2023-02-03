@@ -1,5 +1,8 @@
 # Steps are in order
 **validate** is only used in a script and not command line
+
+Below is part of a script to update the server, but you can also use them to install a server
+
 ## TF2
 1. force_install_dir /home/steamgameserver/hlserver/tf2
 1. login anonymous
