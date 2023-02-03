@@ -6,7 +6,7 @@ Information below based on OpenVZ Debian (Lateset) server
 
 Recommended for your OpenVZ server: Please use my affiliate link as it will help me out.  Thank you! [https://clientarea.ramnode.com/aff.php?aff=1227](https://clientarea.ramnode.com/aff.php?aff=1227)
 
-## Dedecated Server Memory Requirements
+## Dedicated Server Memory Requirements
 
 Having more memory reduces server lag.  You can start out with minimum, and upgrade your ram as needed.
 
@@ -21,7 +21,7 @@ if you plan on running Apache web server with php, mysql add 2 GB of RAM on the 
 
 if you plan on running nginx web server with php, sqlite add 128 of RAM on the same server for fastDL.
 
-## Dedecated Server Hard Drive Requirements
+## Dedicated Server Hard Drive Requirements
 
 Make sure your server has enough room
 
@@ -113,7 +113,7 @@ Below is part of a script to update the server, but you can also use them to ins
 # Optional (FastDL server setup)
 
 **HIGHLY RECOMMENDED FOR CSGO:**
-if you don't do this for csgo, you'll have to have your players always type in this command in their console (must enable developer mode) sv_allowupload 1 every time before they login to your server!  I don't currently know how to force csgo to save that into the client so they don't have to do it everytime.  It's default 0 on start up of game.
+if you don't do this for csgo, you'll have to have your players always type in this command in their console (must enable developer mode) sv_allowupload 1 every time before they login to your server!  I don't currently know how to force csgo to save that into the client so they don't have to do it every time.  It's default 0 on start up of game.
 
 **Optional for all other server games**
 
