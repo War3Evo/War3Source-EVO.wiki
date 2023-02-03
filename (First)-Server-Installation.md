@@ -41,7 +41,7 @@ Quick reference to command line commands:
 ## Optional (FastDL server setup)
 
 **HIGHLY RECOMMENDED FOR CSGO:**
-if you don't do this for csgo, you'll have to have your players always type in the command in their console (must enable developer mode) sv_allowupload 1 every time before they login to your server!
+if you don't do this for csgo, you'll have to have your players always type in this command in their console (must enable developer mode) sv_allowupload 1 every time before they login to your server!
 
 **Optional for all other server games**
 
