@@ -1,3 +1,5 @@
+EXAMPLE FILE TREE (YOU DON'T HAVE TO HAVE EVERYTHING)
+
 ~/hlserver/csgo$ tree
 .
 ├── bin
