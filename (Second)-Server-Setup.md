@@ -2,7 +2,7 @@
 
 ## Download and put on your server:
 
-Steps in Order:
+**Steps in Order:**
 
 [MetaMod Installation](https://wiki.alliedmods.net/Installing_Metamod:Source)
 
@@ -11,6 +11,27 @@ Steps in Order:
 1. MetaMod Stable Latest: https://www.metamodsource.net/downloads.php?branch=stable
 1. SourceMod Stable Latest: https://www.sourcemod.net/downloads.php?branch=stable
 1. Download Plugin for your server: https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1
+
+LINUX EXAMPLE:
+
+make sure your in a directory that contains these 3 directories:
+
+EXAMPLE /home/steamgameserver/hlserver/fof/fof
+
+* bin
+* cfg
+* maps
+
+**Steps in Order:**
+
+1. wget https://mms.alliedmods.net/mmsdrop/1.11/mmsource-1.11.0-git1148-linux.tar.gz
+1. tar xvf mmsource-1.11.0-git1148-linux.tar.gz
+1. wget https://sm.alliedmods.net/smdrop/1.11/sourcemod-1.11.0-git6928-linux.tar.gz
+1. tar xvf sourcemod-1.11.0-git6928-linux.tar.gz
+1. wget (link to my war3source-evo download)
+1. tar xvf (war3source-evo zip file)
+
+
 
 **For War3Source-EVO:**
 
