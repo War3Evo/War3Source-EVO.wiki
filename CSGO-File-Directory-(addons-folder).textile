@@ -1,0 +1,4890 @@
+~/hlserver/csgo$ tree
+.
+├── bin
+│   ├── adminserver.dll
+│   ├── bsppack_client.so
+│   ├── bsppack.dll
+│   ├── bugreporter_public.dll
+│   ├── cairo.dll
+│   ├── convertdmx.lua
+│   ├── crashhandler.dll
+│   ├── crashhandler.so
+│   ├── datacache_client.so
+│   ├── datacache.dll
+│   ├── datacache.so
+│   ├── dedicated_client.so
+│   ├── dedicated.dll
+│   ├── dedicated.so
+│   ├── dxsupport.cfg
+│   ├── dxsupport_episodic.cfg
+│   ├── dxsupport_mac.cfg
+│   ├── engine_client.so
+│   ├── engine.dll
+│   ├── engine_ds_client.so
+│   ├── engine.so
+│   ├── engine_xlsp.so
+│   ├── filesystemopendialog.dll
+│   ├── filesystem_stdio_client.so
+│   ├── filesystem_stdio.dll
+│   ├── filesystem_steam_client.so
+│   ├── icui18n.dll
+│   ├── icuuc.dll
+│   ├── imemanager.dll
+│   ├── inputsystem_client.so
+│   ├── inputsystem.dll
+│   ├── launcher_client.so
+│   ├── launcher.dll
+│   ├── libavcodec-56.dll
+│   ├── libavformat-56.dll
+│   ├── libavresample-2.dll
+│   ├── libavutil-54.dll
+│   ├── libfbxsdk.dll
+│   ├── libfontconfig-1.dll
+│   ├── libfreetype-6.dll
+│   ├── libgcc_s.so.1
+│   ├── libglib-2.0-0.dll
+│   ├── libgmodule-2.0-0.dll
+│   ├── libgobject-2.0-0.dll
+│   ├── libMiles.so
+│   ├── libmysqlr.dll
+│   ├── libpango-1.0-0.dll
+│   ├── libpangoft2-1.0-0.dll
+│   ├── libSDL2-2.0.so.0
+│   ├── libsteam_api.so
+│   ├── libsteamnetworkingsockets.so
+│   ├── libswscale-3.dll
+│   ├── libtelemetryx64c.so
+│   ├── libtelemetryx64.so
+│   ├── libtelemetryx86c.so
+│   ├── libtelemetryx86.so
+│   ├── libtier0_client.so
+│   ├── libtier0.so
+│   ├── libtogl_client.so
+│   ├── libvstdlib_client.so
+│   ├── libvstdlib.so
+│   ├── linux32
+│   │   ├── binkawin.asi
+│   │   ├── mssmixer.mix
+│   │   ├── mssmp3.asi
+│   │   └── mssvoice.asi
+│   ├── linux64
+│   │   ├── binkalnx64.asi
+│   │   ├── bsppack_client.so
+│   │   ├── datacache_client.so
+│   │   ├── dedicated_client.so
+│   │   ├── engine_client.so
+│   │   ├── filesystem_stdio_client.so
+│   │   ├── filesystem_steam_client.so
+│   │   ├── inputsystem_client.so
+│   │   ├── launcher_client.so
+│   │   ├── libavcodec.so.56
+│   │   ├── libavformat.so.56
+│   │   ├── libavresample.so.2
+│   │   ├── libavutil.so.54
+│   │   ├── libcairo_client.so
+│   │   ├── libdxvk_d3d9.so
+│   │   ├── libicui18n.so
+│   │   ├── libicuuc.so
+│   │   ├── libMiles.so
+│   │   ├── libphonon.so
+│   │   ├── libSDL2-2.0.so.0
+│   │   ├── libsteam_api.so
+│   │   ├── libsteamnetworkingsockets.so
+│   │   ├── libswscale.so.3
+│   │   ├── libtcmalloc_minimal.so.0
+│   │   ├── libtcmalloc_minimal.so.4
+│   │   ├── libtier0_client.so
+│   │   ├── libtogl_client.so
+│   │   ├── libv8_libbase.so
+│   │   ├── libv8_libplatform.so
+│   │   ├── libv8.so
+│   │   ├── libvideo.so
+│   │   ├── libvstdlib_client.so
+│   │   ├── localize_client.so
+│   │   ├── matchmaking_client.so
+│   │   ├── matchmaking_ds_client.so
+│   │   ├── materialsystem_client.so
+│   │   ├── mp3lnx64.asi
+│   │   ├── mssmp3.asi
+│   │   ├── panorama_client.so
+│   │   ├── panorama_gl_client.so
+│   │   ├── panorama_text_pango_client.so
+│   │   ├── panoramauiclient_client.so
+│   │   ├── scenefilecache_client.so
+│   │   ├── serverbrowser_client.so
+│   │   ├── shaderapidx9_client.so
+│   │   ├── shaderapivk_client.so
+│   │   ├── soundemittersystem_client.so
+│   │   ├── stdshader_dx9_client.so
+│   │   ├── studiorender_client.so
+│   │   ├── valve_avi_client.so
+│   │   ├── vaudio_celt_client.so
+│   │   ├── vaudio_miles_client.so
+│   │   ├── vgui2_client.so
+│   │   ├── vguimatsurface_client.so
+│   │   ├── vphysics_client.so
+│   │   └── vscript_client.so
+│   ├── locales
+│   │   ├── am.pak
+│   │   ├── ar.pak
+│   │   ├── bg.pak
+│   │   ├── bn.pak
+│   │   ├── ca.pak
+│   │   ├── cs.pak
+│   │   ├── da.pak
+│   │   ├── de.pak
+│   │   ├── el.pak
+│   │   ├── en-gb.pak
+│   │   ├── en-us.pak
+│   │   ├── es-419.pak
+│   │   ├── es.pak
+│   │   ├── et.pak
+│   │   ├── fa.pak
+│   │   ├── fil.pak
+│   │   ├── fi.pak
+│   │   ├── fr.pak
+│   │   ├── gu.pak
+│   │   ├── he.pak
+│   │   ├── hi.pak
+│   │   ├── hr.pak
+│   │   ├── hu.pak
+│   │   ├── id.pak
+│   │   ├── it.pak
+│   │   ├── ja.pak
+│   │   ├── kn.pak
+│   │   ├── ko.pak
+│   │   ├── lt.pak
+│   │   ├── lv.pak
+│   │   ├── ml.pak
+│   │   ├── mr.pak
+│   │   ├── ms.pak
+│   │   ├── nb.pak
+│   │   ├── nl.pak
+│   │   ├── pl.pak
+│   │   ├── pt-br.pak
+│   │   ├── pt-pt.pak
+│   │   ├── ro.pak
+│   │   ├── ru.pak
+│   │   ├── sk.pak
+│   │   ├── sl.pak
+│   │   ├── sr.pak
+│   │   ├── sv.pak
+│   │   ├── sw.pak
+│   │   ├── ta.pak
+│   │   ├── te.pak
+│   │   ├── th.pak
+│   │   ├── tr.pak
+│   │   ├── uk.pak
+│   │   ├── vi.pak
+│   │   ├── zh-cn.pak
+│   │   └── zh-tw.pak
+│   ├── localize_client.so
+│   ├── localize.dll
+│   ├── maplist_csgo.txt
+│   ├── materialsystem_client.so
+│   ├── materialsystem.dll
+│   ├── materialsystem.so
+│   ├── mdllib.dll
+│   ├── mss32.dll
+│   ├── mssdolby.flt
+│   ├── mssds3d.flt
+│   ├── mssdsp.flt
+│   ├── msseax.flt
+│   ├── mssmp3.asi
+│   ├── msssrs.flt
+│   ├── panorama.dll
+│   ├── panorama_text_pango.dll
+│   ├── panoramauiclient.dll
+│   ├── parsifal.dll
+│   ├── phonon.dll
+│   ├── prefabs
+│   │   ├── metrocop_assault.vmf
+│   │   ├── prefabs hl2
+│   │   │   ├── npc_metrocop_assault.vmf
+│   │   │   └── npc_soldier_assault.vmf
+│   │   └── soldier_assault.vmf
+│   ├── scenefilecache_client.so
+│   ├── scenefilecache.dll
+│   ├── scenefilecache.so
+│   ├── serverbrowser_client.so
+│   ├── serverbrowser.dll
+│   ├── serverplugin_empty.dll
+│   ├── shaderapidx9_client.so
+│   ├── shaderapidx9.dll
+│   ├── shaderapiempty.dll
+│   ├── shaderapiempty.so
+│   ├── sixense.dll
+│   ├── sixense_utils.dll
+│   ├── soundemittersystem_client.so
+│   ├── soundemittersystem.dll
+│   ├── soundemittersystem.so
+│   ├── soundsystem.dll
+│   ├── stdshader_dbg.dll
+│   ├── stdshader_dx9_client.so
+│   ├── stdshader_dx9.dll
+│   ├── steam_api.dll
+│   ├── steam_appid.txt
+│   ├── steamclient.dll
+│   ├── steamclient.so
+│   ├── steamerrorreporter
+│   ├── steamnetworkingsockets.dll
+│   ├── studiorender_client.so
+│   ├── studiorender.dll
+│   ├── studiorender.so
+│   ├── telemetry32c.dll
+│   ├── telemetry32.dll
+│   ├── texturecompile_dll.dll
+│   ├── tier0.dll
+│   ├── tier0_s.dll
+│   ├── trxtemplate.xml
+│   ├── unitlib.dll
+│   ├── unitlib.so
+│   ├── v8.dll
+│   ├── v8_libbase.dll
+│   ├── v8_libplatform.dll
+│   ├── v8_winxp
+│   │   ├── icui18n.dll
+│   │   ├── icuuc.dll
+│   │   ├── v8.dll
+│   │   ├── v8_libbase.dll
+│   │   └── v8_libplatform.dll
+│   ├── valve_avi_client.so
+│   ├── valve_avi.dll
+│   ├── vaudio_celt_client.so
+│   ├── vaudio_celt.dll
+│   ├── vaudio_miles_client.so
+│   ├── vaudio_miles.dll
+│   ├── vaudio_speex_client.so
+│   ├── vaudio_speex.dll
+│   ├── vgui2_client.so
+│   ├── vgui2.dll
+│   ├── vguimatsurface_client.so
+│   ├── vguimatsurface.dll
+│   ├── vidcfg.bin
+│   ├── video.dll
+│   ├── vphysics_client.so
+│   ├── vphysics.dll
+│   ├── vphysics.so
+│   ├── vscript_client.so
+│   ├── vscript.dll
+│   ├── vscript.so
+│   ├── vstdlib.dll
+│   ├── vstdlib_s.dll
+│   ├── vtex_dll.dll
+│   └── xinput1_3.dll
+├── chrome.pak
+├── csgo
+│   ├── addons
+│   │   ├── metamod
+│   │   │   ├── bin
+│   │   │   │   ├── linux64
+│   │   │   │   │   ├── metamod.2.blade.so
+│   │   │   │   │   ├── metamod.2.csgo.so
+│   │   │   │   │   └── server.so
+│   │   │   │   ├── metamod.2.bms.so
+│   │   │   │   ├── metamod.2.csgo.so
+│   │   │   │   ├── metamod.2.css.so
+│   │   │   │   ├── metamod.2.dods.so
+│   │   │   │   ├── metamod.2.doi.so
+│   │   │   │   ├── metamod.2.ep1.so
+│   │   │   │   ├── metamod.2.ep2.so
+│   │   │   │   ├── metamod.2.hl2dm.so
+│   │   │   │   ├── metamod.2.insurgency.so
+│   │   │   │   ├── metamod.2.l4d2.so
+│   │   │   │   ├── metamod.2.l4d.so
+│   │   │   │   ├── metamod.2.nd.so
+│   │   │   │   ├── metamod.2.sdk2013.so
+│   │   │   │   ├── metamod.2.tf2.so
+│   │   │   │   ├── server_i486.so
+│   │   │   │   └── server.so
+│   │   │   ├── metaplugins.ini
+│   │   │   ├── README.txt
+│   │   │   └── sourcemod.vdf
+│   │   ├── metamod.vdf
+│   │   └── sourcemod
+│   │       ├── bin
+│   │       │   ├── sourcemod.2.bms.so
+│   │       │   ├── sourcemod.2.csgo.so
+│   │       │   ├── sourcemod.2.css.so
+│   │       │   ├── sourcemod.2.dods.so
+│   │       │   ├── sourcemod.2.doi.so
+│   │       │   ├── sourcemod.2.ep1.so
+│   │       │   ├── sourcemod.2.ep2.so
+│   │       │   ├── sourcemod.2.hl2dm.so
+│   │       │   ├── sourcemod.2.insurgency.so
+│   │       │   ├── sourcemod.2.l4d2.so
+│   │       │   ├── sourcemod.2.l4d.so
+│   │       │   ├── sourcemod.2.nd.so
+│   │       │   ├── sourcemod.2.sdk2013.so
+│   │       │   ├── sourcemod.2.tf2.so
+│   │       │   ├── sourcemod.logic.so
+│   │       │   ├── sourcemod_mm_i486.so
+│   │       │   ├── sourcemod_mm.x64.so
+│   │       │   ├── sourcepawn.jit.x86.so
+│   │       │   └── x64
+│   │       │       ├── libsourcepawn.so
+│   │       │       ├── libsourcepawn.so.delete.later.old.file
+│   │       │       ├── sourcemod.2.blade.so
+│   │       │       ├── sourcemod.2.csgo.so
+│   │       │       ├── sourcemod.logic.so
+│   │       │       └── sourcepawn.vm.so
+│   │       ├── configs
+│   │       │   ├── admin_groups.cfg
+│   │       │   ├── admins.cfg
+│   │       │   ├── admins_simple.ini
+│   │       │   ├── banreasons.txt
+│   │       │   ├── core.cfg
+│   │       │   ├── corners-wards-cp_dustbowl.cfg
+│   │       │   ├── databases.cfg
+│   │       │   ├── languages.cfg
+│   │       │   ├── maplists.cfg
+│   │       │   ├── plugin_settings.cfg
+│   │       │   ├── spawn-config-cp_dustbowl.cfg
+│   │       │   ├── war3source.ini
+│   │       │   └── war3sourceMVM.ini
+│   │       ├── data
+│   │       │   └── sqlite
+│   │       │       ├── clientprefs-sqlite.sq3
+│   │       │       └── sourcemod.sq3
+│   │       ├── extensions
+│   │       │   ├── bintools.ext.so
+│   │       │   ├── clientprefs.ext.so
+│   │       │   ├── dbi.mysql.ext.so
+│   │       │   ├── dbi.pgsql.ext.so
+│   │       │   ├── dbi.sqlite.ext.so
+│   │       │   ├── dhooks.ext.so
+│   │       │   ├── game.cstrike.ext.2.csgo.so
+│   │       │   ├── game.cstrike.ext.2.css.so
+│   │       │   ├── game.tf2.ext.2.tf2.so
+│   │       │   ├── geoip.ext.so
+│   │       │   ├── regex.ext.so
+│   │       │   ├── sdkhooks.ext.2.bms.so
+│   │       │   ├── sdkhooks.ext.2.csgo.so
+│   │       │   ├── sdkhooks.ext.2.css.so
+│   │       │   ├── sdkhooks.ext.2.dods.so
+│   │       │   ├── sdkhooks.ext.2.doi.so
+│   │       │   ├── sdkhooks.ext.2.ep1.so
+│   │       │   ├── sdkhooks.ext.2.ep2.so
+│   │       │   ├── sdkhooks.ext.2.hl2dm.so
+│   │       │   ├── sdkhooks.ext.2.insurgency.so
+│   │       │   ├── sdkhooks.ext.2.l4d2.so
+│   │       │   ├── sdkhooks.ext.2.l4d.so
+│   │       │   ├── sdkhooks.ext.2.nd.so
+│   │       │   ├── sdkhooks.ext.2.sdk2013.so
+│   │       │   ├── sdkhooks.ext.2.tf2.so
+│   │       │   ├── sdktools.ext.2.bms.so
+│   │       │   ├── sdktools.ext.2.csgo.so
+│   │       │   ├── sdktools.ext.2.css.so
+│   │       │   ├── sdktools.ext.2.dods.so
+│   │       │   ├── sdktools.ext.2.doi.so
+│   │       │   ├── sdktools.ext.2.ep1.so
+│   │       │   ├── sdktools.ext.2.ep2.so
+│   │       │   ├── sdktools.ext.2.hl2dm.so
+│   │       │   ├── sdktools.ext.2.insurgency.so
+│   │       │   ├── sdktools.ext.2.l4d2.so
+│   │       │   ├── sdktools.ext.2.l4d.so
+│   │       │   ├── sdktools.ext.2.nd.so
+│   │       │   ├── sdktools.ext.2.sdk2013.so
+│   │       │   ├── sdktools.ext.2.tf2.so
+│   │       │   ├── socket.ext.so
+│   │       │   ├── steamtools.ext.2.ep2v.so
+│   │       │   ├── topmenus.ext.so
+│   │       │   ├── updater.ext.so
+│   │       │   ├── webternet.ext.so
+│   │       │   └── x64
+│   │       │       ├── bintools.ext.so
+│   │       │       ├── clientprefs.ext.so
+│   │       │       ├── dbi.mysql.ext.so
+│   │       │       ├── dbi.pgsql.ext.so
+│   │       │       ├── dbi.sqlite.ext.so
+│   │       │       ├── game.cstrike.ext.2.csgo.so
+│   │       │       ├── geoip.ext.so
+│   │       │       ├── regex.ext.so
+│   │       │       ├── sdkhooks.ext.2.blade.so
+│   │       │       ├── sdkhooks.ext.2.csgo.so
+│   │       │       ├── sdktools.ext.2.blade.so
+│   │       │       ├── sdktools.ext.2.csgo.so
+│   │       │       ├── topmenus.ext.so
+│   │       │       ├── updater.ext.so
+│   │       │       └── webternet.ext.so
+│   │       ├── gamedata
+│   │       │   ├── connect.games.txt
+│   │       │   ├── core.games
+│   │       │   │   ├── blocklist.plugins.txt
+│   │       │   │   ├── common.games.txt
+│   │       │   │   ├── engine.bgt.txt
+│   │       │   │   ├── engine.blade.txt
+│   │       │   │   ├── engine.bms.txt
+│   │       │   │   ├── engine.contagion.txt
+│   │       │   │   ├── engine.csgo.txt
+│   │       │   │   ├── engine.css.txt
+│   │       │   │   ├── engine.darkm.txt
+│   │       │   │   ├── engine.ep1.txt
+│   │       │   │   ├── engine.ep2.txt
+│   │       │   │   ├── engine.ep2valve.txt
+│   │       │   │   ├── engine.eye.txt
+│   │       │   │   ├── engine.insurgency.txt
+│   │       │   │   ├── engine.l4d2.txt
+│   │       │   │   ├── engine.l4d.txt
+│   │       │   │   ├── engine.sdk2013.txt
+│   │       │   │   ├── engine.swarm.txt
+│   │       │   │   ├── game.dinodday.txt
+│   │       │   │   └── master.games.txt
+│   │       │   ├── funcommands.games.txt
+│   │       │   ├── sdkhooks.games
+│   │       │   │   ├── common.games.txt
+│   │       │   │   ├── engine.blade.txt
+│   │       │   │   ├── engine.contagion.txt
+│   │       │   │   ├── engine.csgo.txt
+│   │       │   │   ├── engine.darkm.txt
+│   │       │   │   ├── engine.ep2v.txt
+│   │       │   │   ├── engine.insurgency.txt
+│   │       │   │   ├── engine.l4d.txt
+│   │       │   │   ├── game.ag2.txt
+│   │       │   │   ├── game.alienswarm.txt
+│   │       │   │   ├── game.aoc.txt
+│   │       │   │   ├── game.bms.txt
+│   │       │   │   ├── game.cspromod.txt
+│   │       │   │   ├── game.cstrike.txt
+│   │       │   │   ├── game.dinodday.txt
+│   │       │   │   ├── game.doi.txt
+│   │       │   │   ├── game.empires.txt
+│   │       │   │   ├── game.ff.txt
+│   │       │   │   ├── game.fof.txt
+│   │       │   │   ├── game.gesource.txt
+│   │       │   │   ├── game.hidden.txt
+│   │       │   │   ├── game.hl2ctf.txt
+│   │       │   │   ├── game.insurgency.txt
+│   │       │   │   ├── game.kz.txt
+│   │       │   │   ├── game.l4d2.txt
+│   │       │   │   ├── game.modularcombat.txt
+│   │       │   │   ├── game.neotokyo.txt
+│   │       │   │   ├── game.nmrih.txt
+│   │       │   │   ├── game.nucleardawn.txt
+│   │       │   │   ├── game.pvkii.txt
+│   │       │   │   ├── game.reactivedrop.txt
+│   │       │   │   ├── game.sgtls.txt
+│   │       │   │   ├── game.sourceforts.txt
+│   │       │   │   ├── game.synergy.txt
+│   │       │   │   ├── game.zm.txt
+│   │       │   │   ├── game.zpanic.txt
+│   │       │   │   └── master.games.txt
+│   │       │   ├── sdktools.games
+│   │       │   │   ├── common.games.txt
+│   │       │   │   ├── engine.bgt.txt
+│   │       │   │   ├── engine.blade.txt
+│   │       │   │   ├── engine.contagion.txt
+│   │       │   │   ├── engine.csgo.txt
+│   │       │   │   ├── engine.css.txt
+│   │       │   │   ├── engine.darkm.txt
+│   │       │   │   ├── engine.ep1.txt
+│   │       │   │   ├── engine.ep2.txt
+│   │       │   │   ├── engine.ep2valve.txt
+│   │       │   │   ├── engine.eye.txt
+│   │       │   │   ├── engine.insurgency.txt
+│   │       │   │   ├── engine.l4d2.txt
+│   │       │   │   ├── engine.l4d.txt
+│   │       │   │   ├── engine.sdk2013.txt
+│   │       │   │   ├── engine.swarm.txt
+│   │       │   │   ├── game.ag2.txt
+│   │       │   │   ├── game.alienswarm.txt
+│   │       │   │   ├── game.aoc.txt
+│   │       │   │   ├── game.bg2.txt
+│   │       │   │   ├── game.bms.txt
+│   │       │   │   ├── game.cspromod.txt
+│   │       │   │   ├── game.cstrike.txt
+│   │       │   │   ├── game.dinodday.txt
+│   │       │   │   ├── game.dod.txt
+│   │       │   │   ├── game.doi.txt
+│   │       │   │   ├── game.dystopia.txt
+│   │       │   │   ├── game.empires.txt
+│   │       │   │   ├── game.esmod.txt
+│   │       │   │   ├── game.fas.txt
+│   │       │   │   ├── game.ff.txt
+│   │       │   │   ├── game.fof.txt
+│   │       │   │   ├── game.gesource.txt
+│   │       │   │   ├── game.hidden.txt
+│   │       │   │   ├── game.hl2ctf.txt
+│   │       │   │   ├── game.hl2mp.txt
+│   │       │   │   ├── game.insurgency.txt
+│   │       │   │   ├── game.ios.txt
+│   │       │   │   ├── game.kz.txt
+│   │       │   │   ├── game.left4dead2.txt
+│   │       │   │   ├── game.modularcombat.txt
+│   │       │   │   ├── game.neotokyo.txt
+│   │       │   │   ├── game.nmrih.txt
+│   │       │   │   ├── game.nucleardawn.txt
+│   │       │   │   ├── game.obsidian.txt
+│   │       │   │   ├── game.pvkii.txt
+│   │       │   │   ├── game.reactivedrop.txt
+│   │       │   │   ├── game.rnlbeta.txt
+│   │       │   │   ├── game.ship.txt
+│   │       │   │   ├── game.sourceforts.txt
+│   │       │   │   ├── game.synergy.txt
+│   │       │   │   ├── game.tf.txt
+│   │       │   │   ├── game.zm.txt
+│   │       │   │   ├── game.zpanic.txt
+│   │       │   │   └── master.games.txt
+│   │       │   ├── sm-cstrike.games
+│   │       │   │   ├── game.csgo.txt
+│   │       │   │   ├── game.css.txt
+│   │       │   │   └── master.games.txt
+│   │       │   ├── sm-tf2.games.txt
+│   │       │   ├── tf2.attributes.txt
+│   │       │   └── war3source.games
+│   │       │       ├── game.tf.txt
+│   │       │       └── master.games.txt
+│   │       ├── GPLv2.txt
+│   │       ├── GPLv3.txt
+│   │       ├── LICENSE.txt
+│   │       ├── logs
+│   │       │   ├── download_control.log
+│   │       │   ├── errors_20230126.log
+│   │       │   ├── errors_20230127.log
+│   │       │   ├── errors_20230128.log
+│   │       │   ├── errors_20230130.log
+│   │       │   ├── errors_20230201.log
+│   │       │   ├── errors_20230202.log
+│   │       │   ├── L20230126.log
+│   │       │   ├── L20230127.log
+│   │       │   ├── L20230128.log
+│   │       │   ├── L20230130.log
+│   │       │   ├── L20230201.log
+│   │       │   ├── L20230202.log
+│   │       │   ├── war3sourceerrorlog.txt
+│   │       │   ├── war3sourcelog.txt
+│   │       │   └── war3sourcenoterrorlog.txt
+│   │       ├── plugins
+│   │       │   ├── admin-flatfile.smx
+│   │       │   ├── adminhelp.smx
+│   │       │   ├── adminmenu.smx
+│   │       │   ├── basebans.smx
+│   │       │   ├── basecommands.smx
+│   │       │   ├── Godmode.smx
+│   │       │   ├── ServerControl_PVP_ONLY.smx
+│   │       │   ├── UnicodeNameFilter.smx
+│   │       │   ├── War3Source_001_UndeadScourge.smx
+│   │       │   ├── War3Source_002_HumanAlliance.smx
+│   │       │   ├── War3Source_004_NightElf.smx
+│   │       │   ├── War3Source_009_CorruptedDisciple.smx
+│   │       │   ├── War3Source_010_SoulReaper.smx
+│   │       │   ├── War3Source_011_BloodHunter.smx
+│   │       │   ├── War3Source_012_Naix.smx
+│   │       │   ├── War3Source_013_SuccubusHunter.smx
+│   │       │   ├── War3Source_014_Chronos.smx
+│   │       │   ├── War3Source_015_Lich.smx
+│   │       │   ├── War3Source_016_SacredWarrior.smx
+│   │       │   ├── War3Source_017_Hammerstorm.smx
+│   │       │   ├── War3Source_019_DarkElf.smx
+│   │       │   ├── War3Source_020_Dragonborn.smx
+│   │       │   ├── War3Source_021_Fluttershy.smx
+│   │       │   ├── War3Source_022_Rarity.smx
+│   │       │   ├── War3Source_023_RainbowDash.smx
+│   │       │   ├── War3Source_028_Luna.smx
+│   │       │   ├── War3Source_057_LightBender.smx
+│   │       │   ├── War3Source_Addon_AdminConsole.smx
+│   │       │   ├── War3Source_Addon_AdminMenu.smx
+│   │       │   ├── War3Source_Addon_Auction_House.smx
+│   │       │   ├── War3Source_Addon_AutoDeposit.smx
+│   │       │   ├── War3Source_Addon_Client_Preferences.smx
+│   │       │   ├── War3Source_Addon_Full_Player_Information.smx
+│   │       │   ├── War3Source_Addon_LevelUpParticle.smx
+│   │       │   ├── War3Source_Addon_ShopItems2.smx
+│   │       │   ├── War3Source_Addon_ShopItems.smx
+│   │       │   └── War3Source.smx
+│   │       ├── scripting
+│   │       │   ├── compiled
+│   │       │   │   └── README.md
+│   │       │   ├── compile_for_github_action.sh
+│   │       │   ├── compile_war3source_only.sh
+│   │       │   ├── game_switcher_CSGO.sh
+│   │       │   ├── game_switcher_CSS.sh
+│   │       │   ├── game_switcher_FOF.sh
+│   │       │   ├── game_switcher_TF2_MVM.sh
+│   │       │   ├── game_switcher_TF2.sh
+│   │       │   ├── include
+│   │       │   │   ├── colors.inc
+│   │       │   │   ├── DiabloStocks.inc
+│   │       │   │   ├── GAME_SWITCHER
+│   │       │   │   │   ├── currentgame.inc
+│   │       │   │   │   └── github_actions
+│   │       │   │   │       ├── csgogame.inc
+│   │       │   │   │       ├── cssgame.inc
+│   │       │   │   │       ├── fofgame.inc
+│   │       │   │   │       ├── tf2game.inc
+│   │       │   │   │       └── tf2gameMVM.inc
+│   │       │   │   ├── morecolors.inc
+│   │       │   │   ├── smlib
+│   │       │   │   │   ├── arrays.inc
+│   │       │   │   │   ├── clients.inc
+│   │       │   │   │   ├── colors.inc
+│   │       │   │   │   ├── concommands.inc
+│   │       │   │   │   ├── convars.inc
+│   │       │   │   │   ├── crypt.inc
+│   │       │   │   │   ├── debug.inc
+│   │       │   │   │   ├── dynarrays.inc
+│   │       │   │   │   ├── edicts.inc
+│   │       │   │   │   ├── effects.inc
+│   │       │   │   │   ├── entities.inc
+│   │       │   │   │   ├── files.inc
+│   │       │   │   │   ├── game.inc
+│   │       │   │   │   ├── general.inc
+│   │       │   │   │   ├── math.inc
+│   │       │   │   │   ├── server.inc
+│   │       │   │   │   ├── sql.inc
+│   │       │   │   │   ├── strings.inc
+│   │       │   │   │   ├── teams.inc
+│   │       │   │   │   ├── vehicles.inc
+│   │       │   │   │   ├── weapons.inc
+│   │       │   │   │   └── world.inc
+│   │       │   │   ├── smlib.inc
+│   │       │   │   ├── steamIDconverter.inc
+│   │       │   │   ├── steamtools.inc
+│   │       │   │   ├── switchgamemode.inc
+│   │       │   │   ├── tf2attributes.inc
+│   │       │   │   ├── war3source.inc
+│   │       │   │   └── war3source_paused.inc
+│   │       │   ├── spcomp_1.9.0.6261
+│   │       │   ├── tf2attributes.sp
+│   │       │   ├── W3SIncs
+│   │       │   │   └── War3Source_Interface.inc
+│   │       │   ├── War3Source
+│   │       │   │   ├── include
+│   │       │   │   │   ├── revantools.inc
+│   │       │   │   │   ├── War3Soruce_CoolDown_Manager.inc
+│   │       │   │   │   ├── War3Soruce_Internal_Only_Stocks.inc
+│   │       │   │   │   ├── War3Source_Addon_Bank.inc
+│   │       │   │   │   ├── War3Source_Auction_House.inc
+│   │       │   │   │   ├── War3Source_Aura.inc
+│   │       │   │   │   ├── War3Source_Buffs.inc
+│   │       │   │   │   ├── War3Source_Casting.inc
+│   │       │   │   │   ├── War3Source_Constants.inc
+│   │       │   │   │   ├── War3Source_Damage.inc
+│   │       │   │   │   ├── War3Source_Effects.inc
+│   │       │   │   │   ├── War3Source_Engine_Download_Control.inc
+│   │       │   │   │   ├── War3Source_Engine_SkillsClass.inc
+│   │       │   │   │   ├── War3Source_Engine_Teleport_To_Teleporter.inc
+│   │       │   │   │   ├── War3Source_Health.inc
+│   │       │   │   │   ├── War3Source_Logging.inc
+│   │       │   │   │   ├── War3Source_Messages.inc
+│   │       │   │   │   ├── War3Source_Notifications.inc
+│   │       │   │   │   ├── War3Source_OnW3HealthPickup.inc
+│   │       │   │   │   ├── War3Source_OnW3SupplyLocker.inc
+│   │       │   │   │   ├── War3Source_PlayerProp.inc
+│   │       │   │   │   ├── War3Source_Races.inc
+│   │       │   │   │   ├── War3Source_ShopItems2.inc
+│   │       │   │   │   ├── War3Source_ShopItems.inc
+│   │       │   │   │   ├── War3Source_Shopmenu3.inc
+│   │       │   │   │   ├── War3Source_SkillEffects.inc
+│   │       │   │   │   ├── War3Source_SQL.inc
+│   │       │   │   │   ├── War3Source_stocks_misc.inc
+│   │       │   │   │   ├── War3Source_stocks_precache.inc
+│   │       │   │   │   ├── War3Source_Variables.inc
+│   │       │   │   │   ├── War3Source_Version_Info.inc
+│   │       │   │   │   ├── War3Source_WardChecking.inc
+│   │       │   │   │   ├── War3Source_Wards.inc
+│   │       │   │   │   ├── War3Source_WCX_Engine_Teleport.inc
+│   │       │   │   │   └── War3Source_XP_Gold.inc
+│   │       │   │   ├── War3Source_000_Engine_DatabaseConnect.sp
+│   │       │   │   ├── War3Source_000_Engine_Hint.sp
+│   │       │   │   ├── War3Source_000_Engine_Log.sp
+│   │       │   │   ├── War3Source_000_Engine_Misc.sp
+│   │       │   │   ├── War3Source_001_Clients.sp
+│   │       │   │   ├── War3Source_001_Configuration.sp
+│   │       │   │   ├── War3Source_001_Engine_InitForwards.sp
+│   │       │   │   ├── War3Source_001_Engine_InitNatives.sp
+│   │       │   │   ├── War3Source_001_GameEvents.sp
+│   │       │   │   ├── War3Source_001_OnAddSound.sp
+│   │       │   │   ├── War3Source_001_OnGameFrame.sp
+│   │       │   │   ├── War3Source_001_OnMapEnd.sp
+│   │       │   │   ├── War3Source_001_OnMapStart.sp
+│   │       │   │   ├── War3Source_001_OnPlayerRunCmd.sp
+│   │       │   │   ├── War3Source_001_OnPluginEnd.sp
+│   │       │   │   ├── War3Source_001_OnPluginStart.sp
+│   │       │   │   ├── War3Source_001_OnRaceChanged.sp
+│   │       │   │   ├── War3Source_001_OnSkillLevelChanged.sp
+│   │       │   │   ├── War3Source_001_OnSkinChange.sp
+│   │       │   │   ├── War3Source_001_OnW3Denyable.sp
+│   │       │   │   ├── War3Source_001_OnW3TakeDmgAllPre.sp
+│   │       │   │   ├── War3Source_001_OnWar3Event.sp
+│   │       │   │   ├── War3Source_002_OnW3HealthPickup.sp
+│   │       │   │   ├── War3Source_002_OnW3SupplyLocker.sp
+│   │       │   │   ├── War3Source_003_RegisterPrivateForwards.sp
+│   │       │   │   ├── War3Source_Engine_Aura.sp
+│   │       │   │   ├── War3Source_Engine_Bank.sp
+│   │       │   │   ├── War3Source_Engine_BotControl.sp
+│   │       │   │   ├── War3Source_Engine_BuffHelper.sp
+│   │       │   │   ├── War3Source_Engine_BuffMaxHP.sp
+│   │       │   │   ├── War3Source_Engine_BuffSpeedGravGlow.sp
+│   │       │   │   ├── War3Source_Engine_BuffSystem.sp
+│   │       │   │   ├── War3Source_Engine_Casting.sp
+│   │       │   │   ├── War3Source_Engine_CommandHook.sp
+│   │       │   │   ├── War3Source_Engine_CooldownMgr.sp
+│   │       │   │   ├── War3Source_Engine_CSGO_Radar.sp
+│   │       │   │   ├── War3Source_Engine_Cyborg.sp
+│   │       │   │   ├── War3Source_Engine_DamageSystem.sp
+│   │       │   │   ├── War3Source_Engine_DatabaseSaveXP.sp
+│   │       │   │   ├── War3Source_Engine_DatabaseTop100.sp
+│   │       │   │   ├── War3Source_Engine_DeciSecondLoop_Timer.sp
+│   │       │   │   ├── War3Source_Engine_Deny.sp
+│   │       │   │   ├── War3Source_Engine_Dependency.sp
+│   │       │   │   ├── War3Source_Engine_Download_Control.sp
+│   │       │   │   ├── War3Source_Engine_Easy_Buff.sp
+│   │       │   │   ├── War3Source_Engine_Events.sp
+│   │       │   │   ├── War3Source_Engine_GameData.sp
+│   │       │   │   ├── War3Source_Engine_HelpMenu.sp
+│   │       │   │   ├── War3Source_Engine_ItemClass2.sp
+│   │       │   │   ├── War3Source_Engine_ItemClass3.sp
+│   │       │   │   ├── War3Source_Engine_ItemClass.sp
+│   │       │   │   ├── War3Source_Engine_ItemDatabase3.sp
+│   │       │   │   ├── War3Source_Engine_ItemOwnership2.sp
+│   │       │   │   ├── War3Source_Engine_ItemOwnership3.sp
+│   │       │   │   ├── War3Source_Engine_ItemOwnership.sp
+│   │       │   │   ├── War3Source_Engine_MenuChangerace.sp
+│   │       │   │   ├── War3Source_Engine_MenuItemsinfo2.sp
+│   │       │   │   ├── War3Source_Engine_MenuItemsinfo3.sp
+│   │       │   │   ├── War3Source_Engine_MenuItemsinfo.sp
+│   │       │   │   ├── War3Source_Engine_MenuRacePlayerinfo.sp
+│   │       │   │   ├── War3Source_Engine_MenuShopmenu2.sp
+│   │       │   │   ├── War3Source_Engine_MenuShopmenu3.sp
+│   │       │   │   ├── War3Source_Engine_MenuShopmenu.sp
+│   │       │   │   ├── War3Source_Engine_MenuSpendskills.sp
+│   │       │   │   ├── War3Source_Engine_MenuWar3Menu.sp
+│   │       │   │   ├── War3Source_Engine_Messages.sp
+│   │       │   │   ├── War3Source_Engine_Money_Timer.sp
+│   │       │   │   ├── War3Source_Engine_NewPlayers.sp
+│   │       │   │   ├── War3Source_Engine_Notifications.sp
+│   │       │   │   ├── War3Source_Engine_PlayerClass.sp
+│   │       │   │   ├── War3Source_Engine_PlayerCollision.sp
+│   │       │   │   ├── War3Source_Engine_PlayerDeathWeapons.sp
+│   │       │   │   ├── War3Source_Engine_PlayerLevelbank.sp
+│   │       │   │   ├── War3Source_Engine_PlayerTrace.sp
+│   │       │   │   ├── War3Source_Engine_RaceClass.sp
+│   │       │   │   ├── War3Source_Engine_Race_KDR.sp
+│   │       │   │   ├── War3Source_Engine_RaceRestrictions.sp
+│   │       │   │   ├── War3Source_Engine_Regen.sp
+│   │       │   │   ├── War3Source_Engine_ShowMOTD.sp
+│   │       │   │   ├── War3Source_Engine_SkillEffects.sp
+│   │       │   │   ├── War3Source_Engine_SkillsClass.sp
+│   │       │   │   ├── War3Source_Engine_SteamTools.sp
+│   │       │   │   ├── War3Source_Engine_TrieKeyValue.sp
+│   │       │   │   ├── War3Source_Engine_Wards_Checking.sp
+│   │       │   │   ├── War3Source_Engine_Wards_Engine_Behavior.sp
+│   │       │   │   ├── War3Source_Engine_Wards_Engine.sp
+│   │       │   │   ├── War3Source_Engine_Wards_Wards.sp
+│   │       │   │   ├── War3Source_Engine_WCX_Engine_Bash.sp
+│   │       │   │   ├── War3Source_Engine_WCX_Engine_Crit.sp
+│   │       │   │   ├── War3Source_Engine_WCX_Engine_Dodge.sp
+│   │       │   │   ├── War3Source_Engine_WCX_Engine_Skills.sp
+│   │       │   │   ├── War3Source_Engine_WCX_Engine_Teleport.sp
+│   │       │   │   ├── War3Source_Engine_WCX_Engine_Vampire.sp
+│   │       │   │   ├── War3Source_Engine_Weapon.sp
+│   │       │   │   ├── War3Source_Engine_XPGold.sp
+│   │       │   │   └── War3Source_Engine_XP_Platinum.sp
+│   │       │   ├── War3Source_0000_SkillsRaceSwapTest_OPT.sp
+│   │       │   ├── War3Source_001_UndeadScourge.sp
+│   │       │   ├── War3Source_002_HumanAlliance.sp
+│   │       │   ├── War3Source_004_NightElf.sp
+│   │       │   ├── War3Source_005_BloodMage_TF2.sp
+│   │       │   ├── War3Source_009_CorruptedDisciple.sp
+│   │       │   ├── War3Source_010_SoulReaper.sp
+│   │       │   ├── War3Source_011_BloodHunter.sp
+│   │       │   ├── War3Source_012_Naix.sp
+│   │       │   ├── War3Source_013_SuccubusHunter.sp
+│   │       │   ├── War3Source_014_Chronos.sp
+│   │       │   ├── War3Source_015_Lich.sp
+│   │       │   ├── War3Source_016_SacredWarrior.sp
+│   │       │   ├── War3Source_017_Hammerstorm.sp
+│   │       │   ├── War3Source_018_Scout.sp
+│   │       │   ├── War3Source_019_DarkElf.sp
+│   │       │   ├── War3Source_020_Dragonborn.sp
+│   │       │   ├── War3Source_021_Fluttershy.sp
+│   │       │   ├── War3Source_022_Rarity.sp
+│   │       │   ├── War3Source_023_RainbowDash.sp
+│   │       │   ├── War3Source_028_Luna.sp
+│   │       │   ├── War3Source_051_Frogger.sp
+│   │       │   ├── War3Source_057_LightBender.sp
+│   │       │   ├── War3Source_064_ShadowPaladin.sp
+│   │       │   ├── War3Source_066_Soul_Medic_TF2.sp
+│   │       │   ├── War3Source_Addon_AdminConsole.sp
+│   │       │   ├── War3Source_Addon_AdminMenu.sp
+│   │       │   ├── War3Source_Addon_Auction_House.sp
+│   │       │   ├── War3Source_Addon_Client_AimTarget_Information.sp
+│   │       │   ├── War3Source_Addon_Client_Preferences.sp
+│   │       │   ├── War3Source_Addon_Full_Player_Information.sp
+│   │       │   ├── War3Source_Addon_Hud_Info.sp
+│   │       │   ├── War3Source_Addon_LevelUpParticle.sp
+│   │       │   ├── War3Source_Addon_ShopItems2.sp
+│   │       │   ├── War3Source_Addon_ShopItems.sp
+│   │       │   ├── War3Source_Engine_Teleport_To_Teleporter.sp
+│   │       │   └── War3Source.sp
+│   │       └── translations
+│   │           ├── adminhelp.phrases.txt
+│   │           ├── adminmenu.phrases.txt
+│   │           ├── afk_manager.phrases.txt
+│   │           ├── antiflood.phrases.txt
+│   │           ├── antipingmask.phrases.txt
+│   │           ├── ar
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── basebans.phrases.txt
+│   │           ├── basecomm.phrases.txt
+│   │           ├── basetriggers.phrases.txt
+│   │           ├── basevotes.phrases.txt
+│   │           ├── bg
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── chi
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── clientprefs.phrases.txt
+│   │           ├── common.phrases.txt
+│   │           ├── core.phrases.txt
+│   │           ├── cze
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── da
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── de
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── el
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── es
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── extended_advertisements.phrases.txt
+│   │           ├── extendedcomm.phrases.txt
+│   │           ├── fi
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── fr
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── funcommands.phrases.txt
+│   │           ├── funvotes.phrases.txt
+│   │           ├── gscramble.phrases.txt
+│   │           ├── he
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── hu
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── hunted.phrases.txt
+│   │           ├── immunityreserveslots.phrases.txt
+│   │           ├── it
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── jp
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── ko
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── lt
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── lv
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── mapchooser.phrases.txt
+│   │           ├── map-decals.phrases.txt
+│   │           ├── maprate.phrases.txt
+│   │           ├── nextmap.phrases.txt
+│   │           ├── nl
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── no
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── nominations.phrases.txt
+│   │           ├── pl
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── playercommands.phrases.txt
+│   │           ├── plugin.basecommands.txt
+│   │           ├── plugin.quakesounds.txt
+│   │           ├── pt
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── pt_p
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── reservedslots.phrases.txt
+│   │           ├── ro
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── rockthevote.phrases.txt
+│   │           ├── ru
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── backpack-tf.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   ├── sqladmins.phrases.txt
+│   │           │   ├── w3s.addon.botcontrol.phrases.txt
+│   │           │   ├── w3s.addon.levelupparticle.phrases.txt
+│   │           │   ├── w3s.addon.useyourgold.phrases.txt
+│   │           │   ├── w3s._common.phrases.txt
+│   │           │   ├── w3s._common.phrases.txt.bak
+│   │           │   ├── w3s.item2.fbracer.phrases.txt
+│   │           │   ├── w3s.item2.lifetube.phrases.txt
+│   │           │   ├── w3s.item2.mvmcashregen.phrases.txt
+│   │           │   ├── w3s.item2.posthaste.phrases.txt
+│   │           │   ├── w3s.item2.sbracelt.phrases.txt
+│   │           │   ├── w3s.item2.trinket.phrases.txt
+│   │           │   ├── w3s.item.antiward.phrases.txt
+│   │           │   ├── w3s.item.boot.phrases.txt
+│   │           │   ├── w3s.item.claw.phrases.txt
+│   │           │   ├── w3s.item.cloak.phrases.txt
+│   │           │   ├── w3s.item.courage.phrases.txt
+│   │           │   ├── w3s.item.fireorb.phrases.txt
+│   │           │   ├── w3s.item.helm.phrases.txt
+│   │           │   ├── w3s.item.hope.phrases.txt
+│   │           │   ├── w3s.item.lace.phrases.txt
+│   │           │   ├── w3s.item.mask.phrases.txt
+│   │           │   ├── w3s.item.orb.phrases.txt
+│   │           │   ├── w3s.item.ring.phrases.txt
+│   │           │   ├── w3s.item._scroll.phrases.txt
+│   │           │   ├── w3s.item.shield.phrases.txt
+│   │           │   ├── w3s.item.sock.phrases.txt
+│   │           │   ├── w3s.item.tome.phrases.txt
+│   │           │   ├── w3s.item.uberme.phrases.txt
+│   │           │   ├── w3s.race.undead.phrases.txt
+│   │           │   └── w3s.shopmenu2.phrases.txt
+│   │           ├── serverhop.phrases.txt
+│   │           ├── sh._common.phrases.txt
+│   │           ├── sk
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── smac.phrases.txt
+│   │           ├── sounds.phrases.txt
+│   │           ├── sourcebans.phrases.txt
+│   │           ├── sqladmins.phrases.txt
+│   │           ├── sv
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── smac.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── th
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── tr
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── slapslay.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── tradechat.phrases.txt
+│   │           ├── ua
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── ultimate-mapchooser-adminmenu.phrases.txt
+│   │           ├── ultimate-mapchooser.phrases.txt
+│   │           ├── vi
+│   │           │   ├── adminhelp.phrases.txt
+│   │           │   ├── adminmenu.phrases.txt
+│   │           │   ├── antiflood.phrases.txt
+│   │           │   ├── basebans.phrases.txt
+│   │           │   ├── basecomm.phrases.txt
+│   │           │   ├── basetriggers.phrases.txt
+│   │           │   ├── basevotes.phrases.txt
+│   │           │   ├── clientprefs.phrases.txt
+│   │           │   ├── common.phrases.txt
+│   │           │   ├── core.phrases.txt
+│   │           │   ├── funcommands.phrases.txt
+│   │           │   ├── funvotes.phrases.txt
+│   │           │   ├── mapchooser.phrases.txt
+│   │           │   ├── nextmap.phrases.txt
+│   │           │   ├── nominations.phrases.txt
+│   │           │   ├── playercommands.phrases.txt
+│   │           │   ├── plugin.basecommands.txt
+│   │           │   ├── reservedslots.phrases.txt
+│   │           │   ├── rockthevote.phrases.txt
+│   │           │   ├── sounds.phrases.txt
+│   │           │   └── sqladmins.phrases.txt
+│   │           ├── votescramble.phrases.txt
+│   │           ├── w3s.addon.botcontrol.phrases.txt
+│   │           ├── w3s.addon.clanbonusxp.phrases.txt
+│   │           ├── w3s.addon.dropitems.phrases.txt
+│   │           ├── w3s.addon.goldbets.phrases.txt
+│   │           ├── w3s.addon.levelupparticle.phrases.txt
+│   │           ├── w3s.addon.nospysuicide.phrases.txt
+│   │           ├── w3s.addon.useyourgold.phrases.txt
+│   │           ├── w3s._common.phrases.txt
+│   │           ├── w3s.engine.menushopmenu.txt
+│   │           ├── w3s.engine.menushopmenu.txt.bak2
+│   │           ├── w3s.item2.fbracer.phrases.txt
+│   │           ├── w3s.item2.lifetube.phrases.txt
+│   │           ├── w3s.item2.mvmcashregen.phrases.txt
+│   │           ├── w3s.item2.posthaste.phrases.txt
+│   │           ├── w3s.item2.sbracelt.phrases.txt
+│   │           ├── w3s.item2.snakebracelet.phrases.txt
+│   │           ├── w3s.item2.trinket.phrases.txt
+│   │           ├── w3s.item.ankh.phrases.txt
+│   │           ├── w3s.item.antiward.phrases.txt
+│   │           ├── w3s.item.boot.phrases.txt
+│   │           ├── w3s.item.claw.phrases.txt
+│   │           ├── w3s.item.cloak.phrases.txt
+│   │           ├── w3s.item.courage.phrases.txt
+│   │           ├── w3s.item.fireorb.phrases.txt
+│   │           ├── w3s.item.glove.phrases.txt
+│   │           ├── w3s.item.health.phrases.txt
+│   │           ├── w3s.item.helm.phrases.txt
+│   │           ├── w3s.item.hope.phrases.txt
+│   │           ├── w3s.item.lace.phrases.txt
+│   │           ├── w3s.item.mask.phrases.txt
+│   │           ├── w3s.item.mole.phrases.txt
+│   │           ├── w3s.item.orb.phrases.txt
+│   │           ├── w3s.item.ring.phrases.txt
+│   │           ├── w3s.item._scroll.phrases.txt
+│   │           ├── w3s.item.shield.phrases.txt
+│   │           ├── w3s.item.sock.phrases.txt
+│   │           ├── w3s.item.tome.phrases.txt
+│   │           ├── w3s.item.uberme.phrases.txt
+│   │           ├── w3s.levelbank.phrases.txt
+│   │           ├── w3s.race.bh.phrases.txt
+│   │           ├── w3s.race.bloodlord.phrases.txt
+│   │           ├── w3s.race.cd.phrases.txt
+│   │           ├── w3s.race.chronos.phrases.txt
+│   │           ├── w3s.race.crypt.phrases.txt
+│   │           ├── w3s.race.darkelf_o.phrases.txt
+│   │           ├── w3s.race.dragonborn_o.phrases.txt
+│   │           ├── w3s.race.fluttershy.phrases.txt
+│   │           ├── w3s.race.hammerstorm.phrases.txt
+│   │           ├── w3s.race.humanally.phrases - Copy.txt
+│   │           ├── w3s.race.humanally.phrases.txt
+│   │           ├── w3s.race.human.phrases.txt
+│   │           ├── w3s.race.hunter.phrases.txt
+│   │           ├── w3s.race.lich_o.phrases.txt
+│   │           ├── w3s.race.luna.phrases.txt
+│   │           ├── w3s.race.mage.phrases.txt
+│   │           ├── w3s.race.naix.phrases.txt
+│   │           ├── w3s.race.nightelf.phrases.txt
+│   │           ├── w3s.race.orc.phrases.txt
+│   │           ├── w3s.race.rarity.phrases.txt
+│   │           ├── w3s.race.sacredw.phrases.txt
+│   │           ├── w3s.race.sacredw.phrases.txt~
+│   │           ├── w3s.race.scout_o.phrases.txt
+│   │           ├── w3s.race.sr.phrases.txt
+│   │           ├── w3s.race.succubus.phrases.txt
+│   │           ├── w3s.race.succubus.phrases.txt~
+│   │           ├── w3s.race.transorcerer.phrases.txt
+│   │           ├── w3s.race.undead.phrases.txt
+│   │           ├── w3s.race.warden.phrases.txt
+│   │           ├── w3s.race.warden.phrases.txt~
+│   │           ├── w3s.shopmenu2.phrases.txt
+│   │           ├── win-panel-ff.phrases.txt
+│   │           └── zho
+│   │               ├── adminhelp.phrases.txt
+│   │               ├── adminmenu.phrases.txt
+│   │               ├── antiflood.phrases.txt
+│   │               ├── basebans.phrases.txt
+│   │               ├── basecomm.phrases.txt
+│   │               ├── basetriggers.phrases.txt
+│   │               ├── basevotes.phrases.txt
+│   │               ├── clientprefs.phrases.txt
+│   │               ├── common.phrases.txt
+│   │               ├── core.phrases.txt
+│   │               ├── funcommands.phrases.txt
+│   │               ├── funvotes.phrases.txt
+│   │               ├── mapchooser.phrases.txt
+│   │               ├── nextmap.phrases.txt
+│   │               ├── nominations.phrases.txt
+│   │               ├── playercommands.phrases.txt
+│   │               ├── plugin.basecommands.txt
+│   │               ├── reservedslots.phrases.txt
+│   │               ├── rockthevote.phrases.txt
+│   │               ├── sounds.phrases.txt
+│   │               └── sqladmins.phrases.txt
+│   ├── autobuy.txt
+│   ├── backup_round00.txt
+│   ├── backup_round01.txt
+│   ├── backup_round02.txt
+│   ├── backup_round03.txt
+│   ├── backup_round04.txt
+│   ├── backup_round05.txt
+│   ├── backup_round06.txt
+│   ├── backup_round07.txt
+│   ├── backup_round08.txt
+│   ├── backup_round09.txt
+│   ├── backup_round10.txt
+│   ├── backup_round11.txt
+│   ├── backup_round12.txt
+│   ├── backup_round13.txt
+│   ├── bin
+│   │   ├── client_client.so
+│   │   ├── client.dll
+│   │   ├── client_panorama.dll
+│   │   ├── linux64
+│   │   │   ├── client_client.so
+│   │   │   ├── client_panorama_client.so
+│   │   │   ├── matchmaking_client.so
+│   │   │   ├── matchmaking_ds_client.so
+│   │   │   ├── matchmaking_ds.so
+│   │   │   └── server_client.so
+│   │   ├── matchmaking_client.so
+│   │   ├── matchmaking.dll
+│   │   ├── matchmaking_ds_client.so
+│   │   ├── matchmaking_ds.dll
+│   │   ├── matchmaking_ds.so
+│   │   ├── server_client.so
+│   │   ├── server.dll
+│   │   ├── server_i486.so
+│   │   └── server.so
+│   ├── botchatter.db
+│   ├── botprofilecoop.db
+│   ├── botprofile.db
+│   ├── bspconvar_whitelist.txt
+│   ├── cfg
+│   │   ├── ai.cfg
+│   │   ├── buypresetsdefault_ct.vdf
+│   │   ├── buypresetsdefault_ter.vdf
+│   │   ├── config.360.cfg
+│   │   ├── config_default.cfg
+│   │   ├── controller.360.cfg
+│   │   ├── controller_accelerated_hp.cfg
+│   │   ├── controller.cfg
+│   │   ├── controller_config
+│   │   │   ├── ps4_controller_config.vdf
+│   │   │   ├── steamcontroller_config.vdf
+│   │   │   ├── steam_deck_controller_config.vdf
+│   │   │   └── steam_input_manifest.vdf
+│   │   ├── controller.vdf
+│   │   ├── coop
+│   │   │   └── bot_waves_rush_a.cfg
+│   │   ├── cpu_level_0_pc.ekv
+│   │   ├── cpu_level_0_pc_ss.ekv
+│   │   ├── cpu_level_1_pc.ekv
+│   │   ├── cpu_level_1_pc_ss.ekv
+│   │   ├── cpu_level_2_pc.ekv
+│   │   ├── cpu_level_2_pc_ss.ekv
+│   │   ├── default.cfg
+│   │   ├── entity.cfg
+│   │   ├── game360.cfg
+│   │   ├── game.cfg
+│   │   ├── gamemode_armsrace.cfg
+│   │   ├── gamemode_casual.cfg
+│   │   ├── gamemode_competitive2v2.cfg
+│   │   ├── gamemode_competitive2v2_offline.cfg
+│   │   ├── gamemode_competitive.cfg
+│   │   ├── gamemode_competitive_offline.cfg
+│   │   ├── gamemode_competitive_short.cfg
+│   │   ├── gamemode_cooperative.cfg
+│   │   ├── gamemode_coopmission.cfg
+│   │   ├── gamemode_custom.cfg
+│   │   ├── gamemode_deathmatch.cfg
+│   │   ├── gamemode_deathmatch_short.cfg
+│   │   ├── gamemode_deathmatch_tmm.cfg
+│   │   ├── gamemode_demolition.cfg
+│   │   ├── gamemode_dm_freeforall.cfg
+│   │   ├── gamemode_retakecasual.cfg
+│   │   ├── gamemode_survival.cfg
+│   │   ├── gamemode_teamdeathmatch.cfg
+│   │   ├── gamemode_training.cfg
+│   │   ├── gameps3.cfg
+│   │   ├── give_all_items.cfg
+│   │   ├── gpu_level_0_pc.ekv
+│   │   ├── gpu_level_1_pc.ekv
+│   │   ├── gpu_level_2_pc.ekv
+│   │   ├── gpu_level_3_pc.ekv
+│   │   ├── gpu_mem_level_0_pc.ekv
+│   │   ├── gpu_mem_level_1_pc.ekv
+│   │   ├── gpu_mem_level_2_pc.ekv
+│   │   ├── lab.cfg
+│   │   ├── listenserver.cfg
+│   │   ├── map_edit.cfg
+│   │   ├── mem_level_0_pc.ekv
+│   │   ├── mem_level_1_pc.ekv
+│   │   ├── mem_level_2_pc.ekv
+│   │   ├── moddefaults_mac.txt
+│   │   ├── moddefaults.txt
+│   │   ├── modsettings.cfg
+│   │   ├── motd.txt
+│   │   ├── nav_bindings.cfg
+│   │   ├── navedit.cfg
+│   │   ├── op08_bloodletter.cfg
+│   │   ├── op08_bounty_hunter.cfg
+│   │   ├── op08_flying_scoutsman.cfg
+│   │   ├── op08_headshots.cfg
+│   │   ├── op08_heavy_assault_suit.cfg
+│   │   ├── op08_hunter_gatherers.cfg
+│   │   ├── op08_stab_stab_zap.cfg
+│   │   ├── op08_team_deathmatch.cfg
+│   │   ├── op08_trigger_discipline.cfg
+│   │   ├── op08_weapons_expert.cfg
+│   │   ├── random_client_names.vdf
+│   │   ├── render_radar.cfg
+│   │   ├── server.cfg
+│   │   ├── settings_default.scr
+│   │   ├── sfm_defaultanimationgroups.txt
+│   │   ├── start.cfg
+│   │   ├── steering_wheel.cfg
+│   │   ├── survival
+│   │   │   └── survival_config.kv3
+│   │   ├── test.cfg
+│   │   ├── thirdperson.cfg
+│   │   ├── thirdperson_joy360.cfg
+│   │   ├── thirdperson_keypad.cfg
+│   │   ├── thirdperson_mayamode.cfg
+│   │   ├── undo360controller.cfg
+│   │   ├── user_default.scr
+│   │   ├── valve.rc
+│   │   ├── war3source.cfg
+│   │   ├── war3source_csgo.cfg
+│   │   ├── war3sourcePVP.cfg
+│   │   └── war3source_tf2.cfg
+│   ├── CHANGELOG.md
+│   ├── csgo-war3evo-plugins.zip
+│   ├── demo_polish_settings.cfg
+│   ├── dxsupport_override.cfg
+│   ├── expressions
+│   │   ├── expressions.vfe
+│   │   ├── phonemes_strong.vfe
+│   │   ├── phonemes.vfe
+│   │   ├── phonemes_weak.vfe
+│   │   ├── randomalert.vfe
+│   │   └── random.vfe
+│   ├── gameinfo_srgb.txt
+│   ├── gameinfo.txt
+│   ├── gamemodes_server.txt.example
+│   ├── gamemodes.txt
+│   ├── gamerulescvars.txt.example
+│   ├── leaderboardsconfig.txt
+│   ├── LICENSE
+│   ├── lights.rad
+│   ├── loadouts.txt
+│   ├── logs
+│   │   ├── L000_000_000_000_0_202301261441_000.log
+│   │   ├── L000_000_000_000_0_202301261441_001.log
+│   │   ├── L000_000_000_000_0_202301261503_000.log
+│   │   ├── L000_000_000_000_0_202301261504_000.log
+│   │   ├── L000_000_000_000_0_202301261504_001.log
+│   │   ├── L000_000_000_000_0_202301261520_000.log
+│   │   ├── L000_000_000_000_0_202301261520_001.log
+│   │   ├── L000_000_000_000_0_202301261523_000.log
+│   │   ├── L000_000_000_000_0_202301261542_000.log
+│   │   ├── L000_000_000_000_0_202301270728_000.log
+│   │   ├── L000_000_000_000_0_202301270735_000.log
+│   │   ├── L000_000_000_000_0_202301270748_000.log
+│   │   ├── L000_000_000_000_0_202301270753_000.log
+│   │   ├── L000_000_000_000_0_202301270755_000.log
+│   │   ├── L000_000_000_000_0_202301270758_000.log
+│   │   ├── L000_000_000_000_0_202301270931_000.log
+│   │   ├── L000_000_000_000_0_202301270939_000.log
+│   │   ├── L000_000_000_000_0_202301271119_000.log
+│   │   ├── L000_000_000_000_0_202301271134_000.log
+│   │   ├── L000_000_000_000_0_202301301735_000.log
+│   │   ├── L000_000_000_000_0_202301301736_000.log
+│   │   ├── L107_191_126_014_27015_202301261441_000.log
+│   │   ├── L107_191_126_014_27015_202301261441_001.log
+│   │   ├── L107_191_126_014_27015_202301261503_000.log
+│   │   ├── L107_191_126_014_27015_202301261503_001.log
+│   │   ├── L107_191_126_014_27015_202301261504_000.log
+│   │   ├── L107_191_126_014_27015_202301261504_001.log
+│   │   ├── L107_191_126_014_27015_202301261504_002.log
+│   │   ├── L107_191_126_014_27015_202301261518_000.log
+│   │   ├── L107_191_126_014_27015_202301261520_000.log
+│   │   ├── L107_191_126_014_27015_202301261520_001.log
+│   │   ├── L107_191_126_014_27015_202301261520_002.log
+│   │   ├── L107_191_126_014_27015_202301261522_000.log
+│   │   ├── L107_191_126_014_27015_202301261523_000.log
+│   │   ├── L107_191_126_014_27015_202301261523_001.log
+│   │   ├── L107_191_126_014_27015_202301261542_000.log
+│   │   ├── L107_191_126_014_27015_202301261542_001.log
+│   │   ├── L107_191_126_014_27015_202301261602_000.log
+│   │   ├── L107_191_126_014_27015_202301261602_001.log
+│   │   ├── L107_191_126_014_27015_202301261726_000.log
+│   │   ├── L107_191_126_014_27015_202301261726_001.log
+│   │   ├── L107_191_126_014_27015_202301270720_000.log
+│   │   ├── L107_191_126_014_27015_202301270720_001.log
+│   │   ├── L107_191_126_014_27015_202301270728_000.log
+│   │   ├── L107_191_126_014_27015_202301270728_001.log
+│   │   ├── L107_191_126_014_27015_202301270728_002.log
+│   │   ├── L107_191_126_014_27015_202301270728_003.log
+│   │   ├── L107_191_126_014_27015_202301270733_000.log
+│   │   ├── L107_191_126_014_27015_202301270733_001.log
+│   │   ├── L107_191_126_014_27015_202301270735_000.log
+│   │   ├── L107_191_126_014_27015_202301270735_001.log
+│   │   ├── L107_191_126_014_27015_202301270735_002.log
+│   │   ├── L107_191_126_014_27015_202301270735_003.log
+│   │   ├── L107_191_126_014_27015_202301270738_000.log
+│   │   ├── L107_191_126_014_27015_202301270738_001.log
+│   │   ├── L107_191_126_014_27015_202301270748_000.log
+│   │   ├── L107_191_126_014_27015_202301270748_001.log
+│   │   ├── L107_191_126_014_27015_202301270748_002.log
+│   │   ├── L107_191_126_014_27015_202301270748_003.log
+│   │   ├── L107_191_126_014_27015_202301270751_000.log
+│   │   ├── L107_191_126_014_27015_202301270751_001.log
+│   │   ├── L107_191_126_014_27015_202301270753_000.log
+│   │   ├── L107_191_126_014_27015_202301270753_001.log
+│   │   ├── L107_191_126_014_27015_202301270753_002.log
+│   │   ├── L107_191_126_014_27015_202301270753_003.log
+│   │   ├── L107_191_126_014_27015_202301270755_000.log
+│   │   ├── L107_191_126_014_27015_202301270755_001.log
+│   │   ├── L107_191_126_014_27015_202301270758_000.log
+│   │   ├── L107_191_126_014_27015_202301270758_001.log
+│   │   ├── L107_191_126_014_27015_202301270931_000.log
+│   │   ├── L107_191_126_014_27015_202301270931_001.log
+│   │   ├── L107_191_126_014_27015_202301270931_002.log
+│   │   ├── L107_191_126_014_27015_202301270939_000.log
+│   │   ├── L107_191_126_014_27015_202301270939_001.log
+│   │   ├── L107_191_126_014_27015_202301270939_002.log
+│   │   ├── L107_191_126_014_27015_202301270942_000.log
+│   │   ├── L107_191_126_014_27015_202301270942_001.log
+│   │   ├── L107_191_126_014_27015_202301270942_002.log
+│   │   ├── L107_191_126_014_27015_202301271003_000.log
+│   │   ├── L107_191_126_014_27015_202301271003_001.log
+│   │   ├── L107_191_126_014_27015_202301271003_002.log
+│   │   ├── L107_191_126_014_27015_202301271038_000.log
+│   │   ├── L107_191_126_014_27015_202301271038_001.log
+│   │   ├── L107_191_126_014_27015_202301271038_002.log
+│   │   ├── L107_191_126_014_27015_202301271052_000.log
+│   │   ├── L107_191_126_014_27015_202301271052_001.log
+│   │   ├── L107_191_126_014_27015_202301271052_002.log
+│   │   ├── L107_191_126_014_27015_202301271103_000.log
+│   │   ├── L107_191_126_014_27015_202301271104_000.log
+│   │   ├── L107_191_126_014_27015_202301271104_001.log
+│   │   ├── L107_191_126_014_27015_202301271119_000.log
+│   │   ├── L107_191_126_014_27015_202301271119_001.log
+│   │   ├── L107_191_126_014_27015_202301271119_002.log
+│   │   ├── L107_191_126_014_27015_202301271124_000.log
+│   │   ├── L107_191_126_014_27015_202301271124_001.log
+│   │   ├── L107_191_126_014_27015_202301271124_002.log
+│   │   ├── L107_191_126_014_27015_202301271134_000.log
+│   │   ├── L107_191_126_014_27015_202301271134_001.log
+│   │   ├── L107_191_126_014_27015_202301271134_002.log
+│   │   ├── L107_191_126_014_27015_202301271136_000.log
+│   │   ├── L107_191_126_014_27015_202301271136_001.log
+│   │   ├── L107_191_126_014_27015_202301271136_002.log
+│   │   ├── L107_191_126_014_27015_202301271652_000.log
+│   │   ├── L107_191_126_014_27015_202301271652_001.log
+│   │   ├── L107_191_126_014_27015_202301271652_002.log
+│   │   ├── L107_191_126_014_27015_202301280925_000.log
+│   │   ├── L107_191_126_014_27015_202301280925_001.log
+│   │   ├── L107_191_126_014_27015_202301280925_002.log
+│   │   ├── L107_191_126_014_27015_202301280938_000.log
+│   │   ├── L107_191_126_014_27015_202301280938_001.log
+│   │   ├── L107_191_126_014_27015_202301280938_002.log
+│   │   ├── L107_191_126_014_27015_202301280939_000.log
+│   │   ├── L107_191_126_014_27015_202301280939_001.log
+│   │   ├── L107_191_126_014_27015_202301280939_002.log
+│   │   ├── L107_191_126_014_27015_202301280952_000.log
+│   │   ├── L107_191_126_014_27015_202301280952_001.log
+│   │   ├── L107_191_126_014_27015_202301280953_000.log
+│   │   ├── L107_191_126_014_27015_202301280955_000.log
+│   │   ├── L107_191_126_014_27015_202301280955_001.log
+│   │   ├── L107_191_126_014_27015_202301280955_002.log
+│   │   ├── L107_191_126_014_27015_202301281920_000.log
+│   │   ├── L107_191_126_014_27015_202301281920_001.log
+│   │   ├── L107_191_126_014_27015_202301281920_002.log
+│   │   ├── L107_191_126_014_27015_202301301735_000.log
+│   │   ├── L107_191_126_014_27015_202301301735_001.log
+│   │   ├── L107_191_126_014_27015_202301301736_000.log
+│   │   ├── L107_191_126_014_27015_202301301736_001.log
+│   │   ├── L107_191_126_014_27015_202301301736_002.log
+│   │   └── L107_191_126_014_27015_202301301736_003.log
+│   ├── mapcycle.txt
+│   ├── maplist.txt
+│   ├── maps
+│   │   ├── ar_baggage.bsp
+│   │   ├── ar_baggage.jpg
+│   │   ├── ar_baggage.nav
+│   │   ├── ar_baggage_story.txt
+│   │   ├── ar_dizzy.bsp
+│   │   ├── ar_dizzy.jpg
+│   │   ├── ar_dizzy.nav
+│   │   ├── ar_lunacy.bsp
+│   │   ├── ar_lunacy.nav
+│   │   ├── ar_monastery.bsp
+│   │   ├── ar_monastery.jpg
+│   │   ├── ar_monastery.nav
+│   │   ├── ar_shoots.bsp
+│   │   ├── ar_shoots.jpg
+│   │   ├── ar_shoots.nav
+│   │   ├── ar_shoots_story.txt
+│   │   ├── cfg
+│   │   │   ├── coop_cementplant_1.cfg
+│   │   │   ├── coop_cementplant_2.cfg
+│   │   │   ├── coop_cementplant_3.cfg
+│   │   │   ├── coop_sirocco_1.cfg
+│   │   │   ├── coop_sirocco2_1.cfg
+│   │   │   ├── coop_sirocco2_night_1.cfg
+│   │   │   ├── coopstrike_op09_mission2.cfg
+│   │   │   ├── cp_dust2.cfg
+│   │   │   ├── guardian_cs_agency.cfg
+│   │   │   ├── guardian_cs_assault.cfg
+│   │   │   ├── guardian_cs_italy.cfg
+│   │   │   ├── guardian_cs_militia.cfg
+│   │   │   ├── guardian_cs_office.cfg
+│   │   │   ├── guardian_de_cache.cfg
+│   │   │   ├── guardian_de_cbble.cfg
+│   │   │   ├── guardian_de_coast.cfg
+│   │   │   ├── guardian_de_dust2_alt1.cfg
+│   │   │   ├── guardian_de_dust2.cfg
+│   │   │   ├── guardian_de_empire_alt1.cfg
+│   │   │   ├── guardian_de_empire.cfg
+│   │   │   ├── guardian_de_inferno.cfg
+│   │   │   ├── guardian_de_lake_alt1.cfg
+│   │   │   ├── guardian_de_lake.cfg
+│   │   │   ├── guardian_de_mikla_alt1.cfg
+│   │   │   ├── guardian_de_mikla.cfg
+│   │   │   ├── guardian_de_mirage_alt1.cfg
+│   │   │   ├── guardian_de_mirage.cfg
+│   │   │   ├── guardian_de_nuke.cfg
+│   │   │   ├── guardian_de_overpass_alt1.cfg
+│   │   │   ├── guardian_de_overpass.cfg
+│   │   │   ├── guardian_de_royal.cfg
+│   │   │   ├── guardian_de_safehouse.cfg
+│   │   │   ├── guardian_de_santorini.cfg
+│   │   │   ├── guardian_de_season.cfg
+│   │   │   ├── guardian_de_sugarcane.cfg
+│   │   │   ├── guardian_de_train_alt1.cfg
+│   │   │   ├── guardian_de_train_alt2.cfg
+│   │   │   ├── guardian_de_train.cfg
+│   │   │   ├── guardian_de_tulip_alt1.cfg
+│   │   │   ├── guardian_de_tulip.cfg
+│   │   │   ├── guardian_de_vertigo.cfg
+│   │   │   ├── guardian_gd_bank.cfg
+│   │   │   ├── guardian_gd_cbble.cfg
+│   │   │   ├── guardian_gd_crashsite.cfg
+│   │   │   ├── guardian_gd_lake.cfg
+│   │   │   ├── guardian_gd_sugarcane.cfg
+│   │   │   ├── guardian_op09_card10.cfg
+│   │   │   ├── guardian_op09_card11_1.cfg
+│   │   │   ├── guardian_op09_card11_2.cfg
+│   │   │   ├── guardian_op09_card1_2.cfg
+│   │   │   ├── guardian_op09_card12.cfg
+│   │   │   ├── guardian_op09_card13.cfg
+│   │   │   ├── guardian_op09_card14.cfg
+│   │   │   ├── guardian_op09_card15.cfg
+│   │   │   ├── guardian_op09_card1.cfg
+│   │   │   ├── guardian_op09_card2.cfg
+│   │   │   ├── guardian_op09_card3.cfg
+│   │   │   ├── guardian_op09_card4.cfg
+│   │   │   ├── guardian_op09_card5.cfg
+│   │   │   ├── guardian_op09_card6_1.cfg
+│   │   │   ├── guardian_op09_card6_2.cfg
+│   │   │   ├── guardian_op09_card7_1.cfg
+│   │   │   ├── guardian_op09_card7_2.cfg
+│   │   │   ├── guardian_op09_card8.cfg
+│   │   │   ├── guardian_op09_card9.cfg
+│   │   │   ├── guardian_op10_agency.cfg
+│   │   │   ├── guardian_op10_ancient_a.cfg
+│   │   │   ├── guardian_op10_ancient_b.cfg
+│   │   │   ├── guardian_op10_apollo.cfg
+│   │   │   ├── guardian_op10_cache_a.cfg
+│   │   │   ├── guardian_op10_cache_b.cfg
+│   │   │   ├── guardian_op10_dust2_a.cfg
+│   │   │   ├── guardian_op10_dust2_b.cfg
+│   │   │   ├── guardian_op10_engage_a.cfg
+│   │   │   ├── guardian_op10_engage_b.cfg
+│   │   │   ├── guardian_op10_inferno_a.cfg
+│   │   │   ├── guardian_op10_inferno_b.cfg
+│   │   │   ├── guardian_op10_mirage_a.cfg
+│   │   │   ├── guardian_op10_mirage_b.cfg
+│   │   │   ├── guardian_op10_nuke_a.cfg
+│   │   │   ├── guardian_op10_nuke_b.cfg
+│   │   │   ├── guardian_op10_office.cfg
+│   │   │   ├── guardian_op10_overpass_a.cfg
+│   │   │   ├── guardian_op10_overpass_b.cfg
+│   │   │   ├── guardian_op10_train_a.cfg
+│   │   │   ├── guardian_op10_train_b.cfg
+│   │   │   ├── guardian_op10_vertigo_a.cfg
+│   │   │   ├── guardian_op10_vertigo_b.cfg
+│   │   │   ├── guardian_op11_basalt_a.cfg
+│   │   │   ├── guardian_op11_basalt_b.cfg
+│   │   │   ├── guardian_op11_blacksite_1.cfg
+│   │   │   ├── guardian_op11_blacksite_2.cfg
+│   │   │   ├── guardian_op11_blacksite_3.cfg
+│   │   │   ├── guardian_op11_blacksite_4.cfg
+│   │   │   ├── guardian_op11_county_1.cfg
+│   │   │   ├── guardian_op11_county_2.cfg
+│   │   │   ├── guardian_op11_extraction.cfg
+│   │   │   ├── guardian_op11_insertion2_a.cfg
+│   │   │   ├── guardian_op11_insertion2_b.cfg
+│   │   │   ├── guardian_op11_insertion2_c.cfg
+│   │   │   ├── guardian_op11_ravine.cfg
+│   │   │   ├── guardian_op11_sirocco_1.cfg
+│   │   │   ├── guardian_op11_sirocco_2.cfg
+│   │   │   ├── guardian_op11_sirocco_3.cfg
+│   │   │   ├── guardian_op11_sirocco_4.cfg
+│   │   │   └── guardian_op11_sirocco_5.cfg
+│   │   ├── cs_agency.bsp
+│   │   ├── cs_agency_cameras.txt
+│   │   ├── cs_agency.jpg
+│   │   ├── cs_agency.txt
+│   │   ├── cs_assault.bsp
+│   │   ├── cs_assault_cameras.txt
+│   │   ├── cs_assault.jpg
+│   │   ├── cs_assault.nav
+│   │   ├── cs_italy.bsp
+│   │   ├── cs_italy_cameras.txt
+│   │   ├── cs_italy.jpg
+│   │   ├── cs_italy.nav
+│   │   ├── cs_italy_story.txt
+│   │   ├── cs_militia.bsp
+│   │   ├── cs_militia_cameras.txt
+│   │   ├── cs_militia.jpg
+│   │   ├── cs_militia.nav
+│   │   ├── cs_office.bsp
+│   │   ├── cs_office_cameras.txt
+│   │   ├── cs_office.jpg
+│   │   ├── cs_office.nav
+│   │   ├── cs_office_story.txt
+│   │   ├── de_ancient.bsp
+│   │   ├── de_ancient.jpg
+│   │   ├── de_ancient.nav
+│   │   ├── de_ancient_retake.txt
+│   │   ├── de_anubis.bsp
+│   │   ├── de_anubis.jpg
+│   │   ├── de_anubis.nav
+│   │   ├── de_anubis.txt
+│   │   ├── de_bank.bsp
+│   │   ├── de_bank.jpg
+│   │   ├── de_bank.nav
+│   │   ├── de_boyard.bsp
+│   │   ├── de_boyard.jpg
+│   │   ├── de_boyard.txt
+│   │   ├── de_cache.bsp
+│   │   ├── de_cache_cameras.txt
+│   │   ├── de_cache.jpg
+│   │   ├── de_cache.txt
+│   │   ├── de_canals.bsp
+│   │   ├── de_canals.jpg
+│   │   ├── de_canals.nav
+│   │   ├── de_cbble.bsp
+│   │   ├── de_cbble_cameras.txt
+│   │   ├── de_cbble.jpg
+│   │   ├── de_cbble.nav
+│   │   ├── de_chalice.bsp
+│   │   ├── de_chalice.jpg
+│   │   ├── de_chalice.txt
+│   │   ├── de_dust2.bsp
+│   │   ├── de_dust2_cameras.txt
+│   │   ├── de_dust2.jpg
+│   │   ├── de_dust2.nav
+│   │   ├── de_dust2_retake.txt
+│   │   ├── de_dust2_story.txt
+│   │   ├── de_inferno.bsp
+│   │   ├── de_inferno_cameras.txt
+│   │   ├── de_inferno.jpg
+│   │   ├── de_inferno.nav
+│   │   ├── de_inferno_retake.txt
+│   │   ├── de_inferno_story.txt
+│   │   ├── de_lake.bsp
+│   │   ├── de_lake.jpg
+│   │   ├── de_lake.nav
+│   │   ├── de_mirage.bsp
+│   │   ├── de_mirage_cameras.txt
+│   │   ├── de_mirage.jpg
+│   │   ├── de_mirage.nav
+│   │   ├── de_mirage_retake.txt
+│   │   ├── de_nuke.bsp
+│   │   ├── de_nuke_cameras.txt
+│   │   ├── de_nuke.jpg
+│   │   ├── de_nuke.nav
+│   │   ├── de_nuke_retake.txt
+│   │   ├── de_nuke_story.txt
+│   │   ├── de_overpass.bsp
+│   │   ├── de_overpass_cameras.txt
+│   │   ├── de_overpass.jpg
+│   │   ├── de_overpass.nav
+│   │   ├── de_overpass_retake.txt
+│   │   ├── de_safehouse.bsp
+│   │   ├── de_safehouse.jpg
+│   │   ├── de_safehouse.nav
+│   │   ├── de_shortdust.bsp
+│   │   ├── de_shortdust.nav
+│   │   ├── de_shortnuke.bsp
+│   │   ├── de_shortnuke.jpg
+│   │   ├── de_shortnuke.nav
+│   │   ├── de_stmarc.bsp
+│   │   ├── de_stmarc.jpg
+│   │   ├── de_stmarc.nav
+│   │   ├── de_sugarcane.bsp
+│   │   ├── de_sugarcane.jpg
+│   │   ├── de_sugarcane.nav
+│   │   ├── de_train.bsp
+│   │   ├── de_train_cameras.txt
+│   │   ├── de_train.jpg
+│   │   ├── de_train.nav
+│   │   ├── de_train_retake.txt
+│   │   ├── de_tuscan.bsp
+│   │   ├── de_tuscan.jpg
+│   │   ├── de_tuscan.txt
+│   │   ├── de_vertigo.bsp
+│   │   ├── de_vertigo_cameras.txt
+│   │   ├── de_vertigo.jpg
+│   │   ├── de_vertigo.nav
+│   │   ├── de_vertigo_retake.txt
+│   │   ├── dz_blacksite.bsp
+│   │   ├── dz_blacksite_cameras.txt
+│   │   ├── dz_blacksite.nav
+│   │   ├── dz_ember.bsp
+│   │   ├── dz_ember.jpg
+│   │   ├── dz_ember.txt
+│   │   ├── dz_sirocco.bsp
+│   │   ├── dz_sirocco.nav
+│   │   ├── dz_vineyard.bsp
+│   │   ├── dz_vineyard.jpg
+│   │   ├── dz_vineyard.txt
+│   │   ├── gd_cbble.bsp
+│   │   ├── gd_cbble.jpg
+│   │   ├── gd_cbble.nav
+│   │   ├── graphs
+│   │   │   └── de_dust2.ain
+│   │   ├── lobby_mapveto.bsp
+│   │   ├── lobby_mapveto.nav
+│   │   ├── soundcache
+│   │   │   ├── ar_baggage.manifest
+│   │   │   ├── ar_monastery.manifest
+│   │   │   ├── ar_shoots.manifest
+│   │   │   ├── coop_cementplant.manifest
+│   │   │   ├── cs_assault.manifest
+│   │   │   ├── cs_italy.cache
+│   │   │   ├── cs_italy.manifest
+│   │   │   ├── cs_militia.manifest
+│   │   │   ├── cs_office.cache
+│   │   │   ├── cs_office.manifest
+│   │   │   ├── de_bank.manifest
+│   │   │   ├── de_boathouse.manifest
+│   │   │   ├── de_cbble.manifest
+│   │   │   ├── de_dust2.cache
+│   │   │   ├── de_dust2.manifest
+│   │   │   ├── de_inferno.cache
+│   │   │   ├── de_inferno.manifest
+│   │   │   ├── de_lake.manifest
+│   │   │   ├── de_mirage.manifest
+│   │   │   ├── de_nuke.cache
+│   │   │   ├── de_nuke.manifest
+│   │   │   ├── de_overpass.manifest
+│   │   │   ├── de_safehouse.manifest
+│   │   │   ├── de_shorttrain.manifest
+│   │   │   ├── de_stmarc.manifest
+│   │   │   ├── de_sugarcane.manifest
+│   │   │   ├── de_train.cache
+│   │   │   ├── de_train.manifest
+│   │   │   ├── de_vertigo.manifest
+│   │   │   ├── gd_bank.manifest
+│   │   │   ├── gd_cbble.manifest
+│   │   │   ├── gd_lake.manifest
+│   │   │   ├── _master.cache
+│   │   │   └── training1.manifest
+│   │   ├── training1.bsp
+│   │   ├── training1.jpg
+│   │   └── training1.nav
+│   ├── materials
+│   │   ├── allow1024.txt
+│   │   ├── effects
+│   │   │   ├── softglow.vmt
+│   │   │   ├── softglow.vtf
+│   │   │   └── softglow.vtf.ztmp
+│   │   ├── models
+│   │   │   └── player
+│   │   │       └── custom_player
+│   │   │           └── econ
+│   │   │               └── head
+│   │   │                   └── ctm_diver
+│   │   │                       └── ctm_diver_fbi_v2_head_variantd_color.vt
+│   │   └── panorama
+│   │       └── images
+│   │           ├── icons
+│   │           │   └── achievements
+│   │           │       ├── avenge_friend.jpg
+│   │           │       ├── base_scamper.jpg
+│   │           │       ├── bloodless_victory.jpg
+│   │           │       ├── bomb_defuse_close_call.jpg
+│   │           │       ├── bomb_defuse_low.jpg
+│   │           │       ├── bomb_defuse_needed_kit.jpg
+│   │           │       ├── bomb_multikill.jpg
+│   │           │       ├── bomb_plant_in_25_seconds.jpg
+│   │           │       ├── bomb_plant_low.jpg
+│   │           │       ├── born_ready.jpg
+│   │           │       ├── break_props.jpg
+│   │           │       ├── break_windows.jpg
+│   │           │       ├── cause_friendly_fire_with_flashbang.jpg
+│   │           │       ├── concurrent_dominations.jpg
+│   │           │       ├── damage_no_kill.jpg
+│   │           │       ├── dead_grenade_kill.jpg
+│   │           │       ├── defuse_defense.jpg
+│   │           │       ├── domination_overkills_high.jpg
+│   │           │       ├── domination_overkills_low.jpg
+│   │           │       ├── domination_overkills_match.jpg
+│   │           │       ├── dominations_high.jpg
+│   │           │       ├── dominations_low.jpg
+│   │           │       ├── donate_weapons.jpg
+│   │           │       ├── earn_money_high.jpg
+│   │           │       ├── earn_money_low.jpg
+│   │           │       ├── earn_money_med.jpg
+│   │           │       ├── extended_domination.jpg
+│   │           │       ├── famas_expert02.jpg
+│   │           │       ├── fast_hostage_rescue.jpg
+│   │           │       ├── fast_round_win.jpg
+│   │           │       ├── flawless_victory.jpg
+│   │           │       ├── give_damage_high.jpg
+│   │           │       ├── give_damage_low.jpg
+│   │           │       ├── give_damage_med.jpg
+│   │           │       ├── goose_chase.jpg
+│   │           │       ├── grenade_multikill.jpg
+│   │           │       ├── gun_game_conservationist.jpg
+│   │           │       ├── gun_game_first_kill.jpg
+│   │           │       ├── gun_game_first_thing_first.jpg
+│   │           │       ├── gun_game_kill_knifer.jpg
+│   │           │       ├── gun_game_knife_kill_knifer.jpg
+│   │           │       ├── gun_game_rampage.jpg
+│   │           │       ├── gun_game_rounds_high.jpg
+│   │           │       ├── gun_game_rounds_low.jpg
+│   │           │       ├── gun_game_rounds_med.jpg
+│   │           │       ├── gun_game_select_suicide_with_knife.jpg
+│   │           │       ├── gun_game_smg_kill_knifer.jpg
+│   │           │       ├── gun_game_target_secured.jpg
+│   │           │       ├── hat_trick_gray.jpg
+│   │           │       ├── headshots_in_round.jpg
+│   │           │       ├── headshots.jpg
+│   │           │       ├── hip_shot.jpg
+│   │           │       ├── immovable_object.jpg
+│   │           │       ├── kill_bomb_defuser.jpg
+│   │           │       ├── kill_bomb_pickup.jpg
+│   │           │       ├── killed_defuser_with_grenade.jpg
+│   │           │       ├── kill_enemies_while_blind_hard.jpg
+│   │           │       ├── kill_enemies_while_blind.jpg
+│   │           │       ├── kill_enemy_ak47.jpg
+│   │           │       ├── kill_enemy_aug.jpg
+│   │           │       ├── kill_enemy_awp.jpg
+│   │           │       ├── kill_enemy_bizon.jpg
+│   │           │       ├── kill_enemy_blinded.jpg
+│   │           │       ├── kill_enemy_deagle.jpg
+│   │           │       ├── kill_enemy_elite.jpg
+│   │           │       ├── kill_enemy_famas.jpg
+│   │           │       ├── kill_enemy_fiveseven.jpg
+│   │           │       ├── kill_enemy_g3sg1.jpg
+│   │           │       ├── kill_enemy_galilar.jpg
+│   │           │       ├── kill_enemy_glock.jpg
+│   │           │       ├── kill_enemy_hegrenade.jpg
+│   │           │       ├── kill_enemy_high.jpg
+│   │           │       ├── kill_enemy_hkp2000.jpg
+│   │           │       ├── kill_enemy_in_air.jpg
+│   │           │       ├── kill_enemy_knife.jpg
+│   │           │       ├── kill_enemy_last_bullet.jpg
+│   │           │       ├── kill_enemy_low.jpg
+│   │           │       ├── kill_enemy_m249.jpg
+│   │           │       ├── kill_enemy_m4a1.jpg
+│   │           │       ├── kill_enemy_mac10.jpg
+│   │           │       ├── kill_enemy_mag7.jpg
+│   │           │       ├── kill_enemy_med.jpg
+│   │           │       ├── kill_enemy_molotov.jpg
+│   │           │       ├── kill_enemy_mp7.jpg
+│   │           │       ├── kill_enemy_mp9.jpg
+│   │           │       ├── kill_enemy_negev.jpg
+│   │           │       ├── kill_enemy_nova.jpg
+│   │           │       ├── kill_enemy_p250.jpg
+│   │           │       ├── kill_enemy_p90.jpg
+│   │           │       ├── kill_enemy_reloading.jpg
+│   │           │       ├── kill_enemy_sawedoff.jpg
+│   │           │       ├── kill_enemy_scar20.jpg
+│   │           │       ├── kill_enemy_sg556.jpg
+│   │           │       ├── kill_enemy_ssg08.jpg
+│   │           │       ├── kill_enemy_taser.jpg
+│   │           │       ├── kill_enemy_team.jpg
+│   │           │       ├── kill_enemy_tec9.jpg
+│   │           │       ├── kill_enemy_ump45.jpg
+│   │           │       ├── kill_enemy_xm1014.jpg
+│   │           │       ├── killer_and_enemy_in_air.jpg
+│   │           │       ├── kill_hostage_rescuer.jpg
+│   │           │       ├── killing_spree_ender.jpg
+│   │           │       ├── killing_spree.jpg
+│   │           │       ├── kill_low_damage.jpg
+│   │           │       ├── kills_enemy_weapon.jpg
+│   │           │       ├── kill_snipers.jpg
+│   │           │       ├── kill_sniper_with_knife.jpg
+│   │           │       ├── kill_sniper_with_sniper.jpg
+│   │           │       ├── kills_with_multiple_guns.jpg
+│   │           │       ├── kill_two_with_one_shot.jpg
+│   │           │       ├── kill_when_at_low_health.jpg
+│   │           │       ├── kill_while_in_air.jpg
+│   │           │       ├── kill_with_every_weapon.jpg
+│   │           │       ├── kill_with_own_gun.jpg
+│   │           │       ├── last_player_alive.jpg
+│   │           │       ├── lossless_extermination.jpg
+│   │           │       ├── marcsman.jpg
+│   │           │       ├── medalist.jpg
+│   │           │       ├── meta_pistol.jpg
+│   │           │       ├── meta_rifle.jpg
+│   │           │       ├── meta_shotgun.jpg
+│   │           │       ├── meta_smg.jpg
+│   │           │       ├── meta_weaponmaster.jpg
+│   │           │       ├── one_shot_one_kill.jpg
+│   │           │       ├── pistol_round_knife_kill.jpg
+│   │           │       ├── play_every_gungame_map.jpg
+│   │           │       ├── rescue_all_hostages.jpg
+│   │           │       ├── rescue_hostages_low.jpg
+│   │           │       ├── rescue_hostages_med.jpg
+│   │           │       ├── revenges_high.jpg
+│   │           │       ├── revenges_low.jpg
+│   │           │       ├── run_of_the_mill.jpg
+│   │           │       ├── silent_win.jpg
+│   │           │       ├── sm1014_expert.jpg
+│   │           │       ├── still_alive.jpg
+│   │           │       ├── survive_grenade.jpg
+│   │           │       ├── survive_many_attacks.jpg
+│   │           │       ├── tourist.jpg
+│   │           │       ├── tr_bomb_defuse_low.jpg
+│   │           │       ├── tr_bomb_plant_low.jpg
+│   │           │       ├── unstoppable_force.jpg
+│   │           │       ├── win_bomb_defuse.jpg
+│   │           │       ├── win_bomb_plant_after_recovery.jpg
+│   │           │       ├── win_bomb_plant.jpg
+│   │           │       ├── win_dual_duel.jpg
+│   │           │       ├── win_every_gungame_map.jpg
+│   │           │       ├── win_gun_game_rounds_extreme.jpg
+│   │           │       ├── win_gun_game_rounds_high.jpg
+│   │           │       ├── win_gun_game_rounds_low.jpg
+│   │           │       ├── win_gun_game_rounds_med.jpg
+│   │           │       ├── win_gun_game_rounds_ultimate.jpg
+│   │           │       ├── win_knife_fights_high.jpg
+│   │           │       ├── win_knife_fights_low.jpg
+│   │           │       ├── win_map_ar_baggage.jpg
+│   │           │       ├── win_map_ar_shoots.jpg
+│   │           │       ├── win_map_cs_italy.jpg
+│   │           │       ├── win_map_cs_office.jpg
+│   │           │       ├── win_map_de_aztec.jpg
+│   │           │       ├── win_map_de_bank.jpg
+│   │           │       ├── win_map_de_boathouse.jpg
+│   │           │       ├── win_map_de_dust2.jpg
+│   │           │       ├── win_map_de_dust.jpg
+│   │           │       ├── win_map_de_house.jpg
+│   │           │       ├── win_map_de_inferno.jpg
+│   │           │       ├── win_map_de_lake.jpg
+│   │           │       ├── win_map_de_nuke.jpg
+│   │           │       ├── win_map_de_safehouse.jpg
+│   │           │       ├── win_map_de_shacks.jpg
+│   │           │       ├── win_map_de_shorttrain.jpg
+│   │           │       ├── win_map_de_stmarc.jpg
+│   │           │       ├── win_map_de_sugarcane.jpg
+│   │           │       ├── win_map_de_train.jpg
+│   │           │       ├── win_map_gg_baggage.jpg
+│   │           │       ├── win_map_gg_vietnam.jpg
+│   │           │       ├── win_pistolrounds_high.jpg
+│   │           │       ├── win_pistolrounds_low.jpg
+│   │           │       ├── win_pistolrounds_med.jpg
+│   │           │       ├── win_rounds_high.jpg
+│   │           │       ├── win_rounds_low.jpg
+│   │           │       ├── win_rounds_med.jpg
+│   │           │       └── win_rounds_without_buying.jpg
+│   │           ├── map_icons
+│   │           │   └── map_icon_community.ai
+│   │           └── survival
+│   │               └── playerremainingcounter
+│   │                   └── splat.webm
+│   ├── medalsconfig.txt
+│   ├── missioncycle.txt
+│   ├── models
+│   │   ├── props
+│   │   │   ├── cs_italy
+│   │   │   │   └── it_mkt_table2.jpg
+│   │   │   ├── cs_militia
+│   │   │   │   ├── river.vmf
+│   │   │   │   ├── rocks.3ds
+│   │   │   │   └── rocks.dxf
+│   │   │   └── cs_office
+│   │   │       ├── cardboard_box01.jpg
+│   │   │       ├── cardboard_box02.jpg
+│   │   │       ├── chair_office.jpg
+│   │   │       ├── coffee_mug.jpg
+│   │   │       ├── coffee_mug_p1.jpg
+│   │   │       ├── coffee_mug_p2.jpg
+│   │   │       ├── coffee_mug_p3.jpg
+│   │   │       ├── computer_caseb_gib1.jpg
+│   │   │       ├── computer_caseb_gib2.jpg
+│   │   │       ├── computer_caseb.jpg
+│   │   │       ├── computer_caseb_p1a.jpg
+│   │   │       ├── computer_caseb_p1.jpg
+│   │   │       ├── computer_caseb_p2a.jpg
+│   │   │       ├── computer_caseb_p2.jpg
+│   │   │       ├── computer_caseb_p3a.jpg
+│   │   │       ├── computer_caseb_p3.jpg
+│   │   │       ├── computer_caseb_p4a.jpg
+│   │   │       ├── computer_caseb_p4b.jpg
+│   │   │       ├── computer_caseb_p4.jpg
+│   │   │       ├── computer_caseb_p5a.jpg
+│   │   │       ├── computer_caseb_p5b.jpg
+│   │   │       ├── computer_caseb_p5.jpg
+│   │   │       ├── computer_caseb_p6a.jpg
+│   │   │       ├── computer_caseb_p6b.jpg
+│   │   │       ├── computer_caseb_p6.jpg
+│   │   │       ├── computer_caseb_p7a.jpg
+│   │   │       ├── computer_caseb_p7.jpg
+│   │   │       ├── computer_caseb_p8a.jpg
+│   │   │       ├── computer_caseb_p8.jpg
+│   │   │       ├── computer_caseb_p9a.jpg
+│   │   │       ├── computer_caseb_p9.jpg
+│   │   │       ├── computer_mouse.jpg
+│   │   │       ├── exit_ceiling.jpg
+│   │   │       ├── exit_wall.jpg
+│   │   │       ├── file_box.jpg
+│   │   │       ├── file_cabinet1.jpg
+│   │   │       ├── file_cabinet3.jpg
+│   │   │       ├── fire_extinguisher.jpg
+│   │   │       ├── light_inset.jpg
+│   │   │       ├── light_shop.jpg
+│   │   │       ├── microwave.jpg
+│   │   │       ├── projector_gib1.jpg
+│   │   │       ├── projector_gib3.jpg
+│   │   │       ├── radio.jpg
+│   │   │       ├── radio_p1.jpg
+│   │   │       ├── radio_p2.jpg
+│   │   │       ├── radio_p3.jpg
+│   │   │       ├── shelves_metal1.jpg
+│   │   │       ├── shelves_metal2.jpg
+│   │   │       ├── shelves_metal.jpg
+│   │   │       ├── trash_can.jpg
+│   │   │       ├── trash_can_p1.jpg
+│   │   │       ├── trash_can_p2.jpg
+│   │   │       ├── trash_can_p3.jpg
+│   │   │       ├── trash_can_p4.jpg
+│   │   │       ├── trash_can_p5.jpg
+│   │   │       ├── trash_can_p6.jpg
+│   │   │       ├── trash_can_p7.jpg
+│   │   │       ├── trash_can_p8.jpg
+│   │   │       ├── trash_can_p.jpg
+│   │   │       └── vending_machine.jpg
+│   │   └── props_c17
+│   │       └── chair_office01a.jpg
+│   ├── modelsounds.cache
+│   ├── motd.txt
+│   ├── navplace.db
+│   ├── pak01_000.vpk
+│   ├── pak01_001.vpk
+│   ├── pak01_002.vpk
+│   ├── pak01_003.vpk
+│   ├── pak01_004.vpk
+│   ├── pak01_005.vpk
+│   ├── pak01_006.vpk
+│   ├── pak01_007.vpk
+│   ├── pak01_008.vpk
+│   ├── pak01_009.vpk
+│   ├── pak01_010.vpk
+│   ├── pak01_011.vpk
+│   ├── pak01_012.vpk
+│   ├── pak01_013.vpk
+│   ├── pak01_014.vpk
+│   ├── pak01_015.vpk
+│   ├── pak01_016.vpk
+│   ├── pak01_017.vpk
+│   ├── pak01_018.vpk
+│   ├── pak01_019.vpk
+│   ├── pak01_020.vpk
+│   ├── pak01_021.vpk
+│   ├── pak01_022.vpk
+│   ├── pak01_023.vpk
+│   ├── pak01_024.vpk
+│   ├── pak01_025.vpk
+│   ├── pak01_026.vpk
+│   ├── pak01_027.vpk
+│   ├── pak01_028.vpk
+│   ├── pak01_029.vpk
+│   ├── pak01_030.vpk
+│   ├── pak01_031.vpk
+│   ├── pak01_032.vpk
+│   ├── pak01_033.vpk
+│   ├── pak01_034.vpk
+│   ├── pak01_035.vpk
+│   ├── pak01_036.vpk
+│   ├── pak01_037.vpk
+│   ├── pak01_038.vpk
+│   ├── pak01_039.vpk
+│   ├── pak01_040.vpk
+│   ├── pak01_041.vpk
+│   ├── pak01_042.vpk
+│   ├── pak01_043.vpk
+│   ├── pak01_044.vpk
+│   ├── pak01_045.vpk
+│   ├── pak01_046.vpk
+│   ├── pak01_047.vpk
+│   ├── pak01_048.vpk
+│   ├── pak01_049.vpk
+│   ├── pak01_050.vpk
+│   ├── pak01_051.vpk
+│   ├── pak01_052.vpk
+│   ├── pak01_053.vpk
+│   ├── pak01_054.vpk
+│   ├── pak01_055.vpk
+│   ├── pak01_056.vpk
+│   ├── pak01_057.vpk
+│   ├── pak01_058.vpk
+│   ├── pak01_059.vpk
+│   ├── pak01_060.vpk
+│   ├── pak01_061.vpk
+│   ├── pak01_062.vpk
+│   ├── pak01_063.vpk
+│   ├── pak01_064.vpk
+│   ├── pak01_065.vpk
+│   ├── pak01_066.vpk
+│   ├── pak01_067.vpk
+│   ├── pak01_068.vpk
+│   ├── pak01_069.vpk
+│   ├── pak01_070.vpk
+│   ├── pak01_071.vpk
+│   ├── pak01_072.vpk
+│   ├── pak01_073.vpk
+│   ├── pak01_074.vpk
+│   ├── pak01_075.vpk
+│   ├── pak01_076.vpk
+│   ├── pak01_077.vpk
+│   ├── pak01_078.vpk
+│   ├── pak01_079.vpk
+│   ├── pak01_080.vpk
+│   ├── pak01_081.vpk
+│   ├── pak01_082.vpk
+│   ├── pak01_083.vpk
+│   ├── pak01_084.vpk
+│   ├── pak01_085.vpk
+│   ├── pak01_086.vpk
+│   ├── pak01_087.vpk
+│   ├── pak01_088.vpk
+│   ├── pak01_089.vpk
+│   ├── pak01_090.vpk
+│   ├── pak01_091.vpk
+│   ├── pak01_092.vpk
+│   ├── pak01_093.vpk
+│   ├── pak01_094.vpk
+│   ├── pak01_095.vpk
+│   ├── pak01_096.vpk
+│   ├── pak01_097.vpk
+│   ├── pak01_098.vpk
+│   ├── pak01_099.vpk
+│   ├── pak01_100.vpk
+│   ├── pak01_101.vpk
+│   ├── pak01_102.vpk
+│   ├── pak01_103.vpk
+│   ├── pak01_104.vpk
+│   ├── pak01_105.vpk
+│   ├── pak01_106.vpk
+│   ├── pak01_107.vpk
+│   ├── pak01_108.vpk
+│   ├── pak01_109.vpk
+│   ├── pak01_110.vpk
+│   ├── pak01_111.vpk
+│   ├── pak01_112.vpk
+│   ├── pak01_113.vpk
+│   ├── pak01_114.vpk
+│   ├── pak01_115.vpk
+│   ├── pak01_116.vpk
+│   ├── pak01_117.vpk
+│   ├── pak01_118.vpk
+│   ├── pak01_119.vpk
+│   ├── pak01_120.vpk
+│   ├── pak01_121.vpk
+│   ├── pak01_122.vpk
+│   ├── pak01_123.vpk
+│   ├── pak01_124.vpk
+│   ├── pak01_125.vpk
+│   ├── pak01_126.vpk
+│   ├── pak01_127.vpk
+│   ├── pak01_128.vpk
+│   ├── pak01_129.vpk
+│   ├── pak01_130.vpk
+│   ├── pak01_131.vpk
+│   ├── pak01_132.vpk
+│   ├── pak01_133.vpk
+│   ├── pak01_134.vpk
+│   ├── pak01_135.vpk
+│   ├── pak01_136.vpk
+│   ├── pak01_137.vpk
+│   ├── pak01_138.vpk
+│   ├── pak01_139.vpk
+│   ├── pak01_140.vpk
+│   ├── pak01_141.vpk
+│   ├── pak01_142.vpk
+│   ├── pak01_143.vpk
+│   ├── pak01_144.vpk
+│   ├── pak01_145.vpk
+│   ├── pak01_146.vpk
+│   ├── pak01_147.vpk
+│   ├── pak01_148.vpk
+│   ├── pak01_149.vpk
+│   ├── pak01_150.vpk
+│   ├── pak01_151.vpk
+│   ├── pak01_152.vpk
+│   ├── pak01_153.vpk
+│   ├── pak01_154.vpk
+│   ├── pak01_155.vpk
+│   ├── pak01_156.vpk
+│   ├── pak01_157.vpk
+│   ├── pak01_158.vpk
+│   ├── pak01_159.vpk
+│   ├── pak01_160.vpk
+│   ├── pak01_161.vpk
+│   ├── pak01_162.vpk
+│   ├── pak01_163.vpk
+│   ├── pak01_164.vpk
+│   ├── pak01_165.vpk
+│   ├── pak01_166.vpk
+│   ├── pak01_167.vpk
+│   ├── pak01_168.vpk
+│   ├── pak01_169.vpk
+│   ├── pak01_170.vpk
+│   ├── pak01_171.vpk
+│   ├── pak01_172.vpk
+│   ├── pak01_173.vpk
+│   ├── pak01_174.vpk
+│   ├── pak01_175.vpk
+│   ├── pak01_176.vpk
+│   ├── pak01_177.vpk
+│   ├── pak01_178.vpk
+│   ├── pak01_179.vpk
+│   ├── pak01_180.vpk
+│   ├── pak01_181.vpk
+│   ├── pak01_182.vpk
+│   ├── pak01_183.vpk
+│   ├── pak01_184.vpk
+│   ├── pak01_185.vpk
+│   ├── pak01_186.vpk
+│   ├── pak01_187.vpk
+│   ├── pak01_188.vpk
+│   ├── pak01_189.vpk
+│   ├── pak01_190.vpk
+│   ├── pak01_191.vpk
+│   ├── pak01_192.vpk
+│   ├── pak01_193.vpk
+│   ├── pak01_dir.vpk
+│   ├── pakxv_audiochinese_000.vpk
+│   ├── pakxv_audiochinese_001.vpk
+│   ├── pakxv_audiochinese_002.vpk
+│   ├── pakxv_audiochinese_003.vpk
+│   ├── pakxv_audiochinese_004.vpk
+│   ├── pakxv_audiochinese_005.vpk
+│   ├── pakxv_audiochinese_006.vpk
+│   ├── pakxv_audiochinese_007.vpk
+│   ├── pakxv_audiochinese_dir.vpk
+│   ├── pakxv_lowviolence_000.vpk
+│   ├── pakxv_lowviolence_dir.vpk
+│   ├── pakxv_perfectworld_000.vpk
+│   ├── pakxv_perfectworld_001.vpk
+│   ├── pakxv_perfectworld_002.vpk
+│   ├── pakxv_perfectworld_dir.vpk
+│   ├── panorama
+│   │   ├── code.pbin
+│   │   ├── fonts
+│   │   │   ├── conf.d
+│   │   │   │   ├── 20-aliases-default-win.conf
+│   │   │   │   ├── 20-fix-cantarell.conf
+│   │   │   │   ├── 21-aliases-wine-win7-inf.conf
+│   │   │   │   ├── 30-non-latin-inf-win.conf
+│   │   │   │   ├── 41-repl-os-win.conf
+│   │   │   │   ├── 42-repl-global.conf
+│   │   │   │   ├── 43-repl-tt-traced-bitmap.conf
+│   │   │   │   ├── 44-repl-corrective.conf
+│   │   │   │   ├── 50-base-rendering-win7-winxp.conf
+│   │   │   │   ├── 60-group-non-tt-fonts.conf
+│   │   │   │   ├── 60-group-tt-fonts.conf
+│   │   │   │   ├── 61-group-non-tt-rendering-inf-7-xp-lin.conf
+│   │   │   │   ├── 61-group-tt-rendering-inf-7-xp.conf
+│   │   │   │   ├── 62-tt-monospace-rendering.conf
+│   │   │   │   ├── 62-tt-traced-bitmap-rendering.conf
+│   │   │   │   ├── 65-override.conf
+│   │   │   │   ├── 70-forced-synthetic.conf
+│   │   │   │   ├── 80-selective-rendering-inf-7-xp.conf
+│   │   │   │   ├── 80-selective-rendering-inf-win-lin.conf
+│   │   │   │   ├── 81-final-rendering-inf-7-xp.conf
+│   │   │   │   ├── 90-no-synthetic.conf
+│   │   │   │   ├── 90-reject.conf
+│   │   │   │   └── 95-valve.conf
+│   │   │   ├── fonts.conf
+│   │   │   ├── notoextracondensedbolditalic.vfont
+│   │   │   ├── notomono-regular.vfont
+│   │   │   ├── notosans-bolditalic.vfont
+│   │   │   ├── notosans-bold.vfont
+│   │   │   ├── notosans-extracondensedbolditalic.vfont
+│   │   │   ├── notosans-italic.vfont
+│   │   │   ├── notosansjp-bold.vfont
+│   │   │   ├── notosansjp-light.vfont
+│   │   │   ├── notosansjp-regular.vfont
+│   │   │   ├── notosanskr-bold.vfont
+│   │   │   ├── notosanskr-light.vfont
+│   │   │   ├── notosanskr-regular.vfont
+│   │   │   ├── notosans-regular.vfont
+│   │   │   ├── notosanssc-bold.vfont
+│   │   │   ├── notosanssc-light.vfont
+│   │   │   ├── notosanssc-regular.vfont
+│   │   │   ├── notosanssymbols-regular.vfont
+│   │   │   ├── notosanstc-bold.vfont
+│   │   │   ├── notosanstc-light.vfont
+│   │   │   ├── notosanstc-regular.vfont
+│   │   │   ├── notosansthai-bold.vfont
+│   │   │   ├── notosansthai-light.vfont
+│   │   │   ├── notosansthai-regular.vfont
+│   │   │   ├── notoserif-bold.vfont
+│   │   │   ├── notoserif-boliitalic.vfont
+│   │   │   ├── notoserif-italic.vfont
+│   │   │   ├── notoserif-regular.vfont
+│   │   │   ├── stratum2bold_monodigit.vfont
+│   │   │   ├── stratum2bold.vfont
+│   │   │   ├── stratum2light.vfont
+│   │   │   ├── stratum2medium.vfont
+│   │   │   ├── stratum2regular_monodigit.vfont
+│   │   │   └── stratum2regular.vfont
+│   │   └── videos
+│   │       ├── acknowledge540p.webm
+│   │       ├── acknowledge720p.webm
+│   │       ├── acknowledge.webm
+│   │       ├── ancient540.webm
+│   │       ├── ancient720.webm
+│   │       ├── ancient.webm
+│   │       ├── anubis540.webm
+│   │       ├── anubis720.webm
+│   │       ├── anubis.webm
+│   │       ├── apollo540.webm
+│   │       ├── apollo720.webm
+│   │       ├── apollo.webm
+│   │       ├── background_movie_op10_720.webm
+│   │       ├── background_movie_op10.webm
+│   │       ├── blacksite540p.webm
+│   │       ├── blacksite720p.webm
+│   │       ├── blacksite.webm
+│   │       ├── blue.webm
+│   │       ├── bonus.webm
+│   │       ├── broken_fang_launch540.webm
+│   │       ├── broken_fang_launch720.webm
+│   │       ├── broken_fang_launch.webm
+│   │       ├── cbble540p.webm
+│   │       ├── cbble720p.webm
+│   │       ├── cbble.webm
+│   │       ├── digital_glitch.webm
+│   │       ├── dz_blacksite_preview.webm
+│   │       ├── dz_county_preview.webm
+│   │       ├── dz_ember_preview.webm
+│   │       ├── dz_frostbite_preview.webm
+│   │       ├── dz_junglety_preview.webm
+│   │       ├── dz_sirocco_preview.webm
+│   │       ├── dz_vineyard_preview.webm
+│   │       ├── engage540.webm
+│   │       ├── engage720.webm
+│   │       ├── engage.webm
+│   │       ├── gobutton.webm
+│   │       ├── guard540.webm
+│   │       ├── guard720.webm
+│   │       ├── guard.webm
+│   │       ├── intro720p.webm
+│   │       ├── intro-perfectworld720p.webm
+│   │       ├── intro-perfectworld.webm
+│   │       ├── intro.webm
+│   │       ├── mutiny540.webm
+│   │       ├── mutiny720.webm
+│   │       ├── mutiny.webm
+│   │       ├── mvp.webm
+│   │       ├── nuke540p.webm
+│   │       ├── nuke720p.webm
+│   │       ├── nuke.webm
+│   │       ├── op11_underwater540.webm
+│   │       ├── op11_underwater720.webm
+│   │       ├── op11_underwater.webm
+│   │       ├── op9_main540p.webm
+│   │       ├── op9_main720p.webm
+│   │       ├── op9_mainmenu540p.webm
+│   │       ├── op9_mainmenu720p.webm
+│   │       ├── op9_mainmenu.webm
+│   │       ├── op9_main.webm
+│   │       ├── operation_loading.webm
+│   │       ├── op_riptide_launch_1540.webm
+│   │       ├── op_riptide_launch_1720.webm
+│   │       ├── op_riptide_launch_1_pw540.webm
+│   │       ├── op_riptide_launch_1_pw720.webm
+│   │       ├── op_riptide_launch_1_pw.webm
+│   │       ├── op_riptide_launch_1.webm
+│   │       ├── op_riptide_launch_2540.webm
+│   │       ├── op_riptide_launch_2720.webm
+│   │       ├── op_riptide_launch_2_pw540.webm
+│   │       ├── op_riptide_launch_2_pw720.webm
+│   │       ├── op_riptide_launch_2_pw.webm
+│   │       ├── op_riptide_launch_2.webm
+│   │       ├── pink_ct.webm
+│   │       ├── pink_t.webm
+│   │       ├── purple.webm
+│   │       ├── rankbar.webm
+│   │       ├── red.webm
+│   │       ├── riptide_logo_loop.webm
+│   │       ├── search540p.webm
+│   │       ├── search720p.webm
+│   │       ├── search.webm
+│   │       ├── sirocco540.webm
+│   │       ├── sirocco720.webm
+│   │       ├── sirocco_night540p.webm
+│   │       ├── sirocco_night720p.webm
+│   │       ├── sirocco_night.webm
+│   │       ├── sirocco.webm
+│   │       ├── splat.webm
+│   │       ├── survival_promo.webm
+│   │       ├── survival_winner.webm
+│   │       ├── swamp540.webm
+│   │       ├── swamp720.webm
+│   │       ├── swamp.webm
+│   │       ├── tiers_bg.webm
+│   │       ├── tournament_bg540p.webm
+│   │       ├── tournament_bg720p.webm
+│   │       ├── tournament_bg.webm
+│   │       ├── trailer_0.webm
+│   │       ├── trailer_1.webm
+│   │       ├── vertigo540.webm
+│   │       ├── vertigo720.webm
+│   │       ├── vertigo.webm
+│   │       ├── vs_bg.webm
+│   │       ├── zoo_alpha.webm
+│   │       └── zoo_no_alpha.webm
+│   ├── pure_server_whitelist.txt
+│   ├── radial_quickinventory.txt
+│   ├── radial_radio.txt
+│   ├── README.md
+│   ├── rebuy.txt
+│   ├── resource
+│   │   ├── bfacs.txt
+│   │   ├── block.cur
+│   │   ├── boxrocket_english.txt
+│   │   ├── boxrocket.vfont
+│   │   ├── chat_czech.txt
+│   │   ├── chat_danish.txt
+│   │   ├── chat_dutch.txt
+│   │   ├── chat_finnish.txt
+│   │   ├── chat_french.txt
+│   │   ├── chat_german.txt
+│   │   ├── chat_hungarian.txt
+│   │   ├── chat_italian.txt
+│   │   ├── chat_japanese.txt
+│   │   ├── chat_koreana.txt
+│   │   ├── chat_korean.txt
+│   │   ├── chat_norwegian.txt
+│   │   ├── chat_polish.txt
+│   │   ├── chat_portuguese.txt
+│   │   ├── chat_romanian.txt
+│   │   ├── chat_russian.txt
+│   │   ├── chat_schinese.txt
+│   │   ├── chat_spanish.txt
+│   │   ├── chat_swedish.txt
+│   │   ├── chat_tchinese.txt
+│   │   ├── colorpicker.cur
+│   │   ├── crosshair.cur
+│   │   ├── csd.vfont
+│   │   ├── csgo_brazilian.txt
+│   │   ├── csgo_bulgarian.txt
+│   │   ├── csgo_czech.txt
+│   │   ├── csgo_danish.txt
+│   │   ├── csgo_dutch.txt
+│   │   ├── csgo_english.txt
+│   │   ├── csgo_finnish.txt
+│   │   ├── csgo_french.txt
+│   │   ├── csgo_german.txt
+│   │   ├── csgo_greek.txt
+│   │   ├── csgo_hungarian.txt
+│   │   ├── csgo_italian.txt
+│   │   ├── csgo_japanese.txt
+│   │   ├── csgo_koreana.txt
+│   │   ├── csgo_korean.txt
+│   │   ├── csgo_latam.txt
+│   │   ├── csgo_norwegian.txt
+│   │   ├── csgo_pirate.txt
+│   │   ├── csgo_polish.txt
+│   │   ├── csgo_portuguese.txt
+│   │   ├── csgo_romanian.txt
+│   │   ├── csgo_russian.txt
+│   │   ├── csgo_schinese_pw.txt
+│   │   ├── csgo_schinese.txt
+│   │   ├── csgo_spanish.txt
+│   │   ├── csgo_swedish.txt
+│   │   ├── csgo_tchinese.txt
+│   │   ├── csgo_thai.txt
+│   │   ├── csgo_turkish.txt
+│   │   ├── csgo_ukrainian.txt
+│   │   ├── csgo_vietnamese.txt
+│   │   ├── cslogo.vfont
+│   │   ├── cstrike.vfont
+│   │   ├── cs.vfont
+│   │   ├── dmecontrols_english.txt
+│   │   ├── drag_copy.cur
+│   │   ├── drag_link.cur
+│   │   ├── drag_move.cur
+│   │   ├── entity.cur
+│   │   ├── eyedropper.cur
+│   │   ├── fake_microphone_meter.tga
+│   │   ├── flash
+│   │   │   ├── acknowlegepanel.swf
+│   │   │   ├── autodisconnect.swf
+│   │   │   ├── avatar.swf
+│   │   │   ├── background.swf
+│   │   │   ├── buy-menu.swf
+│   │   │   ├── callvote.swf
+│   │   │   ├── chat.swf
+│   │   │   ├── chooseteam.swf
+│   │   │   ├── colorlib.swf
+│   │   │   ├── craftingpanel.swf
+│   │   │   ├── credits.swf
+│   │   │   ├── cursor.swf
+│   │   │   ├── demo_avatars
+│   │   │   │   ├── csgo_avatar_0.dds
+│   │   │   │   ├── csgo_avatar_1.dds
+│   │   │   │   ├── csgo_avatar_2.dds
+│   │   │   │   ├── csgo_avatar_3.dds
+│   │   │   │   ├── csgo_avatar_4.dds
+│   │   │   │   ├── csgo_avatar_5.dds
+│   │   │   │   ├── csgo_avatar_6.dds
+│   │   │   │   ├── csgo_avatar_7.dds
+│   │   │   │   ├── csgo_avatar_8.dds
+│   │   │   │   └── csgo_avatar_9.dds
+│   │   │   ├── fontlib_extra.swf
+│   │   │   ├── fontlib_japanese.swf
+│   │   │   ├── fontlib_korean.swf
+│   │   │   ├── fontlib_latin.swf
+│   │   │   ├── fontlib_russian.swf
+│   │   │   ├── fontlib_schinese.swf
+│   │   │   ├── fontlib.swf
+│   │   │   ├── fontlib_tchinese.swf
+│   │   │   ├── fontmapping.cfg
+│   │   │   ├── friendslisterpanel.swf
+│   │   │   ├── gamebackground.swf
+│   │   │   ├── gameuirootmovie.swf
+│   │   │   ├── grime.swf
+│   │   │   ├── howtoplay.swf
+│   │   │   ├── hudalertspanel.swf
+│   │   │   ├── huddamageindicator.swf
+│   │   │   ├── huddeathnotification.swf
+│   │   │   ├── hudfreezepanel.swf
+│   │   │   ├── hudhealtharmormodule.swf
+│   │   │   ├── hudhelpachievementmodule.swf
+│   │   │   ├── hudplayercounttime.swf
+│   │   │   ├── hudradarmodule.swf
+│   │   │   ├── hudreticle.swf
+│   │   │   ├── hudscreenshotpanel.swf
+│   │   │   ├── hudtrialtimer.swf
+│   │   │   ├── hudvoicestatus.swf
+│   │   │   ├── hudvotepanel.swf
+│   │   │   ├── hudweaponmodule.swf
+│   │   │   ├── hudweaponselected.swf
+│   │   │   ├── hudwinpanel.swf
+│   │   │   ├── iconlib.swf
+│   │   │   ├── images
+│   │   │   │   └── achievements
+│   │   │   │       ├── avenge_friend.jpg
+│   │   │   │       ├── base_scamper.jpg
+│   │   │   │       ├── bloodless_victory.jpg
+│   │   │   │       ├── bomb_defuse_close_call.jpg
+│   │   │   │       ├── bomb_defuse_low.jpg
+│   │   │   │       ├── bomb_defuse_needed_kit.jpg
+│   │   │   │       ├── bomb_multikill.jpg
+│   │   │   │       ├── bomb_plant_in_25_seconds.jpg
+│   │   │   │       ├── bomb_plant_low.jpg
+│   │   │   │       ├── born_ready.jpg
+│   │   │   │       ├── break_props.jpg
+│   │   │   │       ├── break_windows.jpg
+│   │   │   │       ├── cause_friendly_fire_with_flashbang.jpg
+│   │   │   │       ├── concurrent_dominations.jpg
+│   │   │   │       ├── damage_no_kill.jpg
+│   │   │   │       ├── dead_grenade_kill.jpg
+│   │   │   │       ├── defuse_defense.jpg
+│   │   │   │       ├── domination_overkills_high.jpg
+│   │   │   │       ├── domination_overkills_low.jpg
+│   │   │   │       ├── domination_overkills_match.jpg
+│   │   │   │       ├── dominations_high.jpg
+│   │   │   │       ├── dominations_low.jpg
+│   │   │   │       ├── donate_weapons.jpg
+│   │   │   │       ├── earn_money_high.jpg
+│   │   │   │       ├── earn_money_low.jpg
+│   │   │   │       ├── earn_money_med.jpg
+│   │   │   │       ├── extended_domination.jpg
+│   │   │   │       ├── famas_expert02.jpg
+│   │   │   │       ├── fast_hostage_rescue.jpg
+│   │   │   │       ├── fast_round_win.jpg
+│   │   │   │       ├── flawless_victory.jpg
+│   │   │   │       ├── give_damage_high.jpg
+│   │   │   │       ├── give_damage_low.jpg
+│   │   │   │       ├── give_damage_med.jpg
+│   │   │   │       ├── goose_chase.jpg
+│   │   │   │       ├── grenade_multikill.jpg
+│   │   │   │       ├── gun_game_conservationist.jpg
+│   │   │   │       ├── gun_game_first_kill.jpg
+│   │   │   │       ├── gun_game_first_thing_first.jpg
+│   │   │   │       ├── gun_game_kill_knifer.jpg
+│   │   │   │       ├── gun_game_knife_kill_knifer.jpg
+│   │   │   │       ├── gun_game_rampage.jpg
+│   │   │   │       ├── gun_game_rounds_high.jpg
+│   │   │   │       ├── gun_game_rounds_low.jpg
+│   │   │   │       ├── gun_game_rounds_med.jpg
+│   │   │   │       ├── gun_game_select_suicide_with_knife.jpg
+│   │   │   │       ├── gun_game_smg_kill_knifer.jpg
+│   │   │   │       ├── gun_game_target_secured.jpg
+│   │   │   │       ├── hat_trick_gray.jpg
+│   │   │   │       ├── headshots_in_round.jpg
+│   │   │   │       ├── headshots.jpg
+│   │   │   │       ├── hip_shot.jpg
+│   │   │   │       ├── immovable_object.jpg
+│   │   │   │       ├── kill_bomb_defuser.jpg
+│   │   │   │       ├── kill_bomb_pickup.jpg
+│   │   │   │       ├── killed_defuser_with_grenade.jpg
+│   │   │   │       ├── kill_enemies_while_blind_hard.jpg
+│   │   │   │       ├── kill_enemies_while_blind.jpg
+│   │   │   │       ├── kill_enemy_ak47.jpg
+│   │   │   │       ├── kill_enemy_aug.jpg
+│   │   │   │       ├── kill_enemy_awp.jpg
+│   │   │   │       ├── kill_enemy_bizon.jpg
+│   │   │   │       ├── kill_enemy_blinded.jpg
+│   │   │   │       ├── kill_enemy_deagle.jpg
+│   │   │   │       ├── kill_enemy_elite.jpg
+│   │   │   │       ├── kill_enemy_famas.jpg
+│   │   │   │       ├── kill_enemy_fiveseven.jpg
+│   │   │   │       ├── kill_enemy_g3sg1.jpg
+│   │   │   │       ├── kill_enemy_galilar.jpg
+│   │   │   │       ├── kill_enemy_glock.jpg
+│   │   │   │       ├── kill_enemy_hegrenade.jpg
+│   │   │   │       ├── kill_enemy_high.jpg
+│   │   │   │       ├── kill_enemy_hkp2000.jpg
+│   │   │   │       ├── kill_enemy_in_air.jpg
+│   │   │   │       ├── kill_enemy_knife.jpg
+│   │   │   │       ├── kill_enemy_last_bullet.jpg
+│   │   │   │       ├── kill_enemy_low.jpg
+│   │   │   │       ├── kill_enemy_m249.jpg
+│   │   │   │       ├── kill_enemy_m4a1.jpg
+│   │   │   │       ├── kill_enemy_mac10.jpg
+│   │   │   │       ├── kill_enemy_mag7.jpg
+│   │   │   │       ├── kill_enemy_med.jpg
+│   │   │   │       ├── kill_enemy_molotov.jpg
+│   │   │   │       ├── kill_enemy_mp7.jpg
+│   │   │   │       ├── kill_enemy_mp9.jpg
+│   │   │   │       ├── kill_enemy_negev.jpg
+│   │   │   │       ├── kill_enemy_nova.jpg
+│   │   │   │       ├── kill_enemy_p250.jpg
+│   │   │   │       ├── kill_enemy_p90.jpg
+│   │   │   │       ├── kill_enemy_reloading.jpg
+│   │   │   │       ├── kill_enemy_sawedoff.jpg
+│   │   │   │       ├── kill_enemy_scar20.jpg
+│   │   │   │       ├── kill_enemy_sg556.jpg
+│   │   │   │       ├── kill_enemy_ssg08.jpg
+│   │   │   │       ├── kill_enemy_taser.jpg
+│   │   │   │       ├── kill_enemy_team.jpg
+│   │   │   │       ├── kill_enemy_tec9.jpg
+│   │   │   │       ├── kill_enemy_ump45.jpg
+│   │   │   │       ├── kill_enemy_xm1014.jpg
+│   │   │   │       ├── killer_and_enemy_in_air.jpg
+│   │   │   │       ├── kill_hostage_rescuer.jpg
+│   │   │   │       ├── killing_spree_ender.jpg
+│   │   │   │       ├── killing_spree.jpg
+│   │   │   │       ├── kill_low_damage.jpg
+│   │   │   │       ├── kills_enemy_weapon.jpg
+│   │   │   │       ├── kill_snipers.jpg
+│   │   │   │       ├── kill_sniper_with_knife.jpg
+│   │   │   │       ├── kill_sniper_with_sniper.jpg
+│   │   │   │       ├── kills_with_multiple_guns.jpg
+│   │   │   │       ├── kill_two_with_one_shot.jpg
+│   │   │   │       ├── kill_when_at_low_health.jpg
+│   │   │   │       ├── kill_while_in_air.jpg
+│   │   │   │       ├── kill_with_every_weapon.jpg
+│   │   │   │       ├── kill_with_own_gun.jpg
+│   │   │   │       ├── last_player_alive.jpg
+│   │   │   │       ├── lossless_extermination.jpg
+│   │   │   │       ├── marcsman.jpg
+│   │   │   │       ├── medalist.jpg
+│   │   │   │       ├── meta_pistol.jpg
+│   │   │   │       ├── meta_rifle.jpg
+│   │   │   │       ├── meta_shotgun.jpg
+│   │   │   │       ├── meta_smg.jpg
+│   │   │   │       ├── meta_weaponmaster.jpg
+│   │   │   │       ├── one_shot_one_kill.jpg
+│   │   │   │       ├── pistol_round_knife_kill.jpg
+│   │   │   │       ├── play_every_gungame_map.jpg
+│   │   │   │       ├── rescue_all_hostages.jpg
+│   │   │   │       ├── rescue_hostages_low.jpg
+│   │   │   │       ├── rescue_hostages_med.jpg
+│   │   │   │       ├── revenges_high.jpg
+│   │   │   │       ├── revenges_low.jpg
+│   │   │   │       ├── run_of_the_mill.jpg
+│   │   │   │       ├── silent_win.jpg
+│   │   │   │       ├── sm1014_expert.jpg
+│   │   │   │       ├── still_alive.jpg
+│   │   │   │       ├── survive_grenade.jpg
+│   │   │   │       ├── survive_many_attacks.jpg
+│   │   │   │       ├── tourist.jpg
+│   │   │   │       ├── tr_bomb_defuse_low.jpg
+│   │   │   │       ├── tr_bomb_plant_low.jpg
+│   │   │   │       ├── unstoppable_force.jpg
+│   │   │   │       ├── win_bomb_defuse.jpg
+│   │   │   │       ├── win_bomb_plant_after_recovery.jpg
+│   │   │   │       ├── win_bomb_plant.jpg
+│   │   │   │       ├── win_dual_duel.jpg
+│   │   │   │       ├── win_every_gungame_map.jpg
+│   │   │   │       ├── win_gun_game_rounds_extreme.jpg
+│   │   │   │       ├── win_gun_game_rounds_high.jpg
+│   │   │   │       ├── win_gun_game_rounds_low.jpg
+│   │   │   │       ├── win_gun_game_rounds_med.jpg
+│   │   │   │       ├── win_gun_game_rounds_ultimate.jpg
+│   │   │   │       ├── win_knife_fights_high.jpg
+│   │   │   │       ├── win_knife_fights_low.jpg
+│   │   │   │       ├── win_map_ar_baggage.jpg
+│   │   │   │       ├── win_map_ar_shoots.jpg
+│   │   │   │       ├── win_map_cs_italy.jpg
+│   │   │   │       ├── win_map_cs_office.jpg
+│   │   │   │       ├── win_map_de_aztec.jpg
+│   │   │   │       ├── win_map_de_bank.jpg
+│   │   │   │       ├── win_map_de_boathouse.jpg
+│   │   │   │       ├── win_map_de_dust2.jpg
+│   │   │   │       ├── win_map_de_dust.jpg
+│   │   │   │       ├── win_map_de_house.jpg
+│   │   │   │       ├── win_map_de_inferno.jpg
+│   │   │   │       ├── win_map_de_lake.jpg
+│   │   │   │       ├── win_map_de_nuke.jpg
+│   │   │   │       ├── win_map_de_safehouse.jpg
+│   │   │   │       ├── win_map_de_shacks.jpg
+│   │   │   │       ├── win_map_de_shorttrain.jpg
+│   │   │   │       ├── win_map_de_stmarc.jpg
+│   │   │   │       ├── win_map_de_sugarcane.jpg
+│   │   │   │       ├── win_map_de_train.jpg
+│   │   │   │       ├── win_map_gg_baggage.jpg
+│   │   │   │       ├── win_map_gg_vietnam.jpg
+│   │   │   │       ├── win_pistolrounds_high.jpg
+│   │   │   │       ├── win_pistolrounds_low.jpg
+│   │   │   │       ├── win_pistolrounds_med.jpg
+│   │   │   │       ├── win_rounds_high.jpg
+│   │   │   │       ├── win_rounds_low.jpg
+│   │   │   │       ├── win_rounds_med.jpg
+│   │   │   │       └── win_rounds_without_buying.jpg
+│   │   │   ├── ime.swf
+│   │   │   ├── inventorypanelmaster.swf
+│   │   │   ├── inventorypanel.swf
+│   │   │   ├── itempickup.swf
+│   │   │   ├── itemtilesmall.swf
+│   │   │   ├── journalpanel.swf
+│   │   │   ├── leaderboards.swf
+│   │   │   ├── legals.swf
+│   │   │   ├── loading-blank.swf
+│   │   │   ├── loadingiconslib.swf
+│   │   │   ├── loading.swf
+│   │   │   ├── loadoutpanel.swf
+│   │   │   ├── lobbybrowser.swf
+│   │   │   ├── lobby.swf
+│   │   │   ├── mainmenubanner.swf
+│   │   │   ├── mainmenublogpanel.swf
+│   │   │   ├── mainmenuelevatedstatuspanel.swf
+│   │   │   ├── mainmenumissionspanel.swf
+│   │   │   ├── mainmenunewspanel.swf
+│   │   │   ├── mainmenuoperationpayback.swf
+│   │   │   ├── mainmenuoverwatchpanel.swf
+│   │   │   ├── mainmenuselectpanel.swf
+│   │   │   ├── mainmenustreampanel.swf
+│   │   │   ├── mainmenustreamspanel.swf
+│   │   │   ├── mainmenu.swf
+│   │   │   ├── mainmenuwarningspanel.swf
+│   │   │   ├── mainuirootmovie.swf
+│   │   │   ├── maplib.swf
+│   │   │   ├── mapoverview.swf
+│   │   │   ├── matchitemdropsreveal.swf
+│   │   │   ├── medals.swf
+│   │   │   ├── medalstatsscreen.swf
+│   │   │   ├── message-box-operation-payback-activate.swf
+│   │   │   ├── message-box-operation-payback.swf
+│   │   │   ├── message-box.swf
+│   │   │   ├── money.swf
+│   │   │   ├── motioncalibration.swf
+│   │   │   ├── operationmapvotepanel.swf
+│   │   │   ├── optionsmenu.swf
+│   │   │   ├── overwatchresolution.swf
+│   │   │   ├── pausebackground.swf
+│   │   │   ├── pausemenu.swf
+│   │   │   ├── playerdetails.swf
+│   │   │   ├── playerprofilepanel.swf
+│   │   │   ├── portraitsbooth2.swf
+│   │   │   ├── portraitsbooth.swf
+│   │   │   ├── portraitscocienaroizaki.swf
+│   │   │   ├── portraitshennequet.swf
+│   │   │   ├── portraitsimogen.swf
+│   │   │   ├── portraitskincaide.swf
+│   │   │   ├── portraitsriley.swf
+│   │   │   ├── portraitsrona.swf
+│   │   │   ├── portraitsturner.swf
+│   │   │   ├── portraitsvaleria.swf
+│   │   │   ├── radiopanel.swf
+│   │   │   ├── rareitemicon.swf
+│   │   │   ├── rosettaselector.swf
+│   │   │   ├── scoreboard.swf
+│   │   │   ├── settings.swf
+│   │   │   ├── sharedlib.swf
+│   │   │   ├── single-player.swf
+│   │   │   ├── spectatorgraph.swf
+│   │   │   ├── spectatormode.swf
+│   │   │   ├── spectator.swf
+│   │   │   ├── splitscreensignon.swf
+│   │   │   ├── startscreen.swf
+│   │   │   ├── steamlogin.swf
+│   │   │   ├── stickerapplyanim.swf
+│   │   │   ├── storelisterpanel.swf
+│   │   │   ├── storetile.swf
+│   │   │   ├── tooltips.swf
+│   │   │   └── watchpanel.swf
+│   │   ├── futurot.vfont
+│   │   ├── game_1bpp.ico
+│   │   ├── game.icns
+│   │   ├── game.ico
+│   │   ├── game-icon.bmp
+│   │   ├── game_menu_mouseover.tga
+│   │   ├── game_menu.tga
+│   │   ├── gameui_czech.txt
+│   │   ├── gameui_danish.txt
+│   │   ├── gameui_dutch.txt
+│   │   ├── gameui_finnish.txt
+│   │   ├── gameui_french.txt
+│   │   ├── gameui_german.txt
+│   │   ├── gameui_hungarian.txt
+│   │   ├── gameui_italian.txt
+│   │   ├── gameui_japanese.txt
+│   │   ├── gameui_koreana.txt
+│   │   ├── gameui_korean.txt
+│   │   ├── gameui_norwegian.txt
+│   │   ├── gameui_polish.txt
+│   │   ├── gameui_portuguese.txt
+│   │   ├── gameui_romanian.txt
+│   │   ├── gameui_russian.txt
+│   │   ├── gameui_schinese.txt
+│   │   ├── gameui_spanish.txt
+│   │   ├── gameui_swedish.txt
+│   │   ├── gameui_tchinese.txt
+│   │   ├── gameui_thai.txt
+│   │   ├── halflife2.vfont
+│   │   ├── hintconfig.txt
+│   │   ├── hl2crosshairs.vfont
+│   │   ├── hl2ep2.vfont
+│   │   ├── icon_ct_1bpp.ico
+│   │   ├── icon_t_1bpp.ico
+│   │   ├── ifm_cliproll.cur
+│   │   ├── ifm_cliprsr.cur
+│   │   ├── ifm_clipscale.cur
+│   │   ├── ifm_curve.cur
+│   │   ├── ifm_dragin_creategap.cur
+│   │   ├── ifm_dragin.cur
+│   │   ├── ifm_dragin_roll.cur
+│   │   ├── ifm_dragin_scale.cur
+│   │   ├── ifm_dragout_creategap.cur
+│   │   ├── ifm_dragout.cur
+│   │   ├── ifm_dragout_roll.cur
+│   │   ├── ifm_dragout_scale.cur
+│   │   ├── ifm_grab.cur
+│   │   ├── ifm_inout.cur
+│   │   ├── ifm_inout_rr.cur
+│   │   ├── ifm_inout_rs.cur
+│   │   ├── ifm_inout_scale.cur
+│   │   ├── ifm_inout_sr.cur
+│   │   ├── ifm_inout_ss.cur
+│   │   ├── ifm_move.cur
+│   │   ├── ifm_multiselect_after.cur
+│   │   ├── ifm_scale_all.cur
+│   │   ├── ifm_scale_horizontal.cur
+│   │   ├── ifm_scaler.cur
+│   │   ├── ifm_scale_vertical.cur
+│   │   ├── ifm_select_add.cur
+│   │   ├── ifm_select_after.cur
+│   │   ├── ifm_select_remove.cur
+│   │   ├── ifm_select_toggle.cur
+│   │   ├── ifm_ts_doubleline.cur
+│   │   ├── ifm_ts_full_region.cur
+│   │   ├── ifm_ts_line.cur
+│   │   ├── ifm_ts_region.cur
+│   │   ├── ifm_zoom_horizontal.cur
+│   │   ├── ifm_zoom_vertical.cur
+│   │   ├── jumptotime.cur
+│   │   ├── kfacs.txt
+│   │   ├── magnify.cur
+│   │   ├── mic_meter_dead.tga
+│   │   ├── mic_meter_live.tga
+│   │   ├── mp3player_english.txt
+│   │   ├── mp3settings.txt
+│   │   ├── newobj.cur
+│   │   ├── overviews
+│   │   │   ├── accuracy_target_enemy.txt
+│   │   │   ├── ar_baggage_radar.dds
+│   │   │   ├── ar_baggage.txt
+│   │   │   ├── ar_dizzy_radar.dds
+│   │   │   ├── ar_dizzy.txt
+│   │   │   ├── ar_lunacy_radar.dds
+│   │   │   ├── ar_lunacy.txt
+│   │   │   ├── ar_monastery_radar.dds
+│   │   │   ├── ar_monastery.txt
+│   │   │   ├── ar_shoots_radar.dds
+│   │   │   ├── ar_shoots.txt
+│   │   │   ├── coop_autumn_radar.dds
+│   │   │   ├── coop_autumn.txt
+│   │   │   ├── coop_cementplant_radar.dds
+│   │   │   ├── coop_cementplant_radar_spectate.dds
+│   │   │   ├── coop_cementplant.txt
+│   │   │   ├── coop_fall_radar.dds
+│   │   │   ├── coop_fall.txt
+│   │   │   ├── coop_kasbah_radar.dds
+│   │   │   ├── coop_kasbah.txt
+│   │   │   ├── cs_agency_radar.dds
+│   │   │   ├── cs_agency_radar_spectate.dds
+│   │   │   ├── cs_agency.txt
+│   │   │   ├── cs_apollo_radar.dds
+│   │   │   ├── cs_apollo.txt
+│   │   │   ├── cs_assault_radar.dds
+│   │   │   ├── cs_assault.txt
+│   │   │   ├── cs_backalley_radar.dds
+│   │   │   ├── cs_backalley_radar_spectate.dds
+│   │   │   ├── cs_backalley.txt
+│   │   │   ├── cs_climb_layer1_radar.dds
+│   │   │   ├── cs_climb_radar.dds
+│   │   │   ├── cs_climb.txt
+│   │   │   ├── cs_cruise_radar.dds
+│   │   │   ├── cs_cruise_radar_spectate.dds
+│   │   │   ├── cs_cruise.txt
+│   │   │   ├── cs_downtown_radar.dds
+│   │   │   ├── cs_downtown_radar_spectate.dds
+│   │   │   ├── cs_insertion2_lower_radar.dds
+│   │   │   ├── cs_insertion2_radar.dds
+│   │   │   ├── cs_insertion2.txt
+│   │   │   ├── cs_insertion_radar.dds
+│   │   │   ├── cs_insertion_radar_spectate.dds
+│   │   │   ├── cs_insertion.txt
+│   │   │   ├── cs_italy_radar.dds
+│   │   │   ├── cs_italy.txt
+│   │   │   ├── cs_militia_lower_radar.dds
+│   │   │   ├── cs_militia_radar.dds
+│   │   │   ├── cs_militia.txt
+│   │   │   ├── cs_motel_radar.dds
+│   │   │   ├── cs_motel_radar_spectate.dds
+│   │   │   ├── cs_office_radar.dds
+│   │   │   ├── cs_office.txt
+│   │   │   ├── cs_rush_radar.dds
+│   │   │   ├── cs_rush_radar_spectate.dds
+│   │   │   ├── cs_rush.txt
+│   │   │   ├── cs_siege_radar.dds
+│   │   │   ├── cs_siege_radar_spectate.dds
+│   │   │   ├── cs_siege.txt
+│   │   │   ├── cs_thunder_radar.dds
+│   │   │   ├── cs_thunder_radar_spectate.dds
+│   │   │   ├── cs_workout_radar.dds
+│   │   │   ├── cs_workout.txt
+│   │   │   ├── de_abbey_radar.dds
+│   │   │   ├── de_abbey.txt
+│   │   │   ├── de_ali_radar.dds
+│   │   │   ├── de_ali_radar_spectate.dds
+│   │   │   ├── de_ali.txt
+│   │   │   ├── de_ancient_radar.dds
+│   │   │   ├── de_ancient.txt
+│   │   │   ├── de_anubis_radar.dds
+│   │   │   ├── de_anubis.txt
+│   │   │   ├── de_austria_radar.dds
+│   │   │   ├── de_austria_radar_spectate.dds
+│   │   │   ├── de_austria.txt
+│   │   │   ├── de_aztec_radar.dds
+│   │   │   ├── de_aztec_radar_spectate.dds
+│   │   │   ├── de_aztec.txt
+│   │   │   ├── de_bank_radar.dds
+│   │   │   ├── de_bank.txt
+│   │   │   ├── de_basalt_radar.dds
+│   │   │   ├── de_basalt.txt
+│   │   │   ├── de_bazaar_radar.dds
+│   │   │   ├── de_bazaar_radar_spectate.dds
+│   │   │   ├── de_bazaar.txt
+│   │   │   ├── de_biome_radar.dds
+│   │   │   ├── de_biome_radar_spectate.dds
+│   │   │   ├── de_biome.txt
+│   │   │   ├── de_blackgold_radar.dds
+│   │   │   ├── de_blackgold.txt
+│   │   │   ├── de_blagai_radar.dds
+│   │   │   ├── de_blagai_radar_spectate.dds
+│   │   │   ├── de_blagai.txt
+│   │   │   ├── de_boyard_radar.dds
+│   │   │   ├── de_boyard.txt
+│   │   │   ├── de_breach_radar.dds
+│   │   │   ├── de_breach.txt
+│   │   │   ├── de_cache_radar.dds
+│   │   │   ├── de_cache.txt
+│   │   │   ├── de_calavera_radar.dds
+│   │   │   ├── de_calavera.txt
+│   │   │   ├── de_canals_radar.dds
+│   │   │   ├── de_canals.txt
+│   │   │   ├── de_castle_radar.dds
+│   │   │   ├── de_castle_radar_spectate.dds
+│   │   │   ├── de_castle.txt
+│   │   │   ├── de_cbble_radar.dds
+│   │   │   ├── de_cbble.txt
+│   │   │   ├── de_chalice_radar.dds
+│   │   │   ├── de_chalice.txt
+│   │   │   ├── de_chinatown_radar.dds
+│   │   │   ├── de_chinatown_radar_spectate.dds
+│   │   │   ├── de_chinatown.txt
+│   │   │   ├── de_chlorine_radar.dds
+│   │   │   ├── de_chlorine.txt
+│   │   │   ├── de_coast_radar.dds
+│   │   │   ├── de_coast_radar_spectate.dds
+│   │   │   ├── de_coast.txt
+│   │   │   ├── de_crete_radar.dds
+│   │   │   ├── de_crete.txt
+│   │   │   ├── de_dust2_higher_radar.dds
+│   │   │   ├── de_dust2_radar.dds
+│   │   │   ├── de_dust2.txt
+│   │   │   ├── de_dust_radar.dds
+│   │   │   ├── de_dust_radar_spectate.dds
+│   │   │   ├── de_dust.txt
+│   │   │   ├── de_elysion_radar.dds
+│   │   │   ├── de_elysion.txt
+│   │   │   ├── de_empire_radar.dds
+│   │   │   ├── de_empire_radar_spectate.dds
+│   │   │   ├── de_empire.txt
+│   │   │   ├── de_engage_radar.dds
+│   │   │   ├── de_engage.txt
+│   │   │   ├── de_extraction_radar.dds
+│   │   │   ├── de_extraction_radar_spectate.dds
+│   │   │   ├── de_extraction.txt
+│   │   │   ├── de_facade_radar.dds
+│   │   │   ├── de_facade_radar_spectate.dds
+│   │   │   ├── de_facade.txt
+│   │   │   ├── de_favela_radar.dds
+│   │   │   ├── de_favela_radar_spectate.dds
+│   │   │   ├── de_grind_radar.dds
+│   │   │   ├── de_grind.txt
+│   │   │   ├── de_guard_radar.dds
+│   │   │   ├── de_guard.txt
+│   │   │   ├── de_gwalior_radar.dds
+│   │   │   ├── de_gwalior.txt
+│   │   │   ├── de_hive_radar.dds
+│   │   │   ├── de_hive.txt
+│   │   │   ├── de_inferno_radar.dds
+│   │   │   ├── de_inferno.txt
+│   │   │   ├── de_iris_radar.dds
+│   │   │   ├── de_iris_radar_spectate.dds
+│   │   │   ├── de_iris.txt
+│   │   │   ├── de_lake_radar.dds
+│   │   │   ├── de_lake.txt
+│   │   │   ├── de_lite_radar.dds
+│   │   │   ├── de_lite_radar_spectate.dds
+│   │   │   ├── de_lite.txt
+│   │   │   ├── de_log_radar.dds
+│   │   │   ├── de_log.txt
+│   │   │   ├── de_marquis_radar.dds
+│   │   │   ├── de_marquis_radar_spectate.dds
+│   │   │   ├── de_marquis.txt
+│   │   │   ├── de_mikla_radar.dds
+│   │   │   ├── de_mikla_radar_spectate.dds
+│   │   │   ├── de_mikla.txt
+│   │   │   ├── de_mirage_radar.dds
+│   │   │   ├── de_mirage.txt
+│   │   │   ├── de_mist_radar.dds
+│   │   │   ├── de_mist_radar_spectate.dds
+│   │   │   ├── de_mist.txt
+│   │   │   ├── de_mocha_radar.dds
+│   │   │   ├── de_mocha.txt
+│   │   │   ├── de_mutiny_radar.dds
+│   │   │   ├── de_mutiny.txt
+│   │   │   ├── de_nuke_lower_radar.dds
+│   │   │   ├── de_nuke_radar.dds
+│   │   │   ├── de_nuke.txt
+│   │   │   ├── de_overgrown_radar.dds
+│   │   │   ├── de_overgrown_radar_spectate.dds
+│   │   │   ├── de_overgrown.txt
+│   │   │   ├── de_overpass_radar.dds
+│   │   │   ├── de_overpass.txt
+│   │   │   ├── de_pitstop_layer1_radar.dds
+│   │   │   ├── de_pitstop_radar.dds
+│   │   │   ├── de_pitstop.txt
+│   │   │   ├── de_prime_radar.dds
+│   │   │   ├── de_prime.txt
+│   │   │   ├── de_rails_radar.dds
+│   │   │   ├── de_rails_radar_spectate.dds
+│   │   │   ├── de_rails.txt
+│   │   │   ├── de_ravine_radar.dds
+│   │   │   ├── de_ravine.txt
+│   │   │   ├── de_resort_radar.dds
+│   │   │   ├── de_resort_radar_spectate.dds
+│   │   │   ├── de_resort.txt
+│   │   │   ├── de_royal_radar.dds
+│   │   │   ├── de_royal.txt
+│   │   │   ├── de_ruby_radar.dds
+│   │   │   ├── de_ruby.txt
+│   │   │   ├── de_ruins_radar.dds
+│   │   │   ├── de_ruins_radar_spectate.dds
+│   │   │   ├── de_ruins.txt
+│   │   │   ├── de_safehouse_radar.dds
+│   │   │   ├── de_safehouse.txt
+│   │   │   ├── de_santorini_radar.dds
+│   │   │   ├── de_santorini_radar_spectate.dds
+│   │   │   ├── de_santorini.txt
+│   │   │   ├── de_seaside_radar.dds
+│   │   │   ├── de_seaside_radar_spectate.dds
+│   │   │   ├── de_seaside.txt
+│   │   │   ├── de_season_radar.dds
+│   │   │   ├── de_season_radar_spectate.dds
+│   │   │   ├── de_season.txt
+│   │   │   ├── de_shipped_radar.dds
+│   │   │   ├── de_shipped.txt
+│   │   │   ├── de_shortdust_radar.dds
+│   │   │   ├── de_shortdust_radar_spectate.dds
+│   │   │   ├── de_shortdust.txt
+│   │   │   ├── de_shortnuke_radar.dds
+│   │   │   ├── de_shortnuke.txt
+│   │   │   ├── de_shorttrain_radar.dds
+│   │   │   ├── de_shorttrain.txt
+│   │   │   ├── de_stmarc_radar.dds
+│   │   │   ├── de_stmarc.txt
+│   │   │   ├── de_studio_radar.dds
+│   │   │   ├── de_studio.txt
+│   │   │   ├── de_subzero_radar.dds
+│   │   │   ├── de_subzero.txt
+│   │   │   ├── de_sugarcane_radar.dds
+│   │   │   ├── de_sugarcane.txt
+│   │   │   ├── de_swamp_radar.dds
+│   │   │   ├── de_swamp_radar_spectate.dds
+│   │   │   ├── de_swamp.txt
+│   │   │   ├── de_thrill_radar.dds
+│   │   │   ├── de_thrill_radar_spectate.dds
+│   │   │   ├── de_thrill.txt
+│   │   │   ├── de_train_radar.dds
+│   │   │   ├── de_train.txt
+│   │   │   ├── de_tulip_radar.dds
+│   │   │   ├── de_tulip.txt
+│   │   │   ├── de_tuscan_layer1_radar.dds
+│   │   │   ├── de_tuscan_radar.dds
+│   │   │   ├── de_tuscan.txt
+│   │   │   ├── de_vertigo_lower_radar.dds
+│   │   │   ├── de_vertigo_radar.dds
+│   │   │   ├── de_vertigo.txt
+│   │   │   ├── de_zoo_radar.dds
+│   │   │   ├── de_zoo_radar_spectate.dds
+│   │   │   ├── de_zoo.txt
+│   │   │   ├── dz_blacksite_radar.dds
+│   │   │   ├── dz_blacksite.txt
+│   │   │   ├── dz_county_radar.dds
+│   │   │   ├── dz_county.txt
+│   │   │   ├── dz_frostbite_radar.dds
+│   │   │   ├── dz_frostbite.txt
+│   │   │   ├── dz_junglety.dds
+│   │   │   ├── dz_junglety_radar.dds
+│   │   │   ├── dz_junglety.txt
+│   │   │   ├── dz_sirocco.dds
+│   │   │   ├── dz_sirocco_radar.dds
+│   │   │   ├── dz_sirocco.txt
+│   │   │   ├── dz_vineyard_radar.dds
+│   │   │   ├── dz_vineyard.txt
+│   │   │   ├── gd_bank_radar.dds
+│   │   │   ├── gd_bank.txt
+│   │   │   ├── gd_cbble_radar.dds
+│   │   │   ├── gd_cbble.txt
+│   │   │   ├── gd_crashsite_radar.dds
+│   │   │   ├── gd_crashsite.txt
+│   │   │   ├── gd_lake_radar.dds
+│   │   │   ├── gd_lake.txt
+│   │   │   ├── gd_lunacy_radar.dds
+│   │   │   ├── gd_lunacy.txt
+│   │   │   ├── gd_rialto_radar.dds
+│   │   │   ├── gd_rialto.txt
+│   │   │   ├── training1_radar.dds
+│   │   │   └── training1.txt
+│   │   ├── rotate.cur
+│   │   ├── sfui_brazilian.txt
+│   │   ├── sfui_bulgarian.txt
+│   │   ├── sfui_czech.txt
+│   │   ├── sfui_danish.txt
+│   │   ├── sfui_dutch.txt
+│   │   ├── sfui_finnish.txt
+│   │   ├── sfui_french.txt
+│   │   ├── sfui_german.txt
+│   │   ├── sfui_greek.txt
+│   │   ├── sfui_hungarian.txt
+│   │   ├── sfui_italian.txt
+│   │   ├── sfui_japanese.txt
+│   │   ├── sfui_korean.txt
+│   │   ├── sfui_norwegian.txt
+│   │   ├── sfui_polish.txt
+│   │   ├── sfui_portuguese.txt
+│   │   ├── sfui_romanian.txt
+│   │   ├── sfui_russian.txt
+│   │   ├── sfui_schinese.txt
+│   │   ├── sfui_spanish.txt
+│   │   ├── sfui_swedish.txt
+│   │   ├── sfui_tchinese.txt
+│   │   ├── sfui_thai.txt
+│   │   ├── sfui_turkish.txt
+│   │   ├── smartclick.cur
+│   │   ├── stratum2bold.vfont
+│   │   ├── stratum2medium.vfont
+│   │   ├── stubble-bold.vfont
+│   │   ├── tgb.vfont
+│   │   ├── tg.vfont
+│   │   ├── toolbox.vfont
+│   │   ├── ui
+│   │   │   ├── buymenuconfig.txt
+│   │   │   ├── diagonal.tga
+│   │   │   └── radiopanel.txt
+│   │   ├── valve_brazilian.txt
+│   │   ├── valve_bulgarian.txt
+│   │   ├── valve_czech.txt
+│   │   ├── valve_danish.txt
+│   │   ├── valve_dutch.txt
+│   │   ├── valve_english.txt
+│   │   ├── valve_finnish.txt
+│   │   ├── valve_french.txt
+│   │   ├── valve_german.txt
+│   │   ├── valve_greek.txt
+│   │   ├── valve_hungarian.txt
+│   │   ├── valve_italian.txt
+│   │   ├── valve_japanese.txt
+│   │   ├── valve_koreana.txt
+│   │   ├── valve_korean.txt
+│   │   ├── valve_norwegian.txt
+│   │   ├── valve_polish.txt
+│   │   ├── valve_portuguese.txt
+│   │   ├── valve_romanian.txt
+│   │   ├── valve_russian.txt
+│   │   ├── valve_schinese.txt
+│   │   ├── valve_spanish.txt
+│   │   ├── valve_swedish.txt
+│   │   ├── valve_tchinese.txt
+│   │   ├── valve_thai.txt
+│   │   ├── valve_turkish.txt
+│   │   ├── verdanab.vfont
+│   │   ├── verdana.vfont
+│   │   └── vmtcache.txt
+│   ├── scene.cache
+│   ├── scenes
+│   │   └── scenes.image
+│   ├── scripts
+│   │   ├── actbusy.txt
+│   │   ├── actremap.txt
+│   │   ├── ai
+│   │   │   ├── coop
+│   │   │   │   ├── autumn
+│   │   │   │   │   ├── bt_guard.kv3
+│   │   │   │   │   ├── bt_roam.kv3
+│   │   │   │   │   ├── bt_rush.kv3
+│   │   │   │   │   ├── bt_sniper.kv3
+│   │   │   │   │   └── modules
+│   │   │   │   │       ├── bt_basic_player_engagement.kv3
+│   │   │   │   │       ├── bt_basic_player_memorization.kv3
+│   │   │   │   │       ├── bt_determine_rush_center.kv3
+│   │   │   │   │       └── bt_throw_utility_if_covered.kv3
+│   │   │   │   └── bt_config.kv3
+│   │   │   ├── deathmatch
+│   │   │   │   ├── bt_config.kv3
+│   │   │   │   └── bt_default.kv3
+│   │   │   ├── guardian
+│   │   │   │   ├── bt_config.kv3
+│   │   │   │   ├── bt_grunts_card13.kv3
+│   │   │   │   ├── bt_op09_grunts_card10.kv3
+│   │   │   │   ├── bt_op09_grunts_card11.kv3
+│   │   │   │   ├── bt_op09_grunts_card1_2.kv3
+│   │   │   │   ├── bt_op09_grunts_card12.kv3
+│   │   │   │   ├── bt_op09_grunts_card14.kv3
+│   │   │   │   ├── bt_op09_grunts_card15.kv3
+│   │   │   │   ├── bt_op09_grunts_card1.kv3
+│   │   │   │   ├── bt_op09_grunts_card2.kv3
+│   │   │   │   ├── bt_op09_grunts_card4.kv3
+│   │   │   │   ├── bt_op09_grunts_card6_1.kv3
+│   │   │   │   ├── bt_op09_grunts_card6_2.kv3
+│   │   │   │   ├── bt_op09_grunts_card7_1.kv3
+│   │   │   │   ├── bt_op09_grunts_card7_2.kv3
+│   │   │   │   ├── bt_op09_grunts_card8.kv3
+│   │   │   │   ├── bt_op09_grunts_card9.kv3
+│   │   │   │   ├── bt_op10_ancient_a.kv3
+│   │   │   │   ├── bt_op10_ancient_b.kv3
+│   │   │   │   ├── bt_op10_apollo.kv3
+│   │   │   │   ├── bt_op10_dust2_a.kv3
+│   │   │   │   ├── bt_op10_dust2_b.kv3
+│   │   │   │   ├── bt_op10_engage_a.kv3
+│   │   │   │   ├── bt_op10_engage_b.kv3
+│   │   │   │   ├── bt_op10_inferno_a.kv3
+│   │   │   │   ├── bt_op10_inferno_b.kv3
+│   │   │   │   ├── bt_op10_mirage_a.kv3
+│   │   │   │   ├── bt_op10_mirage_b.kv3
+│   │   │   │   ├── bt_op10_nuke_a.kv3
+│   │   │   │   ├── bt_op10_nuke_b.kv3
+│   │   │   │   ├── bt_op10_overpass_a.kv3
+│   │   │   │   ├── bt_op10_overpass_b.kv3
+│   │   │   │   ├── bt_op10_train_a.kv3
+│   │   │   │   ├── bt_op10_train_b.kv3
+│   │   │   │   ├── bt_op10_vertigo_a.kv3
+│   │   │   │   ├── bt_op10_vertigo_b.kv3
+│   │   │   │   ├── bt_op11_basalt_a.kv3
+│   │   │   │   ├── bt_op11_basalt_b.kv3
+│   │   │   │   ├── bt_op11_blacksite_1.kv3
+│   │   │   │   ├── bt_op11_blacksite_2.kv3
+│   │   │   │   ├── bt_op11_blacksite_3.kv3
+│   │   │   │   ├── bt_op11_blacksite_4.kv3
+│   │   │   │   ├── bt_op11_county_1.kv3
+│   │   │   │   ├── bt_op11_county_2.kv3
+│   │   │   │   ├── bt_op11_extraction.kv3
+│   │   │   │   ├── bt_op11_insertion2_a.kv3
+│   │   │   │   ├── bt_op11_insertion2_b.kv3
+│   │   │   │   ├── bt_op11_ravine.kv3
+│   │   │   │   ├── bt_op11_sirocco_1.kv3
+│   │   │   │   ├── bt_op11_sirocco_2.kv3
+│   │   │   │   ├── bt_op11_sirocco_4.kv3
+│   │   │   │   ├── bt_op11_sirocco_5.kv3
+│   │   │   │   └── modules
+│   │   │   │       ├── bt_clear_threats_within_fov.kv3
+│   │   │   │       ├── bt_memorize_threats.kv3
+│   │   │   │       ├── bt_pickup_bomb_if_nearby.kv3
+│   │   │   │       ├── bt_pickup_hostage_if_covered.kv3
+│   │   │   │       ├── bt_pickup_hostage.kv3
+│   │   │   │       ├── bt_plant_bomb_if_covered.kv3
+│   │   │   │       ├── bt_plant_bomb_if_owned.kv3
+│   │   │   │       ├── bt_select_nearby_threat.kv3
+│   │   │   │       ├── op09_grunts_card10
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card11
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card1_2
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card12
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card13
+│   │   │   │       │   ├── bt_attack_with_shield.kv3
+│   │   │   │       │   ├── bt_investigate_with_shield.kv3
+│   │   │   │       │   ├── bt_strategy_grenades.kv3
+│   │   │   │       │   └── bt_strategy_smoke.kv3
+│   │   │   │       ├── op09_grunts_card14
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card15
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card2
+│   │   │   │       │   ├── bt_no_strat_lobby.kv3
+│   │   │   │       │   ├── bt_no_strat_squeaky.kv3
+│   │   │   │       │   ├── bt_strat_heaven.kv3
+│   │   │   │       │   ├── bt_strat_hold_position.kv3
+│   │   │   │       │   ├── bt_strat_lobby.kv3
+│   │   │   │       │   ├── bt_strat_outside.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card4
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card6_2
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card7_1
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card7_2
+│   │   │   │       │   ├── bt_a_setup_smoke_flash_1.kv3
+│   │   │   │       │   ├── bt_a_setup_smoke_only_1.kv3
+│   │   │   │       │   ├── bt_a_setup_smoke_only_2.kv3
+│   │   │   │       │   ├── bt_coordinated_buy.kv3
+│   │   │   │       │   ├── bt_memorize_area_damage_grenades.kv3
+│   │   │   │       │   ├── bt_memorize_area_damage_infernos.kv3
+│   │   │   │       │   ├── bt_palace_exit_1.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op09_grunts_card9
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_ancient_a
+│   │   │   │       │   ├── bt_cover_smoke.kv3
+│   │   │   │       │   ├── bt_cross_smoke.kv3
+│   │   │   │       │   ├── bt_ct_flash.kv3
+│   │   │   │       │   ├── bt_ct_smoke.kv3
+│   │   │   │       │   ├── bt_deep_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_long_awp.kv3
+│   │   │   │       │   ├── bt_long_flash.kv3
+│   │   │   │       │   ├── bt_mid_flash.kv3
+│   │   │   │       │   ├── bt_short_flash.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_ancient_b
+│   │   │   │       │   ├── bt_ct_flash.kv3
+│   │   │   │       │   ├── bt_ct_rush.kv3
+│   │   │   │       │   ├── bt_cubby_molly.kv3
+│   │   │   │       │   ├── bt_dark_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_left_smoke.kv3
+│   │   │   │       │   ├── bt_right_smoke.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_t_flash.kv3
+│   │   │   │       │   ├── bt_t_rush.kv3
+│   │   │   │       │   └── bt_tun_rush.kv3
+│   │   │   │       ├── op10_apollo
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_left_flash.kv3
+│   │   │   │       │   ├── bt_left_right_flash.kv3
+│   │   │   │       │   ├── bt_left_smoke.kv3
+│   │   │   │       │   ├── bt_lower_stairs_smoke.kv3
+│   │   │   │       │   ├── bt_mid_left_smoke.kv3
+│   │   │   │       │   ├── bt_mid_pop_flash.kv3
+│   │   │   │       │   ├── bt_mid_right_smoke.kv3
+│   │   │   │       │   ├── bt_rush_left_left.kv3
+│   │   │   │       │   ├── bt_rush_left_right.kv3
+│   │   │   │       │   ├── bt_rush_lower_stairs.kv3
+│   │   │   │       │   ├── bt_rush_mid.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_dust2_a
+│   │   │   │       │   ├── bt_car_molly.kv3
+│   │   │   │       │   ├── bt_cat_flash.kv3
+│   │   │   │       │   ├── bt_cat_smoke.kv3
+│   │   │   │       │   ├── bt_cross_smoke.kv3
+│   │   │   │       │   ├── bt_goose_molly.kv3
+│   │   │   │       │   ├── bt_goose_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_rush_cat.kv3
+│   │   │   │       │   ├── bt_rush_long.kv3
+│   │   │   │       │   ├── bt_rush_mid.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_dust2_b
+│   │   │   │       │   ├── bt_car_smoke.kv3
+│   │   │   │       │   ├── bt_doors_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_plat_smoke.kv3
+│   │   │   │       │   ├── bt_rush_mid.kv3
+│   │   │   │       │   ├── bt_rush_tuns.kv3
+│   │   │   │       │   ├── bt_site_flash.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_window_molly.kv3
+│   │   │   │       │   └── bt_window_smoke.kv3
+│   │   │   │       ├── op10_engage_a
+│   │   │   │       │   ├── bt_floor_molly_1.kv3
+│   │   │   │       │   ├── bt_floor_molly_2.kv3
+│   │   │   │       │   ├── bt_floor_molly_3.kv3
+│   │   │   │       │   ├── bt_floor_molly_4.kv3
+│   │   │   │       │   ├── bt_floor_molly_5.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_top_molly_1.kv3
+│   │   │   │       │   ├── bt_top_molly_2.kv3
+│   │   │   │       │   ├── bt_top_molly_3.kv3
+│   │   │   │       │   ├── bt_top_molly_4.kv3
+│   │   │   │       │   ├── bt_top_molly_5.kv3
+│   │   │   │       │   ├── bt_top_rush_1.kv3
+│   │   │   │       │   ├── bt_top_rush_2.kv3
+│   │   │   │       │   ├── bt_top_rush_3.kv3
+│   │   │   │       │   ├── bt_top_rush_4.kv3
+│   │   │   │       │   └── bt_top_rush_5.kv3
+│   │   │   │       ├── op10_engage_b
+│   │   │   │       │   ├── bt_boost_molly.kv3
+│   │   │   │       │   ├── bt_ct_rush.kv3
+│   │   │   │       │   ├── bt_cubby_flash.kv3
+│   │   │   │       │   ├── bt_cubby_molly.kv3
+│   │   │   │       │   ├── bt_door_smoke.kv3
+│   │   │   │       │   ├── bt_garage_molly.kv3
+│   │   │   │       │   ├── bt_garage_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_mid_rush.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_t_rush.kv3
+│   │   │   │       ├── op10_inferno_a
+│   │   │   │       │   ├── bt_asite_flash.kv3
+│   │   │   │       │   ├── bt_balcony_smoke.kv3
+│   │   │   │       │   ├── bt_defaulta_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_moto_smoke.kv3
+│   │   │   │       │   ├── bt_pit_smoke.kv3
+│   │   │   │       │   ├── bt_rush_apts_delay.kv3
+│   │   │   │       │   ├── bt_rush_apts.kv3
+│   │   │   │       │   ├── bt_rush_arch.kv3
+│   │   │   │       │   ├── bt_rush_patio_delay.kv3
+│   │   │   │       │   ├── bt_rush_patio.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_inferno_b
+│   │   │   │       │   ├── bt_banana_flash.kv3
+│   │   │   │       │   ├── bt_banana_he.kv3
+│   │   │   │       │   ├── bt_car_molly.kv3
+│   │   │   │       │   ├── bt_ct_church.kv3
+│   │   │   │       │   ├── bt_ct_spawn.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_no_strat_b.kv3
+│   │   │   │       │   ├── bt_sandwich_molly.kv3
+│   │   │   │       │   ├── bt_smoke_coffins.kv3
+│   │   │   │       │   ├── bt_smoke_ct.kv3
+│   │   │   │       │   ├── bt_strat_b_flash.kv3
+│   │   │   │       │   ├── bt_strat_b_grenade.kv3
+│   │   │   │       │   ├── bt_strat_b_molly.kv3
+│   │   │   │       │   ├── bt_strat_b_smoke_coffins.kv3
+│   │   │   │       │   ├── bt_strat_ct_spawn.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_mirage_a
+│   │   │   │       │   ├── bt_ct_smoke.kv3
+│   │   │   │       │   ├── bt_dark_molly.kv3
+│   │   │   │       │   ├── bt_dark_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_jungle_smoke_2.kv3
+│   │   │   │       │   ├── bt_jungle_smoke.kv3
+│   │   │   │       │   ├── bt_main_flash.kv3
+│   │   │   │       │   ├── bt_palace_flash.kv3
+│   │   │   │       │   ├── bt_rush_mid.kv3
+│   │   │   │       │   ├── bt_rush_palace.kv3
+│   │   │   │       │   ├── bt_rush_t_ramp.kv3
+│   │   │   │       │   ├── bt_sandwich_molly.kv3
+│   │   │   │       │   ├── bt_site_smoke.kv3
+│   │   │   │       │   ├── bt_stairs_smoke.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_triple_smoke.kv3
+│   │   │   │       ├── op10_mirage_b
+│   │   │   │       │   ├── bt_apts_flash.kv3
+│   │   │   │       │   ├── bt_arch_molly.kv3
+│   │   │   │       │   ├── bt_benchblock_smoke.kv3
+│   │   │   │       │   ├── bt_bench_smoke.kv3
+│   │   │   │       │   ├── bt_cat_flash.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_market_smoke.kv3
+│   │   │   │       │   ├── bt_marketwindow_smoke.kv3
+│   │   │   │       │   ├── bt_rightarch_smoke.kv3
+│   │   │   │       │   ├── bt_rush_apts.kv3
+│   │   │   │       │   ├── bt_rush_cat.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_nuke_a
+│   │   │   │       │   ├── bt_heaven_smoke.kv3
+│   │   │   │       │   ├── bt_hut_flash.kv3
+│   │   │   │       │   ├── bt_hut_molly.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_mini_flash.kv3
+│   │   │   │       │   ├── bt_rush_heaven.kv3
+│   │   │   │       │   ├── bt_rush_hut.kv3
+│   │   │   │       │   ├── bt_rush_mini.kv3
+│   │   │   │       │   ├── bt_rush_squeaky.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_nuke_b
+│   │   │   │       │   ├── bt_control_smoke.kv3
+│   │   │   │       │   ├── bt_dark_molly.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_ramp_flash.kv3
+│   │   │   │       │   ├── bt_ramp_smoke_left.kv3
+│   │   │   │       │   ├── bt_ramp_smoke_right.kv3
+│   │   │   │       │   ├── bt_rush_control.kv3
+│   │   │   │       │   ├── bt_rush_decon.kv3
+│   │   │   │       │   ├── bt_rush_doors.kv3
+│   │   │   │       │   ├── bt_rush_ramp.kv3
+│   │   │   │       │   ├── bt_rush_vent.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_overpass_a
+│   │   │   │       │   ├── bt_a_flash.kv3
+│   │   │   │       │   ├── bt_a_long_flash.kv3
+│   │   │   │       │   ├── bt_bank_smoke.kv3
+│   │   │   │       │   ├── bt_dumpster_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_long_smoke_teleport.kv3
+│   │   │   │       │   ├── bt_middle_a_smoke.kv3
+│   │   │   │       │   ├── bt_rush_bath.kv3
+│   │   │   │       │   ├── bt_rush_long.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_truck_molotov.kv3
+│   │   │   │       │   └── bt_truck_smoke.kv3
+│   │   │   │       ├── op10_overpass_b
+│   │   │   │       │   ├── bt_barrels_molly.kv3
+│   │   │   │       │   ├── bt_bsite_flash.kv3
+│   │   │   │       │   ├── bt_bsite_smoke.kv3
+│   │   │   │       │   ├── bt_construction_smoke.kv3
+│   │   │   │       │   ├── bt_construction_smoke_water.kv3
+│   │   │   │       │   ├── bt_heaven_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_monster_flash.kv3
+│   │   │   │       │   ├── bt_monster_smoke.kv3
+│   │   │   │       │   ├── bt_rush_connector.kv3
+│   │   │   │       │   ├── bt_rush_monster.kv3
+│   │   │   │       │   ├── bt_rush_sewer.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_train_a
+│   │   │   │       │   ├── bt_a_flash.kv3
+│   │   │   │       │   ├── bt_conn_smoke.kv3
+│   │   │   │       │   ├── bt_ebox_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_ivy_flash.kv3
+│   │   │   │       │   ├── bt_ivy_smoke.kv3
+│   │   │   │       │   ├── bt_lane_smoke.kv3
+│   │   │   │       │   ├── bt_rightred_smoke.kv3
+│   │   │   │       │   ├── bt_rush_a_main.kv3
+│   │   │   │       │   ├── bt_rush_ivy.kv3
+│   │   │   │       │   ├── bt_rush_ladder.kv3
+│   │   │   │       │   ├── bt_safe_smoke.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_train_b
+│   │   │   │       │   ├── bt_early_b_smoke.kv3
+│   │   │   │       │   ├── bt_early_upper_smoke_lower.kv3
+│   │   │   │       │   ├── bt_early_upper_smoke_upper.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_leftbsite_smoke.kv3
+│   │   │   │       │   ├── bt_lowerb_smoke.kv3
+│   │   │   │       │   ├── bt_pop_flash_b.kv3
+│   │   │   │       │   ├── bt_rush_connector.kv3
+│   │   │   │       │   ├── bt_rush_ct.kv3
+│   │   │   │       │   ├── bt_rush_lower.kv3
+│   │   │   │       │   ├── bt_rush_upper_ladder.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_upper_pop_flash.kv3
+│   │   │   │       │   └── bt_upper_safe_smoke.kv3
+│   │   │   │       ├── op10_vertigo_a
+│   │   │   │       │   ├── bt_a_entry_smoke.kv3
+│   │   │   │       │   ├── bt_a_flash.kv3
+│   │   │   │       │   ├── bt_headshot_molly.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_lefta_smoke.kv3
+│   │   │   │       │   ├── bt_righta_smoke.kv3
+│   │   │   │       │   ├── bt_rush_ct.kv3
+│   │   │   │       │   ├── bt_rush_mid.kv3
+│   │   │   │       │   ├── bt_rush_ramp.kv3
+│   │   │   │       │   ├── bt_rush_ramp_side.kv3
+│   │   │   │       │   ├── bt_rush_scaffold.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op10_vertigo_b
+│   │   │   │       │   ├── bt_b_short_flash.kv3
+│   │   │   │       │   ├── bt_crossb_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_left_b_smoke.kv3
+│   │   │   │       │   ├── bt_midb_smoke.kv3
+│   │   │   │       │   ├── bt_mid_pop_flash.kv3
+│   │   │   │       │   ├── bt_rush_main.kv3
+│   │   │   │       │   ├── bt_rush_mid.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op11_basalt_a
+│   │   │   │       │   ├── bt_ct_rush.kv3
+│   │   │   │       │   ├── bt_ct_smoke.kv3
+│   │   │   │       │   ├── bt_cubby_molly.kv3
+│   │   │   │       │   ├── bt_entry_flash.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_mid_rush.kv3
+│   │   │   │       │   ├── bt_plat_smoke.kv3
+│   │   │   │       │   ├── bt_site_molly.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_t_rush.kv3
+│   │   │   │       ├── op11_basalt_b
+│   │   │   │       │   ├── bt_corner_molly_1.kv3
+│   │   │   │       │   ├── bt_corner_molly_2.kv3
+│   │   │   │       │   ├── bt_ct_rush.kv3
+│   │   │   │       │   ├── bt_cubby_flash.kv3
+│   │   │   │       │   ├── bt_door_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_mid_rush.kv3
+│   │   │   │       │   ├── bt_site_smoke_1.kv3
+│   │   │   │       │   ├── bt_site_smoke_2.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_t_rush.kv3
+│   │   │   │       ├── op11_blacksite_1
+│   │   │   │       │   ├── bt_attack_example.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_memorize_enemies_vision.kv3
+│   │   │   │       │   ├── bt_parachute_1.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_utility_example.kv3
+│   │   │   │       ├── op11_blacksite_2
+│   │   │   │       │   ├── bt_east_flash.kv3
+│   │   │   │       │   ├── bt_east_smoke_2.kv3
+│   │   │   │       │   ├── bt_east_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_memorize_enemies_vision.kv3
+│   │   │   │       │   ├── bt_rush_west.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_west_flash.kv3
+│   │   │   │       │   ├── bt_west_molly.kv3
+│   │   │   │       │   ├── bt_west_smoke_2.kv3
+│   │   │   │       │   └── bt_west_smoke.kv3
+│   │   │   │       ├── op11_blacksite_3
+│   │   │   │       │   ├── bt_attack_example.kv3
+│   │   │   │       │   ├── bt_behindstrat.kv3
+│   │   │   │       │   ├── bt_hestrat.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_mollystrat.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_tunnelstrat.kv3
+│   │   │   │       │   └── bt_utility_example.kv3
+│   │   │   │       ├── op11_blacksite_4
+│   │   │   │       │   ├── bt_construction_blue.kv3
+│   │   │   │       │   ├── bt_construction_green.kv3
+│   │   │   │       │   ├── bt_divebomb_1.kv3
+│   │   │   │       │   ├── bt_divebomb_2.kv3
+│   │   │   │       │   ├── bt_divebomb_bridge.kv3
+│   │   │   │       │   ├── bt_divebomb_molly.kv3
+│   │   │   │       │   ├── bt_divebomb_street.kv3
+│   │   │   │       │   ├── bt_echo_1.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_memorize_enemies_vision.kv3
+│   │   │   │       │   ├── bt_molly_one.kv3
+│   │   │   │       │   ├── bt_molly_two.kv3
+│   │   │   │       │   ├── bt_smoke_two.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_tourist_ground.kv3
+│   │   │   │       │   ├── bt_tourist_market.kv3
+│   │   │   │       │   └── bt_tourist_stairwell.kv3
+│   │   │   │       ├── op11_county_1
+│   │   │   │       │   ├── bt_attack_with_shield.kv3
+│   │   │   │       │   ├── bt_east_flash.kv3
+│   │   │   │       │   ├── bt_east_shield.kv3
+│   │   │   │       │   ├── bt_investigate_with_shield.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_north_flash_2.kv3
+│   │   │   │       │   ├── bt_north_flash.kv3
+│   │   │   │       │   ├── bt_north_shield.kv3
+│   │   │   │       │   ├── bt_south_flash_2.kv3
+│   │   │   │       │   ├── bt_south_flash.kv3
+│   │   │   │       │   ├── bt_south_shield.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_west_flash_2.kv3
+│   │   │   │       │   └── bt_west_flash.kv3
+│   │   │   │       ├── op11_county_2
+│   │   │   │       │   ├── bt_attack_example.kv3
+│   │   │   │       │   ├── bt_bot_1.kv3
+│   │   │   │       │   ├── bt_bot_2.kv3
+│   │   │   │       │   ├── bt_bot_3.kv3
+│   │   │   │       │   ├── bt_bot_4.kv3
+│   │   │   │       │   ├── bt_bot_5.kv3
+│   │   │   │       │   ├── bt_firebomb.kv3
+│   │   │   │       │   ├── bt_firebomb_wide.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_memorize_enemies_vision.kv3
+│   │   │   │       │   ├── bt_smoke_house_rush.kv3
+│   │   │   │       │   ├── bt_smoke_houses.kv3
+│   │   │   │       │   ├── bt_smoke_ring.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_utility_example.kv3
+│   │   │   │       ├── op11_extraction
+│   │   │   │       │   ├── bt_ct_rush.kv3
+│   │   │   │       │   ├── bt_ct_smoke.kv3
+│   │   │   │       │   ├── bt_entry_flash.kv3
+│   │   │   │       │   ├── bt_entry_nade.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_mid_rush.kv3
+│   │   │   │       │   ├── bt_room_smoke.kv3
+│   │   │   │       │   ├── bt_site_molly.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_t_rush.kv3
+│   │   │   │       ├── op11_insertion2_a
+│   │   │   │       │   ├── bt_back_flash.kv3
+│   │   │   │       │   ├── bt_back_smoke.kv3
+│   │   │   │       │   ├── bt_dock_smoke.kv3
+│   │   │   │       │   ├── bt_entry_flash_2.kv3
+│   │   │   │       │   ├── bt_entry_flash.kv3
+│   │   │   │       │   ├── bt_entry_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_pickup_hostage_if_covered.kv3
+│   │   │   │       │   ├── bt_pickup_hostage.kv3
+│   │   │   │       │   ├── bt_rush_dock.kv3
+│   │   │   │       │   ├── bt_rush_entry.kv3
+│   │   │   │       │   ├── bt_rush_side.kv3
+│   │   │   │       │   ├── bt_side_smoke.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op11_insertion2_b
+│   │   │   │       │   ├── bt_back_flash.kv3
+│   │   │   │       │   ├── bt_back_smoke.kv3
+│   │   │   │       │   ├── bt_entry_flash_2.kv3
+│   │   │   │       │   ├── bt_entry_flash.kv3
+│   │   │   │       │   ├── bt_entry_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_pickup_hostage_if_covered.kv3
+│   │   │   │       │   ├── bt_pickup_hostage.kv3
+│   │   │   │       │   ├── bt_rush_entry.kv3
+│   │   │   │       │   ├── bt_rush_side.kv3
+│   │   │   │       │   ├── bt_rush_station.kv3
+│   │   │   │       │   ├── bt_side_smoke.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_window_smoke.kv3
+│   │   │   │       ├── op11_ravine
+│   │   │   │       │   ├── bt_ct_rush.kv3
+│   │   │   │       │   ├── bt_ct_smoke.kv3
+│   │   │   │       │   ├── bt_cubby_molly.kv3
+│   │   │   │       │   ├── bt_entry_flash_2.kv3
+│   │   │   │       │   ├── bt_entry_flash.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_mid_rush.kv3
+│   │   │   │       │   ├── bt_site_molly.kv3
+│   │   │   │       │   ├── bt_site_smoke.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   └── bt_t_rush.kv3
+│   │   │   │       ├── op11_sirocco_1
+│   │   │   │       │   ├── bt_east_smoke.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_rush_east.kv3
+│   │   │   │       │   ├── bt_rush_ivy.kv3
+│   │   │   │       │   ├── bt_rush_north.kv3
+│   │   │   │       │   ├── bt_rush_south.kv3
+│   │   │   │       │   ├── bt_rush_west.kv3
+│   │   │   │       │   ├── bt_south_flash.kv3
+│   │   │   │       │   ├── bt_takeover_strategy.kv3
+│   │   │   │       │   ├── bt_west_nade.kv3
+│   │   │   │       │   └── bt_west_smoke.kv3
+│   │   │   │       ├── op11_sirocco_2
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_memorize_enemies_vision.kv3
+│   │   │   │       │   ├── bt_north_molly.kv3
+│   │   │   │       │   ├── bt_north_smoke.kv3
+│   │   │   │       │   ├── bt_rush_apc.kv3
+│   │   │   │       │   ├── bt_rush_beach.kv3
+│   │   │   │       │   ├── bt_rush_hill.kv3
+│   │   │   │       │   ├── bt_rush_oil.kv3
+│   │   │   │       │   ├── bt_south_molly.kv3
+│   │   │   │       │   ├── bt_south_smoke.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       ├── op11_sirocco_4
+│   │   │   │       │   ├── bt_attack_lower_east.kv3
+│   │   │   │       │   ├── bt_attack_lower_north.kv3
+│   │   │   │       │   ├── bt_attack_lower_west.kv3
+│   │   │   │       │   ├── bt_attack_mid_east.kv3
+│   │   │   │       │   ├── bt_attack_mid_west.kv3
+│   │   │   │       │   ├── bt_attack_upper_east.kv3
+│   │   │   │       │   ├── bt_attack_upper_north.kv3
+│   │   │   │       │   ├── bt_attack_upper_west.kv3
+│   │   │   │       │   ├── bt_flash_mid_west.kv3
+│   │   │   │       │   ├── bt_item_strategy.kv3
+│   │   │   │       │   ├── bt_memorize_enemies_vision.kv3
+│   │   │   │       │   ├── bt_molly_upper_east.kv3
+│   │   │   │       │   ├── bt_smoke_mid_west.kv3
+│   │   │   │       │   ├── bt_smoke_upper_north.kv3
+│   │   │   │       │   └── bt_takeover_strategy.kv3
+│   │   │   │       └── op11_sirocco_5
+│   │   │   │           ├── bt_attack_example.kv3
+│   │   │   │           ├── bt_attack_lower_se.kv3
+│   │   │   │           ├── bt_attack_lower_s.kv3
+│   │   │   │           ├── bt_attack_lower_sw.kv3
+│   │   │   │           ├── bt_attack_mid_se.kv3
+│   │   │   │           ├── bt_attack_mid_s.kv3
+│   │   │   │           ├── bt_attack_mid_sw.kv3
+│   │   │   │           ├── bt_attack_upper_s.kv3
+│   │   │   │           ├── bt_attack_upper_sw.kv3
+│   │   │   │           ├── bt_flash_site.kv3
+│   │   │   │           ├── bt_item_strategy.kv3
+│   │   │   │           ├── bt_memorize_enemies_vision.kv3
+│   │   │   │           ├── bt_molly_box.kv3
+│   │   │   │           ├── bt_smoke_barrels2.kv3
+│   │   │   │           ├── bt_smoke_barrels.kv3
+│   │   │   │           ├── bt_takeover_strategy.kv3
+│   │   │   │           └── bt_utility_example.kv3
+│   │   │   └── modules
+│   │   │       ├── bt_attack_damage_inflictor_smoke.kv3
+│   │   │       ├── bt_attack.kv3
+│   │   │       ├── bt_face_damage_inflictor.kv3
+│   │   │       ├── bt_flee_area_damage_threats.kv3
+│   │   │       ├── bt_heal_if_needed.kv3
+│   │   │       ├── bt_investigate_closest_memorized_event.kv3
+│   │   │       ├── bt_look_around.kv3
+│   │   │       ├── bt_memorize_area_damage_current.kv3
+│   │   │       ├── bt_memorize_area_damage_grenades.kv3
+│   │   │       ├── bt_memorize_area_damage_infernos.kv3
+│   │   │       ├── bt_memorize_damage.kv3
+│   │   │       ├── bt_memorize_enemies_vision.kv3
+│   │   │       ├── bt_memorize_nearest_investigation.kv3
+│   │   │       └── bt_memorize_noises.kv3
+│   │   ├── audio_options.txt
+│   │   ├── bonus_maps_manifest.txt
+│   │   ├── bugreporter_defaults.txt
+│   │   ├── chapterbackgrounds.txt
+│   │   ├── clientmenu.txt
+│   │   ├── controller_options.txt
+│   │   ├── credits.txt
+│   │   ├── damagecutout_ceda.txt
+│   │   ├── damagecutout_female.txt
+│   │   ├── damagecutout_laughriot.txt
+│   │   ├── damagecutout.txt
+│   │   ├── debugoptions.txt
+│   │   ├── gameinfo.txt
+│   │   ├── game_options.consoles.txt
+│   │   ├── game_options.txt
+│   │   ├── gameserverconfig.vdf
+│   │   ├── gameuianimations.txt
+│   │   ├── global_actors.txt
+│   │   ├── hammer
+│   │   │   └── spcombinerules
+│   │   │       ├── qc_templates
+│   │   │       │   ├── airduct_hvac.qc
+│   │   │       │   ├── basilica_arch_1.qc
+│   │   │       │   ├── basilica_arch_3.qc
+│   │   │       │   ├── basilica_column_1.qc
+│   │   │       │   ├── catwalk_support.qc
+│   │   │       │   ├── chainlink_fence_001.qc
+│   │   │       │   ├── clock_tower_railing.qc
+│   │   │       │   ├── clock_tower_trim.qc
+│   │   │       │   ├── curbs.qc
+│   │   │       │   ├── dust_chainlink_fence_links.qc
+│   │   │       │   ├── dust_chainlink_fence.qc
+│   │   │       │   ├── dust_crate_style_01.qc
+│   │   │       │   ├── dust_crate_style_02.qc
+│   │   │       │   ├── dust_curbs_001.qc
+│   │   │       │   ├── dust_curbs_striped.qc
+│   │   │       │   ├── dust_door_46x106_06.qc
+│   │   │       │   ├── dust_kasbah_attachments_metal.qc
+│   │   │       │   ├── dust_kasbah_attachments_stone_and_wood.qc
+│   │   │       │   ├── dust_kasbah_attachments_stone.qc
+│   │   │       │   ├── dust_kasbah_rooftrim.qc
+│   │   │       │   ├── dust_railing_d.qc
+│   │   │       │   ├── dust_satellite_01.qc
+│   │   │       │   ├── dust_satellite_02.qc
+│   │   │       │   ├── dust_wall_braces.qc
+│   │   │       │   ├── dust_weed_plant_13.qc
+│   │   │       │   ├── dust_window_bars_alpha.qc
+│   │   │       │   ├── dust_window_bars.qc
+│   │   │       │   ├── dust_wires_01.qc
+│   │   │       │   ├── library_arch_1.qc
+│   │   │       │   ├── library_column_1.qc
+│   │   │       │   ├── library_column_2.qc
+│   │   │       │   ├── loggetta_column.qc
+│   │   │       │   ├── loggetta_door.qc
+│   │   │       │   ├── loggetta_pillar_1.qc
+│   │   │       │   ├── loggetta_pillar_2.qc
+│   │   │       │   ├── loggetta_pillar_3.qc
+│   │   │       │   ├── loggetta_trim.qc
+│   │   │       │   ├── metal_ladder.qc
+│   │   │       │   ├── metal_pipe.qc
+│   │   │       │   ├── metal_railing.qc
+│   │   │       │   ├── metal_roof_trim.qc
+│   │   │       │   ├── palace_arch_1.qc
+│   │   │       │   ├── palace_arch_3.qc
+│   │   │       │   ├── palace_pillar_1.qc
+│   │   │       │   ├── palace_pillar_3.qc
+│   │   │       │   ├── st_mark_spire_1.qc
+│   │   │       │   ├── st_mark_window_1_triple.qc
+│   │   │       │   ├── venice_window_1.qc
+│   │   │       │   ├── venice_window_2.qc
+│   │   │       │   ├── venice_window_3.qc
+│   │   │       │   ├── web_joist.qc
+│   │   │       │   └── wires.qc
+│   │   │       └── spcombinerules.txt
+│   │   ├── hl2_scripts.dsp
+│   │   ├── hudanimations.txt
+│   │   ├── hud_textures.txt
+│   │   ├── instructor_lessons.txt
+│   │   ├── instructor_texturemanifest.txt
+│   │   ├── instructor_textures.txt
+│   │   ├── inventory_structure.txt
+│   │   ├── items
+│   │   │   ├── items_game_cdn.txt
+│   │   │   ├── items_game_live.txt
+│   │   │   └── items_game.txt
+│   │   ├── kb_act.lst
+│   │   ├── kb_def.360.lst
+│   │   ├── kb_def.lst
+│   │   ├── kb_keys.lst
+│   │   ├── liblist.gam
+│   │   ├── mapautocompile.txt
+│   │   ├── mod_lessons.txt
+│   │   ├── mod_textures.txt
+│   │   ├── motion_controller_move_options.txt
+│   │   ├── motion_controller_options.txt
+│   │   ├── motion_controller_sharpshooter_options.txt
+│   │   ├── mouse_keyboard_options.txt
+│   │   ├── plugin_animations.txt
+│   │   ├── propdata.txt
+│   │   ├── radialmenu.txt
+│   │   ├── sentences.txt
+│   │   ├── serverbrowsergametypes.txt
+│   │   ├── settings.scr
+│   │   ├── sprays_manifest.txt
+│   │   ├── stats_crawl.txt
+│   │   ├── titles.txt
+│   │   ├── vgui_screens.txt
+│   │   ├── video_advanced_options.txt
+│   │   ├── video_options.txt
+│   │   └── vscripts
+│   │       ├── 2v2
+│   │       │   └── 2v2_enable.nut
+│   │       ├── apc
+│   │       │   └── apc_track.nut
+│   │       ├── ar_dizzy
+│   │       │   └── guardian_enable.nut
+│   │       ├── ar_shoots
+│   │       │   └── spawndisable.nut
+│   │       ├── birds
+│   │       │   ├── birds.nut
+│   │       │   ├── birdspawner.nut
+│   │       │   ├── master_bird_spawner.nut
+│   │       │   └── pigeonspawner.nut
+│   │       ├── control_point_master
+│   │       │   └── control_point.nut
+│   │       ├── coop
+│   │       │   ├── autumn_coop
+│   │       │   │   ├── autumn_radiovoice.nut
+│   │       │   │   ├── autumn_scenetable_include.nut
+│   │       │   │   ├── main_m2.nut
+│   │       │   │   ├── main.nut
+│   │       │   │   ├── ragdollremove.nut
+│   │       │   │   └── tank.nut
+│   │       │   ├── coopmission_gates.nut
+│   │       │   ├── coopmission_main.nut
+│   │       │   ├── coop.nut
+│   │       │   ├── coopradio_scenetable_include.nut
+│   │       │   ├── coopradiovoice.nut
+│   │       │   ├── dungeon
+│   │       │   │   ├── elevator.nut
+│   │       │   │   ├── main.nut
+│   │       │   │   └── persistent.nut
+│   │       │   ├── exploding_barrel.nut
+│   │       │   ├── hostage_kincaide.nut
+│   │       │   ├── range_master.nut
+│   │       │   ├── range_target.nut
+│   │       │   ├── sirocco_coop
+│   │       │   │   ├── beeper.nut
+│   │       │   │   ├── coopbutton.nut
+│   │       │   │   ├── kasbahradio_scenetable_include.nut
+│   │       │   │   ├── kasbah_radiovoice.nut
+│   │       │   │   ├── main.nut
+│   │       │   │   └── smokedetector.nut
+│   │       │   └── timerdisplaycoop.nut
+│   │       ├── cs_italy
+│   │       │   └── guardian.nut
+│   │       ├── de_bank
+│   │       │   └── guardian_enable.nut
+│   │       ├── de_cbble
+│   │       │   └── guardian.nut
+│   │       ├── de_dust2
+│   │       │   └── dust2_script.nut
+│   │       ├── de_inferno
+│   │       │   └── tictactoe.nut
+│   │       ├── de_nuke
+│   │       │   └── guardian.nut
+│   │       ├── de_overpass
+│   │       │   ├── 2v2_enable.nut
+│   │       │   └── guardian.nut
+│   │       ├── de_safehouse
+│   │       │   └── rampspawn.nut
+│   │       ├── de_stmarc
+│   │       │   └── gamemodecheck.nut
+│   │       ├── de_train
+│   │       │   └── gamemodecheck.nut
+│   │       ├── dev
+│   │       │   ├── util.nut
+│   │       │   └── weaponstage.nut
+│   │       ├── de_vertigo
+│   │       │   └── vertigo_script.nut
+│   │       ├── gd_rialto
+│   │       │   └── spawndisable.nut
+│   │       ├── mapspawn.nut
+│   │       ├── mapveto
+│   │       │   └── main.nut
+│   │       ├── training
+│   │       │   ├── bodydamagerange.nut
+│   │       │   ├── bombrange.nut
+│   │       │   ├── flashbangrange.nut
+│   │       │   ├── grenaderange.nut
+│   │       │   ├── radiovoice.nut
+│   │       │   ├── scoreboard.nut
+│   │       │   ├── targetdummy.nut
+│   │       │   ├── targetwithhealth.nut
+│   │       │   ├── teamrecognitionrange.nut
+│   │       │   ├── timedcourse.nut
+│   │       │   ├── timerdisplay.nut
+│   │       │   └── training_scenetable_include.nut
+│   │       └── warmup
+│   │           ├── warmup_arena.nut
+│   │           └── warmup_teleport.nut
+│   ├── shader_cache.cfg
+│   ├── sound
+│   │   └── war3source
+│   │       ├── ability_refresh.mp3
+│   │       ├── bh
+│   │       │   └── ult.mp3
+│   │       ├── bheadshot.mp3
+│   │       ├── bheadshot.mp3.ztmp
+│   │       ├── blinkarrival.mp3
+│   │       ├── blinkarrival.mp3.ztmp
+│   │       ├── cd
+│   │       │   ├── feeltheburn2.mp3
+│   │       │   ├── feeltheburn3.mp3
+│   │       │   ├── overload2.mp3
+│   │       │   ├── overloadzap.mp3
+│   │       │   └── ultstate.mp3
+│   │       ├── chronos
+│   │       │   ├── sphere.mp3
+│   │       │   └── timeleap.mp3
+│   │       ├── csgo
+│   │       │   └── ui
+│   │       │       └── hint.mp3
+│   │       ├── darkelf
+│   │       │   ├── darkorb.mp3
+│   │       │   └── tribunal.mp3
+│   │       ├── divineshield.mp3
+│   │       ├── dragonborn
+│   │       │   ├── roar.mp3
+│   │       │   ├── ultblue.mp3
+│   │       │   └── ultred.mp3
+│   │       ├── entanglingrootsdecay1.mp3
+│   │       ├── gotchaknife.mp3
+│   │       ├── gotchaknife.mp3.ztmp
+│   │       ├── hammerstorm
+│   │       │   ├── galvanize.mp3
+│   │       │   ├── stun.mp3
+│   │       │   └── ult.mp3
+│   │       ├── helm
+│   │       │   ├── metal_solid_impact_bullet1.mp3
+│   │       │   ├── metal_solid_impact_bullet2.mp3
+│   │       │   ├── metal_solid_impact_bullet3.mp3
+│   │       │   └── metal_solid_impact_bullet4.mp3
+│   │       ├── levelupcaster.mp3
+│   │       ├── lich
+│   │       │   ├── attack_single2.mp3
+│   │       │   └── ping_patrol.mp3
+│   │       ├── lightningbolt.mp3
+│   │       ├── locustswarmloop.mp3
+│   │       ├── mask.mp3
+│   │       ├── MiniSpiritPissed1.mp3
+│   │       ├── moonqueen
+│   │       │   ├── beam.mp3
+│   │       │   ├── beam.mp3.ztmp
+│   │       │   └── flashbang_explode1.mp3
+│   │       ├── naix
+│   │       │   ├── predskill1.mp3
+│   │       │   └── predult.mp3
+│   │       ├── particle_suck1.mp3
+│   │       ├── predult.mp3
+│   │       ├── reincarnation.mp3
+│   │       ├── shadowstrikebirth.mp3
+│   │       ├── sr
+│   │       │   ├── judgement.mp3
+│   │       │   └── ult.mp3
+│   │       ├── thunder_clap.mp3
+│   │       ├── tomes.mp3
+│   │       ├── ui
+│   │       │   └── ReceiveGold.mp3
+│   │       └── ult_ready.mp3
+│   ├── sourcemod_fatal.log
+│   ├── splitscreen_config.txt
+│   ├── stats.txt
+│   ├── steam.inf
+│   ├── ugc_collection_cache.txt
+│   ├── unusedcontent.cfg
+│   ├── wget-log
+│   ├── whitelist_beta.cfg
+│   └── whitelist.cfg
+├── platform
+│   ├── admin
+│   │   ├── admin_danish.txt
+│   │   ├── admin_dutch.txt
+│   │   ├── admin_english.txt
+│   │   ├── admin_finnish.txt
+│   │   ├── admin_french.txt
+│   │   ├── admin_german.txt
+│   │   ├── admin_italian.txt
+│   │   ├── admin_japanese.txt
+│   │   ├── admin_koreana.txt
+│   │   ├── admin_korean.txt
+│   │   ├── admin_norwegian.txt
+│   │   ├── admin_polish.txt
+│   │   ├── admin_portuguese.txt
+│   │   ├── admin_russian.txt
+│   │   ├── admin_schinese.txt
+│   │   ├── admin_spanish.txt
+│   │   ├── admin_swedish.txt
+│   │   ├── admin_tchinese.txt
+│   │   ├── admin_thai.txt
+│   │   ├── banpanel.res
+│   │   ├── budgetpanel.res
+│   │   ├── chatpanel.res
+│   │   ├── configpanel.res
+│   │   ├── createmultiplayergameserverpage.res
+│   │   ├── dialogaddban.res
+│   │   ├── dialogaddserver.res
+│   │   ├── dialogadminserver.res
+│   │   ├── dialogcvarchange.res
+│   │   ├── dialoggamepanelinfo.res
+│   │   ├── dialogkickplayer.res
+│   │   ├── dialogserverpassword.res
+│   │   ├── gamepanelinfo.res
+│   │   ├── game_ready.wav
+│   │   ├── graphpanel.res
+│   │   ├── helpfile_adminmod.vdf
+│   │   ├── helpfile_cstrike.vdf
+│   │   ├── helpfile.vdf
+│   │   ├── hlds_logo.tga
+│   │   ├── mainserverconfig.vdf
+│   │   ├── mapcycleeditdialog.res
+│   │   ├── motdpanel.res
+│   │   ├── passwordpanel.res
+│   │   ├── playerpanel.res
+│   │   ├── rawlogpanel.res
+│   │   ├── rulespanel.res
+│   │   ├── serverconfigpanel_cstrike.res
+│   │   ├── serverconfigpanel_dod.res
+│   │   ├── serverconfigpanel.res
+│   │   ├── serverconfigpanel_valve.res
+│   │   ├── server_danish.txt
+│   │   ├── server_dutch.txt
+│   │   ├── server_english.txt
+│   │   ├── server_finnish.txt
+│   │   ├── server_french.txt
+│   │   ├── server_german.txt
+│   │   ├── server_italian.txt
+│   │   ├── server_japanese.txt
+│   │   ├── server_koreana.txt
+│   │   ├── server_korean.txt
+│   │   ├── server_norwegian.txt
+│   │   ├── server_polish.txt
+│   │   ├── server_portuguese.txt
+│   │   ├── server_russian.txt
+│   │   ├── server_schinese.txt
+│   │   ├── server_spanish.txt
+│   │   ├── server_swedish.txt
+│   │   ├── server_tchinese.txt
+│   │   ├── server_thai.txt
+│   │   ├── vareditdialog_combobox.res
+│   │   └── vareditdialog_string.res
+│   ├── materials
+│   │   └── allow1024.txt
+│   ├── platform_pak01_000.vpk
+│   ├── platform_pak01_001.vpk
+│   ├── platform_pak01_002.vpk
+│   ├── platform_pak01_003.vpk
+│   ├── platform_pak01_004.vpk
+│   ├── platform_pak01_005.vpk
+│   ├── platform_pak01_dir.vpk
+│   ├── resource
+│   │   ├── colorpickerframe.res
+│   │   ├── colorpicker.res
+│   │   ├── platform_brazilian.txt
+│   │   ├── platform_bulgarian.txt
+│   │   ├── platform_czech.txt
+│   │   ├── platform_danish.txt
+│   │   ├── platform_dutch.txt
+│   │   ├── platform_english.txt
+│   │   ├── platform_finnish.txt
+│   │   ├── platform_french.txt
+│   │   ├── platform_german.txt
+│   │   ├── platform_greek.txt
+│   │   ├── platform_hungarian.txt
+│   │   ├── platform_italian.txt
+│   │   ├── platform_japanese.txt
+│   │   ├── platform_koreana.txt
+│   │   ├── platform_korean.txt
+│   │   ├── platform_norwegian.txt
+│   │   ├── platform_polish.txt
+│   │   ├── platform_portuguese.txt
+│   │   ├── platform_romanian.txt
+│   │   ├── platform_russian.txt
+│   │   ├── platform_schinese.txt
+│   │   ├── platform_spanish.txt
+│   │   ├── platform_swedish.txt
+│   │   ├── platform_tchinese.txt
+│   │   ├── platform_thai.txt
+│   │   ├── platform_turkish.txt
+│   │   ├── vgui_brazilian.txt
+│   │   ├── vgui_bulgarian.txt
+│   │   ├── vgui_czech.txt
+│   │   ├── vgui_danish.txt
+│   │   ├── vgui_dutch.txt
+│   │   ├── vgui_english.txt
+│   │   ├── vgui_finnish.txt
+│   │   ├── vgui_french.txt
+│   │   ├── vgui_german.txt
+│   │   ├── vgui_greek.txt
+│   │   ├── vgui_hungarian.txt
+│   │   ├── vgui_italian.txt
+│   │   ├── vgui_japanese.txt
+│   │   ├── vgui_koreana.txt
+│   │   ├── vgui_korean.txt
+│   │   ├── vgui_norwegian.txt
+│   │   ├── vgui_polish.txt
+│   │   ├── vgui_portuguese.txt
+│   │   ├── vgui_romanian.txt
+│   │   ├── vgui_russian.txt
+│   │   ├── vgui_schinese.txt
+│   │   ├── vgui_spanish.txt
+│   │   ├── vgui_swedish.txt
+│   │   ├── vgui_tchinese.txt
+│   │   ├── vgui_thai.txt
+│   │   └── vgui_turkish.txt
+│   ├── scripts
+│   │   ├── enginevguilayout.res
+│   │   └── plugin_animations.txt
+│   ├── servers
+│   │   ├── addservergamespage.res
+│   │   ├── blacklistedserverspage.res
+│   │   ├── customgamespage_filters.res
+│   │   ├── customgamespage.res
+│   │   ├── customserverinfodlg.res
+│   │   ├── dialogaddserver.res
+│   │   ├── dialoggameinfo_autoretry.res
+│   │   ├── dialoggameinfo.res
+│   │   ├── dialoggameinfo_singleplayer.res
+│   │   ├── dialogserverbrowser.res
+│   │   ├── dialogserverpassword.res
+│   │   ├── game_ready.wav
+│   │   ├── icon_bots_column.tga
+│   │   ├── icon_bots_column.txt
+│   │   ├── icon_bots.tga
+│   │   ├── icon_bots.txt
+│   │   ├── icon_mod_aim.tga
+│   │   ├── icon_mod_am.tga
+│   │   ├── icon_mod_am.txt
+│   │   ├── icon_mod_awp.tga
+│   │   ├── icon_mod_awp.txt
+│   │   ├── icon_mod_bhop.tga
+│   │   ├── icon_mod_bhop.txt
+│   │   ├── icon_mod_dm.tga
+│   │   ├── icon_mod_dm.txt
+│   │   ├── icon_mod_dr.tga
+│   │   ├── icon_mod_dr.txt
+│   │   ├── icon_mod_fun.tga
+│   │   ├── icon_mod_fun.txt
+│   │   ├── icon_mod_fy.tga
+│   │   ├── icon_mod_fy.txt
+│   │   ├── icon_mod_gg.tga
+│   │   ├── icon_mod_gg.txt
+│   │   ├── icon_mod_header.tga
+│   │   ├── icon_mod_header.txt
+│   │   ├── icon_mod_he.tga
+│   │   ├── icon_mod_he.txt
+│   │   ├── icon_mod_hg.tga
+│   │   ├── icon_mod_hg.txt
+│   │   ├── icon_mod_icons.psd
+│   │   ├── icon_mod_jb.tga
+│   │   ├── icon_mod_jb.txt
+│   │   ├── icon_mod_ka.tga
+│   │   ├── icon_mod_ka.txt
+│   │   ├── icon_mod_kz.tga
+│   │   ├── icon_mod_kz.txt
+│   │   ├── icon_mod_mg.tga
+│   │   ├── icon_mod_mg.txt
+│   │   ├── icon_mod_nade.tga
+│   │   ├── icon_mod_nade.txt
+│   │   ├── icon_mod_scoutzknivez.tga
+│   │   ├── icon_mod_scoutzknivez.txt
+│   │   ├── icon_mod_surf.tga
+│   │   ├── icon_mod_surf.txt
+│   │   ├── icon_mod_ze.tga
+│   │   ├── icon_mod_ze.txt
+│   │   ├── icon_mod_zm.tga
+│   │   ├── icon_mod_zm.txt
+│   │   ├── icon_password_column.tga
+│   │   ├── icon_password_column.txt
+│   │   ├── icon_password.tga
+│   │   ├── icon_password.txt
+│   │   ├── icon_robotron_column.tga
+│   │   ├── icon_robotron_column.txt
+│   │   ├── icon_robotron.tga
+│   │   ├── icon_robotron.txt
+│   │   ├── icon_secure_deny.tga
+│   │   ├── icon_secure_deny.txt
+│   │   ├── icon_workshop_column.psd
+│   │   ├── icon_workshop_column.tga
+│   │   ├── icon_workshop_column.txt
+│   │   ├── icon_workshop_header.psd
+│   │   ├── icon_workshop_header.tga
+│   │   ├── icon_workshop_header.txt
+│   │   ├── internetgamespage_filters.res
+│   │   ├── internetgamespage.res
+│   │   ├── quicklistpanel.res
+│   │   ├── regions.vdf
+│   │   ├── serverbrowser_brazilian.txt
+│   │   ├── serverbrowser_bulgarian.txt
+│   │   ├── serverbrowser_czech.txt
+│   │   ├── serverbrowser_danish.txt
+│   │   ├── serverbrowser.dll
+│   │   ├── serverbrowser_dutch.txt
+│   │   ├── serverbrowser_english.txt
+│   │   ├── serverbrowser_finnish.txt
+│   │   ├── serverbrowser_french.txt
+│   │   ├── serverbrowser_german.txt
+│   │   ├── serverbrowser_greek.txt
+│   │   ├── serverbrowser_hungarian.txt
+│   │   ├── serverbrowser_italian.txt
+│   │   ├── serverbrowser_japanese.txt
+│   │   ├── serverbrowser_koreana.txt
+│   │   ├── serverbrowser_korean.txt
+│   │   ├── serverbrowser_norwegian.txt
+│   │   ├── serverbrowser_polish.txt
+│   │   ├── serverbrowser_portuguese.txt
+│   │   ├── serverbrowser_romanian.txt
+│   │   ├── serverbrowser_russian.txt
+│   │   ├── serverbrowser_schinese.txt
+│   │   ├── serverbrowser_spanish.txt
+│   │   ├── serverbrowser_swedish.txt
+│   │   ├── serverbrowser_tchinese.txt
+│   │   ├── serverbrowser_thai.txt
+│   │   ├── serverbrowser_turkish.txt
+│   │   └── vacbannedconnrefuseddialog.res
+│   ├── steam
+│   │   └── games
+│   │       ├── clientgameinfo.vdf
+│   │       └── platformmenu.vdf
+│   └── vgui
+│       ├── fonts
+│       │   ├── arial.ttf
+│       │   ├── consola.vfont
+│       │   ├── cour.ttf
+│       │   ├── lucon.ttf
+│       │   ├── marlett.ttf
+│       │   ├── tahoma.ttf
+│       │   ├── times.ttf
+│       │   ├── trebuc.ttf
+│       │   ├── univercb_t.vfont
+│       │   ├── univercb.vfont
+│       │   ├── univercl_t.vfont
+│       │   ├── univercl.vfont
+│       │   ├── universc_t.vfont
+│       │   ├── universc.vfont
+│       │   ├── unltcyr5.vfont
+│       │   ├── unltcyr6.vfont
+│       │   └── xarialuni.ttf
+│       ├── hud
+│       │   ├── 800corner1.tga
+│       │   ├── 800corner2.tga
+│       │   ├── 800corner3.tga
+│       │   ├── 800corner4.tga
+│       │   └── 800corner.tga
+│       └── resource
+│           ├── icon_newfolder.tga
+│           ├── icon_steam_disabled.tga
+│           └── icon_steam.tga
+├── srcds.exe
+├── srcds_linux
+├── srcds_run
+├── steam_appid.txt
+├── steamapps
+│   ├── appmanifest_740.acf
+│   ├── downloading
+│   └── temp
+└── thirdpartylegalnotices.doc
