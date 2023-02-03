@@ -2,6 +2,9 @@
 
 I couldn't fine dedicated information on CSS or FOF... those you'll probably have to dig around.  Check out Other Game Modes links below.
 
+## Required by Steam
+[Steam Game Server Account Management](https://steamcommunity.com/dev/managegameservers)
+
 ## Recommended
 [Source Dedicated Server](https://developer.valvesoftware.com/wiki/Source_Dedicated_Server)
 
