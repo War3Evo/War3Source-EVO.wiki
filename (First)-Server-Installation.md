@@ -6,7 +6,7 @@ NOTE: I couldn't fine dedicated information on CSS or FOF... those you'll probab
 
 ## Create a Steam Game Server Account
 
-Using the steam app id above, use this link below to create a steam server game account
+Using the steam app id below, use this link below to create a steam server game account
 
 [Steam Game Server Account Management](https://steamcommunity.com/dev/managegameservers)
 
