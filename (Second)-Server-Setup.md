@@ -72,3 +72,13 @@ startFOF.sh
 #!/bin/sh
 screen -dmS fof /home/steamgameserver/hlserver/fof/srcds_run +ip 1.2.3.4 +port 27015 -autoupdate +sv_pure 0 +map fof_nest.bsp +maxplayers 24 +exec server.cfg +sv_setsteamaccount B834BA92JD9AK9RF392JRF9FVJ392KRF -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/updateFOF
 
+/home/steamgameserver/hlserver/steamcmd/updateFOF is a text file that contains server update information
+
+example script:
+
+## FOF
+* force_install_dir /home/steamgameserver/hlserver/fof
+* login anonymous
+* app_update 295230
+* validate
+* quit
