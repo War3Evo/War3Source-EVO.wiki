@@ -34,10 +34,10 @@ Using the steam app id above, use this link below to create a steam server game 
 
 [SteamCMD download page](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD)
 
-## Recommended
+## Recommended server configuration
 [Source Dedicated Server](https://developer.valvesoftware.com/wiki/Source_Dedicated_Server)
 
-## Game Modes
+## Game Modes server configuration
 [TF2 Dedicated server configuration](https://wiki.teamfortress.com/wiki/Dedicated_server_configuration)
 
 [TF2 Linux dedicated server](https://wiki.teamfortress.com/wiki/Linux_dedicated_server)
