@@ -26,9 +26,9 @@ if you plan on running nginx web server with php, sqlite add 128 of RAM on the s
 Make sure your server has enough room
 
 * CSS - probably the same as TF2
-* CSGO - installed on my server is 40 gigs (metamod, sourcemod, war3source-evo)
-* FOF - 3.27594752 gig download from steamcmd (sever only)
-* TF2 - installed on my server is 10 gigs (metamod, sourcemod, war3source-evo)
+* CSGO - 32G (metamod, sourcemod, war3source-evo)
+* FOF - 3.4G (metamod, sourcemod, war3source-evo)
+* TF2 - 9.3G (metamod, sourcemod, war3source-evo)
 
 # Required by Steam
 
