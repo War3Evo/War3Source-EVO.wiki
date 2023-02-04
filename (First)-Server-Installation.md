@@ -23,7 +23,7 @@ if you plan on running nginx web server with php, sqlite add 128 of RAM on the s
 
 ## Dedicated Server Hard Drive Requirements
 
-Make sure your server has enough room
+Make sure your server has enough room (Totals from my server)
 
 * CSS - probably the same as TF2
 * CSGO - 32G (metamod, sourcemod, war3source-evo)
