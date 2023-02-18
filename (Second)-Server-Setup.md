@@ -101,3 +101,7 @@ example script:
 * app_update 295230
 * validate
 * quit
+
+# Wiki Link - (Third)-Server-Configuration
+
+[Wiki Link - (Third)-Server-Configuration](https://github.com/War3Evo/War3Source-EVO/wiki/(Third)-Server-Configuration)
