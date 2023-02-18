@@ -14,17 +14,21 @@ First I download Sourcemod and Metamod in my server directory:
 
 [https://www.sourcemod.net/downloads.php?branch=stable](https://www.sourcemod.net/downloads.php?branch=stable)
 
+```
 wget https://sm.alliedmods.net/smdrop/1.11/sourcemod-1.11.0-git6931-linux.tar.gz && wget https://mms.alliedmods.net/mmsdrop/1.11/mmsource-1.11.0-git1148-linux.tar.gz
+```
 
 Then I extract them both:
 
+```
 tar -xvf sourcemod-1.11.0-git6931-linux.tar.gz && tar -xvf mmsource-1.11.0-git1148-linux.tar.gz
-
+```
 then I download War3Source-EVO: (the web address will change as I update it)
 
+```
 wget "https://forums.alliedmods.net/attachment.php?attachmentid=199562&d=1676151502" -O war3source-evo.zip
-
 unzip -o war3source-evo.zip
+```
 
 **This is "advanced" because I won't explain everything... I'm just going to copy paste commands I used to do this... I might forget some, but this is to give you a basic idea that you can run with.**
 
