@@ -118,3 +118,7 @@ if you don't do this for csgo, you'll have to have your players always type in t
 **Optional for all other server games**
 
 [https://developer.valvesoftware.com/wiki/FastDL](https://developer.valvesoftware.com/wiki/FastDL)
+
+# Wiki Link - (Second)-Server-Setup
+
+[Wiki Link - (Second)-Server-Setup](https://github.com/War3Evo/War3Source-EVO/wiki/(Second)-Server-Setup)
