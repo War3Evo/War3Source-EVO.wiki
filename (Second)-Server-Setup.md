@@ -24,20 +24,54 @@ chmod +x startCSS.sh
 `#!/bin/sh`
 `screen -Logfile screenCSS.txt -mSL css /home/steamgameserver/hlserver/css/srcds_run -game cstrike -secure -console -usercon +map de_dust +ip 197.141.121.10 +port 27015 -autoupdate +sv_consistency 0 +sv_pure 0 +map de_dust2 +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/CSSupdate`
 
+**CSSupdate:**
+
+`force_install_dir /home/steamgameserver/hlserver/css`
+`login anonymous`
+`app_update 232330`
+`validate`
+`quit`
+
+
 **startCSGO.sh:**
 
 `#!/bin/sh`
 `screen -Logfile screenCSGO.txt -mSL csgo /home/steamgameserver/hlserver/csgo/srcds_run -game csgo -console -usercon +game_type 0 +game_mode 0 +mapgroup mg_active +ip 197.141.121.10 +port 27015 -autoupdate +sv_consistency 0 +sv_pure 0 +map de_dust2 +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/CSGOupdate`
+
+**CSGOupdate:**
+
+`force_install_dir /home/steamgameserver/hlserver/csgo`
+`login anonymous`
+`app_update 740`
+`validate`
+`quit`
 
 **startTF2.sh:**
 
 `#!/bin/sh`
 `screen -Logfile screenTF2.txt -mSL teamfortress2 /home/steamgameserver/hlserver/tf2/srcds_run +ip 197.141.121.10 +port 27015 -autoupdate +sv_pure 0 +map koth_nucleus +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/update`
 
+**update:**
+
+`force_install_dir /home/steamgameserver/hlserver/tf2`
+`login anonymous`
+`app_update 232250`
+`validate`
+`quit`
+
+
 **startFOF.sh:**
 
 `#!/bin/sh`
 `screen -mS FOF /home/steamgameserver/hlserver/fof/srcds_run +ip 197.141.121.10 +port 27015 -console -game fof -autoupdate +sv_pure 0 +map fof_robertlee_12 +maxplayers 24 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/updateFOF`
+
+**updateFOF:**
+
+`force_install_dir /home/steamgameserver/hlserver/fof`
+`login anonymous`
+`app_update 295230`
+`validate`
+`quit`
 
 # Server Requirements:
 
