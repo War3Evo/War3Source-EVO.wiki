@@ -22,7 +22,7 @@ chmod +x startCSS.sh
 **startCSS.sh:**
 
 `#!/bin/sh`
-`screen -Logfile screenCSS.txt -mSL csgo /home/steamgameserver/hlserver/css/srcds_run -game cstrike -secure -console -usercon +map de_dust +ip 197.141.121.10 +port 27015 -autoupdate +sv_consistency 0 +sv_pure 0 +map de_dust2 +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/CSSupdate`
+`screen -Logfile screenCSS.txt -mSL css /home/steamgameserver/hlserver/css/srcds_run -game cstrike -secure -console -usercon +map de_dust +ip 197.141.121.10 +port 27015 -autoupdate +sv_consistency 0 +sv_pure 0 +map de_dust2 +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/CSSupdate`
 
 **startCSGO.sh:**
 
