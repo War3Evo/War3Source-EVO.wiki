@@ -1,6 +1,6 @@
-# Server Requirements:
+[Jump to Server Requirements:](https://github.com/War3Evo/War3Source-EVO/wiki/%28Second%29-Server-Setup/_edit#server-requirements)
 
-## (Linux) example startup command script:
+# Linux Server startup script examples:
 
 _I highly recommend using "screen" Linux application._
 
@@ -39,6 +39,7 @@ chmod +x startCSS.sh
 `#!/bin/sh`
 `screen -mS FOF /home/steamgameserver/hlserver/fof/srcds_run +ip 197.141.121.10 +port 27015 -console -game fof -autoupdate +sv_pure 0 +map fof_robertlee_12 +maxplayers 24 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/updateFOF`
 
+# Server Requirements:
 
 ## Download and put on your server:
 
