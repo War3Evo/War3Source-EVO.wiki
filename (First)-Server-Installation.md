@@ -32,6 +32,18 @@ Make sure your server has enough room (Totals from my server)
 
 # Required by Steam
 
+## Ports
+
+[Source_Dedicated_Server](https://developer.valvesoftware.com/wiki/Source_Dedicated_Server)
+
+The ports SRCDS officially requires are: 
+
+* 27015 TCP/UDP (game transmission, pings and [RCON](https://developer.valvesoftware.com/wiki/RCON)) - Can be changed using -port on startup
+* 27020 UDP ([SourceTV](https://developer.valvesoftware.com/wiki/SourceTV) transmission) - Can be changed using +tv_port on startup
+* 27005 UDP (Client Port) - Can be changed using -clientport on startup
+* 26900 UDP (Steam Port, outgoing) - Can be changed using -sport on startup
+* SRCDS has also been spotted opening connections on 27005 and 51840 UDP, but these may be outbound only. 
+
 ## Create a Steam Game Server Account
 
 Using the steam app id below, use this link below to create a steam server game account
