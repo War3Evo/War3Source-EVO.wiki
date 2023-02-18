@@ -130,6 +130,8 @@ make sure your in a directory that contains these 3 directories:
 
 **For War3Source-EVO:**
 
+You can find a compressed zip here: [https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1](https://forums.alliedmods.net/showpost.php?p=2430764&postcount=1) at the very bottom.
+
 **Do NOT extract inside the addons folder.**
 
 In the directory that you extract the plugins should have these sub directories (and other directories depending on game):
