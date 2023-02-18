@@ -1,5 +1,45 @@
 # Server Requirements:
 
+## (Linux) example startup command script:
+
+_I highly recommend using "screen" Linux application._
+
+apt-get install screen
+
+* ctrl + A then press D to keep server running in background
+* ctrl + A then press ESC to scroll up or down or page up or page down while in screen ... press ESC twice to exit scrolling
+* ctrl + c to exit screen and shutdown server, but it's recommended you type quit in the server first, what for it to say in 10 seconds it'll restart server, then press ctrl + c
+* if you want to resume a session in screen type screen -r
+* if you have more than one screen running, type screen -ls to see a list
+* if you want to go to a specific screen type screen -r <screen name from list>
+
+Make sure you get and change the +sv_setsteamaccount for your own account!  The numbers I gave you are fake.  Also change your +ip and directories for your server.  These are examples scripts that I used to get the server going.
+
+remember chmod ?  it will help make your scripts executable or was it chown? oh well.
+
+chmod +x startCSS.sh
+
+**startCSS.sh:**
+
+`#!/bin/sh`
+`screen -Logfile screenCSS.txt -mSL csgo /home/steamgameserver/hlserver/css/srcds_run -game cstrike -secure -console -usercon +map de_dust +ip 197.141.121.10 +port 27015 -autoupdate +sv_consistency 0 +sv_pure 0 +map de_dust2 +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/CSSupdate`
+
+**startCSGO.sh:**
+
+`#!/bin/sh`
+`screen -Logfile screenCSGO.txt -mSL csgo /home/steamgameserver/hlserver/csgo/srcds_run -game csgo -console -usercon +game_type 0 +game_mode 0 +mapgroup mg_active +ip 197.141.121.10 +port 27015 -autoupdate +sv_consistency 0 +sv_pure 0 +map de_dust2 +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/CSGOupdate`
+
+**startTF2.sh:**
+
+`#!/bin/sh`
+`screen -Logfile screenTF2.txt -mSL teamfortress2 /home/steamgameserver/hlserver/tf2/srcds_run +ip 197.141.121.10 +port 27015 -autoupdate +sv_pure 0 +map koth_nucleus +maxplayers 32 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/update`
+
+**startFOF.sh:**
+
+`#!/bin/sh`
+`screen -mS FOF /home/steamgameserver/hlserver/fof/srcds_run +ip 197.141.121.10 +port 27015 -console -game fof -autoupdate +sv_pure 0 +map fof_robertlee_12 +maxplayers 24 +exec server.cfg +sv_setsteamaccount A666704C6D66613A4666C666066F666C -steam_dir /home/steamgameserver/hlserver -steamcmd_script /home/steamgameserver/hlserver/steamcmd/updateFOF`
+
+
 ## Download and put on your server:
 
 **Steps in Order:**
