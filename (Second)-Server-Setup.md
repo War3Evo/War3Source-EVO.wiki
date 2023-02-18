@@ -1,4 +1,4 @@
-[Jump to Server Requirements:](https://github.com/War3Evo/War3Source-EVO/wiki/%28Second%29-Server-Setup/_edit#server-requirements)
+[Jump to Server Requirements:](https://github.com/War3Evo/War3Source-EVO/wiki/%28Second%29-Server-Setup/#server-requirements)
 
 # Linux Server startup script examples:
 
