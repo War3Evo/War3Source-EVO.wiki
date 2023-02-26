@@ -1,3 +1,17 @@
+# What you need to do
+
+Follow this order and use the wiki like a reference guide:
+
+1. Create Your steam server game account first!
+1. Install SteamCMD
+1. Install MetaMod
+1. Install SourceMod
+1. Install War3Source-EVO
+1. Configure your server
+1. Configure cfg/war3source_*.cfg
+   The * is your game mode.  Either CSS, CSGO, TF2, fof
+1. Start your server
+
 # Links
 
 NOTE: I couldn't fine dedicated information on CSS or FOF... those you'll probably have to dig around.  Check out Other Game Modes links below.
