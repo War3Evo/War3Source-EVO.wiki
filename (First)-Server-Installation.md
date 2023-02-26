@@ -10,7 +10,7 @@ Follow this order and use the wiki like a reference guide:
 1. Configure your server
 1. Configure cfg/war3source_*.cfg
 
-The * is your game mode.  Either CSS, CSGO, TF2, fof
+The * is your game mode.  Either css, csgo, tf2, fof in all lowercase letters.
 
 1. Start your server
 
