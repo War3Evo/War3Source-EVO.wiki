@@ -9,7 +9,9 @@ Follow this order and use the wiki like a reference guide:
 1. Install War3Source-EVO
 1. Configure your server
 1. Configure cfg/war3source_*.cfg
-   The * is your game mode.  Either CSS, CSGO, TF2, fof
+
+The * is your game mode.  Either CSS, CSGO, TF2, fof
+
 1. Start your server
 
 # Links
