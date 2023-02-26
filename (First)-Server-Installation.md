@@ -13,7 +13,7 @@ Follow this order and use the wiki like a reference guide:
 
 The * is your game mode.  Either css, csgo, tf2, fof in all lowercase letters.
 
-1. Start your server
+* Start your server
 
 # Links
 
