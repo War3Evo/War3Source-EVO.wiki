@@ -43,7 +43,7 @@ if you plan on running nginx web server with php, sqlite add 128 of RAM on the s
 Make sure your server has enough room (Totals from my server)
 
 * CSS - probably the same as TF2
-* CSGO - 32G (metamod, sourcemod, war3source-evo)
+* CSGO - 35G (metamod, sourcemod, war3source-evo)
 * FOF - 3.4G (metamod, sourcemod, war3source-evo)
 * TF2 - 9.3G (metamod, sourcemod, war3source-evo)
 
