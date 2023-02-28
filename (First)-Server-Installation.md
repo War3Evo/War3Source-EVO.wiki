@@ -1,3 +1,27 @@
+# Easiest Method (install script)
+
+It will install everything. Steam Server, SourceMod, MetaMod, and War3Source-EVO!
+
+1. Debian 11 server
+2. Get copy of install script from https://github.com/War3Evo/War3Source-EVO
+
+You only need the script.  It will auto download the whole git to compile it when it needs it.
+
+* CSS: installcss.sh
+* CSGO: installcsgo.sh
+* TF2: installtf2.sh
+* FOF: installfof.sh
+
+change file in debian to be executable:
+
+`chmod a+x installcsgo.sh`
+
+Run script as SUDO user:
+
+`./installcsgo.sh`
+
+It will prompt you for information as it is needed.
+
 # What you need to do
 
 Follow this order and use the wiki like a reference guide:
