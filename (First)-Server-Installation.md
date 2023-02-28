@@ -5,7 +5,7 @@ It will install everything. Steam Server, SourceMod, MetaMod, and War3Source-EVO
 1. Debian 11 server
 2. Get copy of install script from https://github.com/War3Evo/War3Source-EVO
 
-You only need the script.  It will auto download the whole git to compile it when it needs it.
+You only need the script.  It will auto download the whole git to compile it.  This is not a update script!
 
 * CSS: installcss.sh
 * CSGO: installcsgo.sh
