@@ -16,9 +16,11 @@ change file in debian to be executable:
 
 `chmod a+x installcsgo.sh`
 
-Run script as SUDO user:
+Run script as a SUDO user, but don't use sudo command.  It will prompt as needed:
 
-`./installcsgo.sh`
+**Do this:** `./installcsgo.sh`
+
+**Don't do this: sudo ./installcsgo.sh**
 
 It will prompt you for information as it is needed.
 
